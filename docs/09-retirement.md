@@ -24,7 +24,7 @@ On those assumptions, ₹30,000 a month today needs roughly ₹6.5 to ₹8.6 cro
 
 | Vehicle | Who it is for | Return | Access | Tax |
 |---|---|---|---|---|
-| Provident fund (EPF) | Salaried employees | Set yearly; 8.25% for 2025-26 | At retirement, and in part for some needs | Tax-free after five years of service |
+| Provident fund (EPF) | Salaried employees | Set yearly; 8.25% for 2025-26 | At retirement, and in part for some needs | Tax-free after five years of service; interest on your own contributions above ₹2.5 lakh a year is taxed |
 | National Pension System (NPS) | Anyone | Market-linked mix of shares and bonds | Locked until 60, with limited partial withdrawals | See below |
 | PPF | Anyone | Set quarterly; 7.1% now | 15 years, then extendable in blocks of 5 | Tax-free |
 | Equity mutual funds and shares | Anyone | Not guaranteed; the highest long-run potential | Any time | Capital gains tax on sale |

@@ -11,10 +11,10 @@ Most of this guide applies to everyone. This page covers what differs depending 
 | Income | The same amount every month | Irregular; some months may bring nothing |
 | Emergency fund | 3 to 6 months of spending is the usual size | Often 6 to 12 months, because income can stop without notice |
 | Retirement saving | Provident fund is deducted automatically and the employer adds to it | Nothing is automatic; PPF, NPS and your own investing have to do the job |
-| Gratuity | Paid when you leave, typically after five years with one employer | None |
+| Gratuity | Paid when you leave after five years with one employer; fixed-term staff qualify after one year | None |
 | Health cover | The employer's group policy, which ends with the job | Only what you buy yourself |
 | Paid leave | Yes | None; a month of illness is a month without income |
-| Income proof | Salary slips and Form 16 | Two to three years of income tax returns |
+| Income proof | Salary slips and Form 16 (Form 130 from 2026-27) | Two to three years of income tax returns |
 | Term insurance | Cover is based on salary | Cover is based on the income shown in your returns |
 | Loans | Easier to get, at lower rates | Lenders ask for more papers and often charge more |
 | Tax | The employer deducts it every month | You work it out and pay it yourself, in instalments |
@@ -27,9 +27,9 @@ Most of this guide applies to everyone. This page covers what differs depending 
   - Add a nominee online.
   - When you change jobs, transfer the balance. Do not withdraw it. Money taken out before five years of service is taxable, and the long-term growth is lost.
 - **Choose the tax regime** with your employer at the start of the year. You can choose differently when you file. See [Tax planning](08-tax.md).
-- **Form 16** arrives by mid-June and is the basis of your return. Compare it with the Annual Information Statement before filing.
+- **Form 16** is the employer's certificate of salary paid and tax deducted. It arrives by 15 June and is the basis of your return. For salary earned from April 2026 it is renamed Form 130. Compare it with the Annual Information Statement before filing.
 - **Know the group health policy:** the amount, who is covered and whether parents can be added. Keep your own policy as well. See [Insurance](05-insurance.md).
-- **An employer's contribution to NPS** is deductible in both tax regimes, if your employer offers it.
+- **An employer's contribution to NPS** is deductible in both tax regimes, if your employer offers it. For private-sector staff the limit is reported as 14% of basic pay under the new regime and 10% under the old one.
 - **Notice period and emergency fund go together.** The fund should cover the gap between one job ending and the next one paying.
 
 ## If you are self-employed or freelance
@@ -37,9 +37,9 @@ Most of this guide applies to everyone. This page covers what differs depending 
 - **Keep a separate bank account** for work income and expenses. It makes tax, records and loan applications far simpler.
 - **Pay yourself a fixed monthly amount** from that account into your personal one. It turns irregular income into something you can budget on.
 - **Set tax aside from every payment received.** Nobody deducts it for you, apart from the tax some clients deduct at source.
-- **Advance tax** is due in four instalments, in June, September, December and March, once the year's tax is more than ₹10,000. The dates are in [NUMBERS.md](../NUMBERS.md).
-- **The presumptive scheme** lets professionals treat half of their receipts as income, up to ₹75 lakh of receipts, without keeping full books. Small businesses have a similar scheme based on a fixed share of turnover.
-- **GST registration** is required once yearly receipts for services cross ₹20 lakh.
+- **Advance tax** is due in four instalments, in June, September, December and March, once the year's tax, after tax already deducted at source, is ₹10,000 or more. The dates are in [NUMBERS.md](../NUMBERS.md). People on the presumptive scheme can pay it all in one instalment by 15 March.
+- **The presumptive scheme** lets professionals treat half of their receipts as income, without keeping full books. It applies up to ₹50 lakh of receipts, or ₹75 lakh when no more than 5% of receipts are in cash. Small businesses have a similar scheme based on a fixed share of turnover.
+- **GST registration** is required once yearly receipts for services cross ₹20 lakh, or ₹10 lakh in some hill and north-eastern states.
 - **Tax deducted by clients** shows in your Annual Information Statement. Claim it when you file.
 - **File a return every year, on time.** For you it is the only income proof there is. Loans, visas, term insurance and credit cards all depend on it.
 - **Build your own benefits.** An employee gets these by default; you have to buy or fund each one:

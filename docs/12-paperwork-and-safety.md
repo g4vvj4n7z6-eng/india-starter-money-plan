@@ -31,13 +31,14 @@ Do not write passwords or PINs in it. The list is for finding things, not for lo
 
 - A nominee is the person an institution hands the money to. Add one to every account and policy, and review them after marriage or a birth.
 - For most assets the nominee receives the money on behalf of the legal heirs. Who finally owns it is decided by your will, or by succession law if there is none.
+- A bank account or deposit can have up to four nominees, either with a share each or in order of preference. A locker takes nominees in order only.
 - Any adult can write a will. It needs no stamp paper. It should be signed by you in front of two witnesses, who also sign. Registration is optional but makes it harder to challenge.
 - Name an executor, and a guardian if you have children.
 - Without a will, families often spend months getting court papers before a bank will release anything.
 
 ## Records to keep
 
-- Income tax returns and their supporting papers, for at least eight years.
+- Income tax returns and their supporting papers, for at least eight years. The tax department can reopen a year for several years after it ends; eight is a margin, not a legal figure.
 - Purchase records for anything you will sell later: property, shares, funds and metal.
 - Loan closure letters and no-dues certificates, permanently.
 - Insurance policies and the proposal forms you filled in.
@@ -57,6 +58,9 @@ Do not write passwords or PINs in it. The list is for finding things, not for lo
 ## If something goes wrong
 
 - Call the national cybercrime helpline, **1930**, straight away, and file a report at [cybercrime.gov.in](https://cybercrime.gov.in).
-- Tell your bank immediately. Under Reserve Bank rules, an unauthorised transaction reported within three working days leaves you with no liability when the fault was not yours.
+- Tell your bank immediately. Speed decides who bears the loss:
+  - **Rules in force until 31 December 2026.** When the fault lies with neither you nor the bank, a loss reported within three working days of the bank's alert is not yours to bear. Reported in four to seven working days, your share is capped. If the bank was at fault, you owe nothing whenever you report.
+  - **Transactions from 1 January 2027, at commercial banks.** The window becomes five calendar days from the transaction, the bank has to prove any fault on your side, and anything lost after you report is the bank's.
+  - **If you gave away an OTP, PIN or password yourself,** the loss up to the moment you report is yours. From 2027, an individual can get a one-time payment of 85% of such a loss, up to ₹25,000, for a loss of ₹50,000 or less reported to the bank and to 1930 or the portal within five days.
 - Block the card or account, and change passwords from a different device.
 - Keep screenshots, message texts and transaction references.

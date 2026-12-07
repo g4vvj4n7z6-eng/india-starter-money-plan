@@ -21,7 +21,7 @@ Which accounts to open, what papers they need, and the order that saves time.
 - A passport photo
 - A signature on white paper
 - A cancelled cheque or bank statement
-- Income proof for the term plan (health insurance does not need it): salary slips and Form 16, or two to three years of tax returns if self-employed
+- Income proof for the term plan (health insurance does not need it): salary slips and Form 16 (Form 130 from 2026-27), or two to three years of tax returns if self-employed
 
 ## Order of setup
 

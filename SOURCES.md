@@ -11,9 +11,26 @@ Figures in this guide were last checked in December 2026. Rates, premiums, fees 
 - Gold and silver tax: [MMTC-PAMP](https://www.mmtcpamp.com/blog/blog-detail/gold-taxation-rules-india), [Kotak Neo](https://www.kotakneo.com/news/market-news/gold-silver-tax-rules-post-budget-2026/)
 - Bank lockers: [RBI safe deposit locker directions](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12146&Mode=0), [SBI safe deposit lockers](https://sbi.bank.in/en/web/personal-banking/information-services/kyc-guidelines/safe-deposit-lockers)
 
-Further reading: the community-run [India Investments wiki](https://www.indiainvestments.wiki).
 - Provident fund rate for 2025-26: [Business Today](https://www.businesstoday.in/personal-finance/story/your-epf-balance-is-about-to-rise-epfo-orders-8-25-interest-credit-541245-2026-07-06)
 - NPS withdrawal rules: [Protean](https://www.proteantech.in/articles/lump-sum-revolution-with-nps/), [PensionBazaar on the 2025-26 reforms](https://www.pensionbazaar.com/nps/pfrda-nps-reform/)
+- Small savings rates, October to December 2026 (Sukanya Samriddhi, Senior Citizens' Savings Scheme): [Business Today](https://www.businesstoday.in/personal-finance/story/small-savings-scheme-interest-rates-unchanged-for-q3-fy27-check-ppf-scss-ssy-rates-558892-2026-09-30), [Indian Overseas Bank scheme page](https://www.iob.bank.in/en/small-savings-schemes)
+- Provident fund tax and gratuity: [Kotak811 on withdrawal tax](https://www.kotak811.bank.in/insights/epfo/epf-withdrawal-tax-rules), [TaxGuru on gratuity under the labour codes](https://taxguru.in/corporate-law/understanding-gratuity-labour-codes-10-employee.html)
+- Salary tax certificate (Form 16, now Form 130): [CAclubindia](https://www.caclubindia.com/articles/form-130-income-tax-act-2025-55768.asp)
+- Employer NPS deduction: [Value Research](https://www.valueresearchonline.com/stories/229044/employer-nps-deduction-new-tax-regime/)
+- Presumptive scheme, advance tax and GST threshold: [Income Tax Department FAQ](https://www.incometaxindia.gov.in/documents/d/guest/faqs-on-tax-on-presumptive-taxation-scheme), [ClearTax on advance tax](https://www.cleartax.in/s/advance-tax), [ClearTax on GST registration limits](https://cleartax.in/s/gst-registration-limits-increased)
+- House rent allowance and regimes: [ClearTax](https://cleartax.in/s/hra-house-rent-allowance)
+- Credit reports and scores: [CRIF High Mark on the free yearly report](https://crifhighmark.com/news-events/news/2017/january/all-about-free-credit-information-reports), [CIBIL](https://cibil.com/freecibilscore)
+- Loan and card rates, December 2026: [Paisabazaar home loans](https://www.paisabazaar.com/home-loan/interest-rates/), [Paisabazaar personal loans](https://www.paisabazaar.com/personal-loan/interest-rates/), [BankBazaar education loans](https://www.bankbazaar.com/education-loan-interest-rate.html), [Autofy car loan comparison, October 2026](https://autofystore.com/blogs/featured-blogs/car-loan-interest-rates-october-2026-emi-bank-wise), [BankBazaar credit card rates](https://bankbazaar.com/credit-card/interest-rates.html)
+- Prepayment charges: [RBI Pre-payment Charges on Loans Directions, 2025](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12878)
+- Home loan limits and purchase costs: [Bajaj Finserv on loan-to-value limits](https://www.bajajfinserv.in/ltv-ratio-for-home-loan), [BankBazaar on stamp duty and registration](https://www.bankbazaar.com/home-loan/property-registration-fees-and-stamp-duty-charges.html)
+- Health cover when leaving a group policy: [IRDAI policyholder site on portability](https://policyholder.gov.in/portability-of-health-insurance)
+- Motor insurance: [Vikaspedia on compulsory third-party cover](https://en.vikaspedia.in/viewcontent/news/plying-motor-vehicles-without-valid-motor-third-party-insurance-is-a-punishable-offence?lgn=en)
+- PPF for non-residents: [DBS](https://www.dbs.com/in/treasures/articles/nri-hub/live-enriched/new-public-provident-fund-ppf-account-rules-for-nris)
+- Nominees and wills: [Supreme Court, Shakti Yezdani v. Jayanand Salgaonkar, 2023](https://api.sci.gov.in/supremecourt/2017/3101/3101_2017_7_1501_49073_Judgement_14-Dec-2023.pdf), [Moneylife on four bank nominees](https://www.moneylife.in/article/up-to-4-nominee-options-for-bank-accounts-lockers-from-1st-november-to-boost-transparency-and-ease-for-depositors/78644.html), [Registration Act, 1908](https://indiacode.nic.in/bitstream/123456789/18876/1/a1908-16.pdf)
+- Fraud liability: [RBI circular of 6 July 2017](https://rbi.org.in/Scripts/NotificationUser.aspx?Id=11040&Mode=0), [RBI amendment directions of 24 June 2026, in force from 1 January 2027](https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0)
+- Fraud safety: [NPCI UPI safety shield](https://npci.org.in/what-we-do/upi/upi-safety-shield), [ThePrint on the cyber crime centre's advisory about arrests by video call](https://theprint.in/india/cbi-ed-police-dont-arrest-people-through-video-calls-indian-cyber-crime-coordination-centre/2299608)
+
+Further reading: the community-run [India Investments wiki](https://www.indiainvestments.wiki).
 
 ## Official bodies
 
@@ -28,6 +45,8 @@ Go to these for the current rule, and to check that a firm is registered.
 - [DICGC](https://dicgc.org.in): deposit insurance
 - [National cybercrime portal](https://cybercrime.gov.in), helpline 1930
 
-## What is not sourced
+## What rests on convention
 
-Several figures come from general knowledge rather than a page checked in December 2026: typical loan and credit card rates, home purchase costs, credit score conventions, the will and nominee rules, the fraud-safety rules, and parts of the tax and provident fund chapters. Treat them as starting points and confirm with the official body above.
+Some figures in this guide are rules of thumb, not rules: the 50/30/20 split, 750 as a good credit score, using under 30% of a card limit, instalments at 40 to 50% of income, a retirement fund of 25 to 33 times yearly spending, rent deposits, and keeping tax papers for eight years.
+
+Loan and card rate ranges come from comparison sites and move with each lender. Many sources above are summaries by news and finance sites, not the official text. Where a rule matters to a decision, read it at the official body.
