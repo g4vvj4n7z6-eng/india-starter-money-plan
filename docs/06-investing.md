@@ -18,29 +18,29 @@ Four places for long-term money, from the safest to the most volatile. How much 
 
 - Every fund has a "direct" plan and a "regular" plan. Direct plans carry lower yearly fees because no distributor is paid.
 - The "growth" option reinvests gains instead of paying them out.
-- A lump-sum purchase is a one-time order of any amount above the fund's minimum, typically ₹100 to ₹5,000. Nothing recurs.
-- Index funds track a market index and charge about 0.1 to 0.3% a year. Actively managed funds charge more, and most large-cap ones have not beaten the index after fees.
-- Many equity funds charge an exit load of about 1% if you sell within a year.
+- A lump-sum purchase is a one-time order of any amount above the minimum that each fund sets. Nothing recurs.
+- Index funds track a market index. Direct plans of Nifty 50 index funds charged roughly 0.06 to 0.25% a year in 2026. Actively managed funds charge more, and over the ten years to June 2026 more than 70% of active funds in every category trailed their index.
+- Most equity funds charge an exit load of 1% if you sell within a year.
 - Tax on equity funds: 20% on gains if sold within a year. After a year, 12.5% on gains above ₹1.25 lakh in a financial year.
-- Equity is not guaranteed. Large-cap indices fell about 50% in 2008 and about 38% in March 2020.
+- Equity is not guaranteed. Large-cap indices fell about 50% in 2008 and about 38% between January and March 2020.
 
 ## Shares
 
 - Shares are bought through the trading account and held in the demat account. "Delivery" means you buy and hold; this guide uses nothing else.
 - Brokerage on delivery is zero at some discount brokers and a percentage at others. Check the broker's own tariff page.
-- Other costs: 0.1% securities transaction tax on each side, stamp duty on purchases, and a depository fee of roughly ₹13 to ₹16 for each stock sold.
+- Other costs: 0.1% securities transaction tax on each side, stamp duty on purchases, and a depository charge of roughly ₹15 to ₹24 for each stock sold, depending on the broker.
 - A Basic Services Demat Account has no yearly fee while holdings stay under ₹4 lakh.
 - Tax on gains is the same as for equity funds. Dividends are taxed at your slab rate.
 - A single share can go to zero. A diversified fund cannot, short of the whole market failing.
 
 ## Physical gold and silver
 
-- Coins and bars of 999 purity with a BIS hallmark are the standard. Check the hallmark code in the BIS Care app.
+- Coins and bars of 999 purity from a BIS-licensed refiner, or carrying a BIS hallmark, are the standard. If the piece carries a six-character HUID, check it with Verify HUID in the BIS Care app.
 - 3% GST is charged on purchase, plus the seller's premium. Coins and bars cost less in charges than jewellery, which adds making charges.
-- Banks sell coins but do not buy them back. Jewellers and bullion dealers buy back at a discount.
+- Jewellers and bullion dealers buy back at a discount.
 - Between GST, the premium and the buyback discount, metal is worth less than you paid on the day you buy it. The price has to rise by that much before you break even.
 - Keep every invoice. It proves purity and purchase price when you sell.
-- PAN is required for purchases of ₹2 lakh or more, and cash is not allowed at that level.
+- PAN is required for a purchase above ₹2 lakh, and a seller cannot accept ₹2 lakh or more in cash.
 - Tax: your slab rate on gains if sold within 24 months, 12.5% after that.
 
 A [bank locker](03-accounts-and-setup.md#bank-locker) is needed once you hold physical metal.

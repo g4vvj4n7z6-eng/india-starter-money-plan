@@ -60,6 +60,15 @@ The Reserve Bank raised its repo rate from 5.5% to 6% on 4 December 2026. Loan a
 - Credit reports and card rules: [RBI Credit Information Companies Directions](https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12926), [RBI credit card Directions](https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13155), [SBI Card terms](https://www.sbicard.com/en/most-important-terms-and-conditions.page), [Equifax FAQ](https://www.equifax.co.in/support/faq)
 - Lender rate pages: [SBI home loans](https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/home-loans-interest-rates-current), [SBI education loans](https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/education-loan-scheme)
 - Motor rules checked again: [IRDAI circulars](https://irdai.gov.in/circulars), [LiveLaw on the Supreme Court order](https://www.livelaw.in), [All India Radio on Delhi's electric vehicle policy](https://www.newsonair.gov.in/delhi-begins-implementation-of-electric-vehicle-policy-2026), [SBI General on Uttar Pradesh road tax](https://www.sbigeneral.in/blog/motor-insurance/rto/uttar-pradesh-road-tax), [Acko on the no-claim bonus](https://www.acko.com/articles/car-insurance/why-is-ncb-so-important-in-car-insurance)
+- Acts read in full text: [Income-tax Act, 2025, Gazette copy](https://www.staffnews.in/wp-content/uploads/2025/08/THE-INCOME-TAX-ACT-2025-265620.pdf), [Finance Act, 2026, Gazette copy](https://www.caclubindia.com/ccifiles/271439.pdf), [Income Tax Department return guide](https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1)
+- GST thresholds and gold: [CBIC GST update](https://cbic-gst.gov.in/pdf/01062019-GST-An-Update.pdf), [GST Council FAQ on gems and jewellery](https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-fq-gems-jewellery.pdf), [BIS hallmarking](https://www.bis.gov.in/hallmarking-overview?lang=en)
+- Labour codes and gratuity: [Labour Ministry FAQs, March 2026](https://bombaychamber.com/wp-content/uploads/2026/03/a4ccf4c6d97c4f1f36a6d83f8c64213d.pdf)
+- Deposits, liquid funds and broker charges: [SBI term deposit rates](https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits), [liquid fund scheme document on AMFI](https://portal.amfiindia.com/spages/1557.pdf), [Tata Liquid Fund factsheet](https://www.tatamutualfund.com/system/files/2026-10/Tata%20Liquid%20Fund_0.pdf), [Zerodha charges](https://zerodha.com/charges/), [Groww pricing](https://groww.in/pricing)
+- Index and active funds: [SPIVA India scorecard, mid-year 2026](https://www.spglobal.com/spdji/en/documents/spiva/spiva-india-scorecard-mid-year-2026.pdf)
+- PPF rules: [SBI PPF FAQ](https://sbi.bank.in/web/faq-s/faq-public-provident-fund), [Department of Economic Affairs rate memo](https://dea.gov.in/files/budget_division_documents/R.pdf)
+- Bank lockers, 2025 directions: [RBI](https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13063), [Upstox on locker rents](https://upstox.com/news/personal-finance/latest-updates/bank-locker-charges-2026-sbi-vs-hdfc-vs-icici-which-bank-offers-the-cheapest-locker/article-190215)
+- Fraud rules at all banks: [RBI press release, 24 June 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63011), [Indian Cyber Crime Coordination Centre](https://i4c.mha.gov.in/)
+- Tax regime choice with an employer: [Taxmann on the CBDT clarification](https://taxmann.com/post/blog/employer-to-deduct-tax-as-per-new-tax-regime-if-employee-didnt-intimate-about-opting-of-old-regime-cbdt)
 
 Further reading: the community-run [India Investments wiki](https://www.indiainvestments.wiki).
 
@@ -78,6 +87,6 @@ Go to these for the current rule, and to check that a firm is registered.
 
 ## What rests on convention
 
-Some figures in this guide are rules of thumb, not rules: the 50/30/20 split, 750 as a good credit score, using under 30% of a card limit, a retirement fund of 25 to 33 times yearly spending, rent deposits, a 30-year title search, the 20/4/10 yardstick for a car, and keeping tax papers for eight years.
+Some figures in this guide are rules of thumb, not rules: the 50/30/20 split, 750 as a good credit score, using under 30% of a card limit, a retirement fund of 25 to 33 times yearly spending, rent deposits, a 30-year title search, the 20/4/10 yardstick for a car.
 
 Loan and card rate ranges come from comparison sites and move with each lender. Many sources above are summaries by news and finance sites, not the official text. Where a rule matters to a decision, read it at the official body.

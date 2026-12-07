@@ -38,7 +38,7 @@ Supporting pages:
 2. Clear credit card and personal loan debt before investing.
 3. Hold 3 to 6 months of spending as an emergency fund, more if your income is irregular.
 4. Buy health insurance and term insurance while young and healthy.
-5. Use PPF and the provident fund for the safe, tax-free part of long-term saving.
+5. Use PPF and the provident fund for the safe, largely tax-free part of long-term saving.
 6. Put long-term money to work according to your own risk profile, and leave it alone through falls.
 7. Start retirement saving now and raise it every year.
 8. Borrow only for things that last, and read the total cost first.

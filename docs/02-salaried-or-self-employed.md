@@ -26,10 +26,10 @@ Most of this guide applies to everyone. This page covers what differs depending 
   - Check the passbook on the EPFO site once a year.
   - Add a nominee online.
   - When you change jobs, transfer the balance. Do not withdraw it. Money taken out before five years of service is taxable, and the long-term growth is lost.
-- **Choose the tax regime** with your employer at the start of the year. You can choose differently when you file. See [Tax planning](08-tax.md).
+- **Tell your employer which tax regime to use** for deducting tax each year. If you say nothing, the employer uses the new regime. You can choose differently when you file, but the old regime can be chosen only in a return filed by the due date. See [Tax planning](08-tax.md).
 - **Form 16** is the employer's certificate of salary paid and tax deducted. It arrives by 15 June and is the basis of your return. For salary earned from April 2026 it is renamed Form 130. Compare it with the Annual Information Statement before filing.
 - **Know the group health policy:** the amount, who is covered and whether parents can be added. Keep your own policy as well. See [Insurance](05-insurance.md).
-- **An employer's contribution to NPS** is deductible in both tax regimes, if your employer offers it. For private-sector staff the limit is reported as 14% of basic pay under the new regime and 10% under the old one.
+- **An employer's contribution to NPS** is deductible in both tax regimes, if your employer offers it. The limit is 14% of salary under the new regime. Under the old regime it is 10% for private-sector staff and 14% for government staff.
 - **Notice period and emergency fund go together.** The fund should cover the gap between one job ending and the next one paying.
 
 ## If you are self-employed or freelance
@@ -38,8 +38,8 @@ Most of this guide applies to everyone. This page covers what differs depending 
 - **Pay yourself a fixed monthly amount** from that account into your personal one. It turns irregular income into something you can budget on.
 - **Set tax aside from every payment received.** Nobody deducts it for you, apart from the tax some clients deduct at source.
 - **Advance tax** is due in four instalments, in June, September, December and March, once the year's tax, after tax already deducted at source, is ₹10,000 or more. The dates are in [NUMBERS.md](../NUMBERS.md). People on the presumptive scheme can pay it all in one instalment by 15 March.
-- **The presumptive scheme** lets professionals treat half of their receipts as income, without keeping full books. It applies up to ₹50 lakh of receipts, or ₹75 lakh when no more than 5% of receipts are in cash. Small businesses have a similar scheme based on a fixed share of turnover.
-- **GST registration** is required once yearly receipts for services cross ₹20 lakh, or ₹10 lakh in some hill and north-eastern states.
+- **The presumptive scheme** lets people in the professions the law lists, such as law, medicine, engineering, architecture, accountancy, technical consultancy, interior decoration and information technology, declare at least half of their receipts as income without keeping full books. It applies up to ₹50 lakh of receipts, or ₹75 lakh when no more than 5% of receipts are in cash. Other freelancers and small businesses have a similar scheme based on a fixed share of turnover.
+- **GST registration** is required once yearly receipts for services cross ₹20 lakh, or ₹10 lakh in Manipur, Mizoram, Nagaland and Tripura.
 - **Tax deducted by clients** shows in your Annual Information Statement. Claim it when you file.
 - **File a return every year, on time.** For you it is the only income proof there is. Loans, visas, term insurance and credit cards all depend on it.
 - **Build your own benefits.** An employee gets these by default; you have to buy or fund each one:

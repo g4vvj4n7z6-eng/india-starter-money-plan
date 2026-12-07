@@ -19,7 +19,7 @@ The habits that everything else in this guide rests on. None of them needs an ac
 
 ## Clear expensive debt before investing
 
-- A credit card balance can cost up to about 45% a year. No investment in this guide earns that.
+- A credit card balance at a large issuer costs up to 45% a year, and some cards charge more. No investment in this guide earns that.
 - Personal loans and app loans come next. See [Credit and loans](10-credit-and-loans.md).
 
 ## Give every goal a date and an amount

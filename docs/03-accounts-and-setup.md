@@ -11,7 +11,7 @@ Which accounts to open, what papers they need, and the order that saves time.
 | Savings bank | A large bank that also offers PPF online | Depends on the minimum balance | Same day to 3 days, by video KYC |
 | PPF | The same bank's net banking, or a post office | Free; minimum ₹500 a year | Minutes online |
 | Demat + trading | One application at a broker opens both | Opening is usually free; yearly fee ₹0 to ₹300 plus GST | 1 to 3 days |
-| Mutual funds | No separate account; the demat KYC covers it | Free | Same day |
+| Mutual funds | No demat account is needed; a KYC done once is valid across fund houses | Free | Same day |
 | Bank locker | The branch that holds your savings account | Yearly rent plus 18% GST; see [Bank locker](#bank-locker) | Same week, or a waiting list |
 
 ## Papers needed
@@ -37,9 +37,9 @@ Which accounts to open, what papers they need, and the order that saves time.
 Needed once you hold physical metal.
 
 - Banks rarely give lockers to non-customers, so apply at the branch that holds your savings account.
-- Rent depends on the bank, the city and the locker size. A small locker runs from about ₹1,000 to ₹5,000 a year, plus 18% GST and a one-time registration fee. Ask the branch for its current tariff.
+- Rent depends on the bank, the city and the locker size. At one large public bank a small locker is reported at about ₹1,200 to ₹4,000 a year depending on the branch, plus 18% GST. Some banks also charge a one-time registration fee. Ask the branch for its current tariff.
 - RBI lets the bank take a fixed deposit at allotment that covers three years of rent plus break-open charges.
-- You sign a locker agreement on stamp paper and get one key. The bank holds the second.
+- You sign a locker agreement on stamp paper and get the locker key. The bank keeps its own master key.
 - **The bank does not insure the contents.** If the loss is the bank's fault (fire, theft, building collapse, staff fraud), it pays at most 100 times the yearly rent. On a ₹1,500 locker that is ₹1.5 lakh.
 - Nothing is paid for floods, earthquakes or your own negligence. Cover beyond the bank's limit needs a separate jewellery or locker insurance policy.
 - Keep a list and photos of the contents, with the purchase invoices stored somewhere else.

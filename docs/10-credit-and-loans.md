@@ -19,7 +19,7 @@ Borrowing is a tool. Used well it buys a home or an education. Used badly it is 
 ## Credit cards
 
 - **Pay the total amount due, not the minimum due.** Paying the minimum keeps the account in good standing but charges interest on the rest.
-- Interest on unpaid balances runs up to about 3.75% a month, which is 45% a year before interest is charged on interest. Some cards charge less.
+- Interest on unpaid balances runs up to about 3.75% a month, which is 45% a year before interest is charged on interest. That is the top rate at one of the largest issuers; some cards charge less and a few charge more.
 - The interest-free period applies only when the previous bill was paid in full. Carry a balance and new purchases attract interest from the day you make them.
 - Cash withdrawn on a card carries a fee and interest from the first day.
 - Setting up automatic payment of the full bill removes the risk of a missed date.
@@ -40,7 +40,7 @@ Typical yearly interest rates. Lenders set their own, so check the current figur
 | Education loan | About 7 to 10% at a large public bank; about 10% and up at specialist lenders | Often a co-borrower, sometimes collateral |
 | Vehicle loan | About 8.5 to 9.5% for a new car at a large public bank; 10.5 to 16% for a used car; 12 to 16% for a two-wheeler | The vehicle |
 | Personal loan | About 10 to 15% at a large public bank, and higher at other lenders | Nothing |
-| Credit card balance | Up to about 45% | Nothing |
+| Credit card balance | Up to about 45% at a large issuer | Nothing |
 
 Before signing any loan, find out:
 

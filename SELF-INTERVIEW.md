@@ -63,8 +63,7 @@ This is a general discovery checklist, not any firm's actual form, and answering
 
 A registered adviser or portfolio manager is required to gather these before recommending anything. You do not need them for a self-interview, but expect to be asked.
 
-- PAN, Aadhaar, bank proof and the source of your funds.
-- Whether you are politically exposed or tax-resident in another country.
+- PAN, proof of identity and address, and bank details.
 - A signed risk-profile questionnaire.
 
 ## Turning the answers into one page

@@ -12,7 +12,7 @@ Once everything is set up, the whole system needs a few fixed dates a year.
 | Policy anniversaries | Term and health premiums, by auto-debit |
 | Whenever cash builds up | Lump sum into funds, shares or metal |
 | By 31 March | Review the year's realised gains and losses; old-regime filers finish deductible payments |
-| July | Income tax return, reporting capital gains and dividends |
+| July (31 August for a business or professional return without audit) | Income tax return, reporting capital gains and dividends |
 | Once a year | Check nominees, read the consolidated account statement, visit the locker, and top up the emergency fund if spending has gone up |
 
 ## What is fixed and what is open

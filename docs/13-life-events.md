@@ -21,7 +21,7 @@ What changes in your money when life changes. Each event below lists what to loo
 
 ## Moving out and renting
 
-- Budget for a security deposit, commonly two to six months of rent depending on the city, and sometimes more. It is set by local custom, not by a national rule.
+- Budget for a security deposit of several months' rent. The amount varies widely by city.
 - Sign a written rent agreement and pay rent by bank transfer.
 - Raise the emergency fund. It is sized on spending, and spending has just gone up.
 - Under the old tax regime, rent paid can reduce tax through house rent allowance.
@@ -51,8 +51,8 @@ What changes in your money when life changes. Each event below lists what to loo
 
 - Raise term and health cover before or soon after the birth, and add the child to the health policy.
 - Write or update the will and name a guardian.
-- Education costs have risen faster than general inflation. Treat higher education as a dated goal with its own money.
-- For a daughter, the government's Sukanya Samriddhi scheme pays 8.2% tax-free (rate for October to December 2026) and can be opened until she is 10.
+- Education costs rise every year, and fees for professional courses can jump sharply. Treat higher education as a dated goal with its own money.
+- For a daughter, the government's Sukanya Samriddhi scheme pays 8.2% (rate for October to December 2026) and can be opened until she is 10.
 
 ## Supporting parents
 

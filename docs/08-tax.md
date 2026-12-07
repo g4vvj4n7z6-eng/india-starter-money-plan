@@ -25,7 +25,7 @@ Tax planning here means knowing how each part of the plan is taxed and using the
 | Liquid fund | No deduction | Not taxed until you withdraw | Gain taxed at your slab rate |
 | PPF | Old-regime deduction | Tax-free | Tax-free |
 | Term insurance | Old-regime deduction | Not applicable | Payout to nominees is tax-free |
-| Health insurance | Old-regime deduction | Not applicable | Claims are not income |
+| Health insurance | Old-regime deduction | Not applicable | Claim payments for treatment are generally not treated as income |
 | Equity funds and shares | No deduction | Not taxed until you sell; dividends taxed at your slab rate | 20% if held under a year; 12.5% on gains above ₹1.25 lakh if held longer |
 | Physical gold and silver | 3% GST on purchase | Not taxed until you sell | Slab rate if held under 24 months; 12.5% if held longer |
 
@@ -41,11 +41,11 @@ A 4% cess is added to every tax figure.
 
 ## Housekeeping
 
-- **File a return every year, even when the tax is nil.** For most salaried people the date is 31 July. A return carries losses forward, gets deducted tax refunded, and serves as income proof for loans, visas and term insurance.
+- **File a return every year, even when the tax is nil.** For most salaried people the date is 31 July. For freelancers and businesses whose accounts need no audit it is 31 August. A return carries losses forward, gets deducted tax refunded, and serves as income proof for loans, visas and term insurance.
 - **Check the Annual Information Statement before filing.** It lists the interest, dividends and sales that banks, fund houses and brokers have already reported against your PAN.
 - **Tax deducted at source is not the final tax.** Banks deduct it on deposit interest above a yearly threshold; it is adjusted or refunded when you file.
 - **Advance tax** applies when the tax still due after deductions at source is ₹10,000 or more in a year, which a large capital gain or freelance income can cause. It is paid in four instalments; see [NUMBERS.md](../NUMBERS.md).
-- **Freelancers and professionals** can use the presumptive scheme, which treats half of receipts as income. It applies up to ₹50 lakh of receipts, or ₹75 lakh when no more than 5% of receipts are in cash. GST registration is required once yearly receipts for services cross ₹20 lakh, or ₹10 lakh in some hill and north-eastern states.
+- **Freelancers.** People in the professions the law lists, such as law, medicine, engineering, architecture, accountancy, technical consultancy, interior decoration and information technology, can use the presumptive scheme and declare at least half of their receipts as income. It applies up to ₹50 lakh of receipts, or ₹75 lakh when no more than 5% of receipts are in cash. GST registration is required once yearly receipts for services cross ₹20 lakh, or ₹10 lakh in Manipur, Mizoram, Nagaland and Tripura.
 - **Keep the paperwork:** metal invoices, the broker's and fund house's capital gains statements, premium receipts and the PPF passbook.
 
 Anything outside this, such as property, foreign income or a business, is a question for a chartered accountant.
