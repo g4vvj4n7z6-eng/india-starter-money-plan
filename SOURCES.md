@@ -2,6 +2,8 @@
 
 Figures in this guide were last checked in December 2026. Rates, premiums, fees and tax rules change, so check the source before acting on a number.
 
+The Reserve Bank raised its repo rate from 5.5% to 6% on 4 December 2026. Loan and deposit rates quoted in this guide were collected around that date and will move with it.
+
 - Emergency fund and liquid funds: [DICGC guide to deposit insurance](https://dicgc.org.in/node/120), [Value Research on liquid funds](https://www.valueresearchonline.com/learn/debt-funds/best-liquid-mutual-funds/), [Univest liquid fund review, September 2026](https://univest.in/blogs/bank-of-india-liquid-fund-direct-growth-review-2026), [Business Standard on FD rates, January 2026](https://www.business-standard.com/finance/personal-finance/fixed-deposit-rates-in-mid-jan-2026-at-5-8-check-best-bank-offers-126011600520_1.html)
 - PPF rate, October to December 2026: [Business Today](https://www.businesstoday.in/personal-finance/story/small-savings-scheme-interest-rates-unchanged-for-q3-fy27-check-ppf-scss-ssy-rates-558892-2026-09-30), [Free Press Journal](https://www.freepressjournal.in/business/small-savings-interest-rates-unchanged-for-oct-dec-ppf-at-71-per-cent-nsc-at-77-pc)
 - Term premiums: [Policybazaar term calculator](https://www.policybazaar.com/life-insurance/term-insurance-calculator/), [Ditto premium chart](https://joinditto.in/articles/term-insurance/term-insurance-premium-chart/), [OnePaisa comparison](https://www.onepaisa.in/articles/2-crore-term-insurance-premium-comparison)
@@ -29,6 +31,15 @@ Figures in this guide were last checked in December 2026. Rates, premiums, fees 
 - Nominees and wills: [Supreme Court, Shakti Yezdani v. Jayanand Salgaonkar, 2023](https://api.sci.gov.in/supremecourt/2017/3101/3101_2017_7_1501_49073_Judgement_14-Dec-2023.pdf), [Moneylife on four bank nominees](https://www.moneylife.in/article/up-to-4-nominee-options-for-bank-accounts-lockers-from-1st-november-to-boost-transparency-and-ease-for-depositors/78644.html), [Registration Act, 1908](https://indiacode.nic.in/bitstream/123456789/18876/1/a1908-16.pdf)
 - Fraud liability: [RBI circular of 6 July 2017](https://rbi.org.in/Scripts/NotificationUser.aspx?Id=11040&Mode=0), [RBI amendment directions of 24 June 2026, in force from 1 January 2027](https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0)
 - Fraud safety: [NPCI UPI safety shield](https://npci.org.in/what-we-do/upi/upi-safety-shield), [ThePrint on the cyber crime centre's advisory about arrests by video call](https://theprint.in/india/cbi-ed-police-dont-arrest-people-through-video-calls-indian-cyber-crime-coordination-centre/2299608)
+- Repo rate: [RBI monetary policy statement, 4 December 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116)
+- Home loan rules: [RBI on resetting floating-rate instalments](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12529), [RBI on returning property documents](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12535), [Paisabazaar on processing fees](https://www.paisabazaar.com/home-loan/home-loan-processing-fees-charges/)
+- Home loan tax: [Indian Home Buyer on old and new regimes](https://indianhomebuyer.com/learn/home-loan-tax-deductions-old-vs-new-regime-2026/), [CalcGuru](https://calcguru.in/home-loan-tax-benefit-new-regime-24b-80c-80eea/)
+- Tax deducted on a property purchase: [Income Tax Department](https://www.incometaxindia.gov.in/w/tds-purchase-of-immovable-property), [Taxmann on Form 141](https://www.taxmann.com/post/blog/tds-on-purchase-of-property-form-141)
+- GST on homes: [Housing.com](https://housing.com/news/gst-on-under-construction-properties-comprehensive-guide/)
+- Buyer protection under RERA: [Ministry of Housing and Urban Affairs](https://www.mohua.gov.in/static/uploads/2026/01/bd301540fbe711d6c1f962008745848d.pdf)
+- Housing subsidy: [PMAY-U 2.0 interest subsidy scheme](https://pmaymis.gov.in/PMAYMIS2_2024/PmayISS.aspx)
+- Rental yields: [Business Today on ANAROCK data, August 2026](https://www.businesstoday.in/personal-finance/real-estate/story/top-housing-markets-deliver-up-to-125-price-appreciation-rental-yields-rise-by-100-bps-anarock-547053-2026-08-04)
+- Tax on selling a home: [Business Today](https://www.businesstoday.in/personal-finance/tax/story/selling-a-property-this-year-why-the-new-12-5-capital-gains-tax-may-not-always-reduce-your-tax-bill-544462-2026-07-22), [ClearTax on the reinvestment relief](https://cleartax.in/s/section-54-capital-gains-exemption)
 
 Further reading: the community-run [India Investments wiki](https://www.indiainvestments.wiki).
 
@@ -47,6 +58,6 @@ Go to these for the current rule, and to check that a firm is registered.
 
 ## What rests on convention
 
-Some figures in this guide are rules of thumb, not rules: the 50/30/20 split, 750 as a good credit score, using under 30% of a card limit, instalments at 40 to 50% of income, a retirement fund of 25 to 33 times yearly spending, rent deposits, and keeping tax papers for eight years.
+Some figures in this guide are rules of thumb, not rules: the 50/30/20 split, 750 as a good credit score, using under 30% of a card limit, instalments at 40 to 50% of income, a retirement fund of 25 to 33 times yearly spending, rent deposits, a 30-year title search, and keeping tax papers for eight years.
 
 Loan and card rate ranges come from comparison sites and move with each lender. Many sources above are summaries by news and finance sites, not the official text. Where a rule matters to a decision, read it at the official body.

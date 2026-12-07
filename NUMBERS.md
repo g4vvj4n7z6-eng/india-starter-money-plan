@@ -244,4 +244,52 @@ Credit card balance of ₹50,000 at 3.5% a month:
 | Interest over a year, if nothing is paid and interest compounds | ₹25,553 |
 | Effective yearly rate | about 51% |
 
+## Home loan
+
+Monthly instalment for each ₹1 lakh borrowed:
+
+| Rate | 15 years | 20 years | 25 years | 30 years |
+|---|---|---|---|---|
+| 7.5% | ₹927 | ₹806 | ₹739 | ₹699 |
+| 8.5% | ₹985 | ₹868 | ₹805 | ₹769 |
+| 9.5% | ₹1,044 | ₹932 | ₹874 | ₹841 |
+
+₹50,00,000 at 8.5%, by term:
+
+| Term | Monthly instalment | Total interest |
+|---|---|---|
+| 15 years | ₹49,237 | ₹38,62,656 |
+| 20 years | ₹43,391 | ₹54,13,879 |
+| 25 years | ₹40,261 | ₹70,78,406 |
+| 30 years | ₹38,446 | ₹88,40,443 |
+
+A half-point rise at the start of a ₹50,00,000 loan over 20 years, from 8.5% to 9%:
+
+| Choice | Monthly instalment | Months | Total interest |
+|---|---|---|---|
+| Before the rise | ₹43,391 | 240 | ₹54,13,879 |
+| Raise the instalment | ₹44,986 | 240 | ₹57,96,711 |
+| Keep the instalment and extend the term | ₹43,391 | 268 | about ₹66 lakh |
+
+Paying early, ₹50,00,000 at 8.5% over 20 years. Extra amounts are paid at the end of each year:
+
+| Approach | Months to finish | Total interest |
+|---|---|---|
+| Instalments only | 240 | ₹54,13,879 |
+| One extra instalment each year | 201 | ₹43,84,740 |
+| ₹1,00,000 extra each year | 168 | ₹35,58,489 |
+| Instalment raised by 5% each year | 147 | ₹34,62,167 |
+
+How a ₹48,00,000 loan at 8.5% over 20 years is repaid. The instalment is ₹41,656 throughout:
+
+| Year | Interest paid in the year | Loan repaid in the year | Balance at year end |
+|---|---|---|---|
+| 1 | ₹4,04,335 | ₹95,531 | ₹47,04,469 |
+| 5 | ₹3,65,811 | ₹1,34,055 | ₹42,30,105 |
+| 10 | ₹2,95,123 | ₹2,04,743 | ₹33,59,703 |
+| 15 | ₹1,87,163 | ₹3,12,704 | ₹20,30,339 |
+| 20 | ₹22,274 | ₹4,77,593 | nil |
+
+Cash needed to buy a ₹60,00,000 ready home with an 80% loan: down payment ₹12,00,000, stamp duty and registration at 7% ₹4,20,000, processing fee at 0.5% plus GST ₹28,320, a total of ₹16,48,320. See [Buying a home](docs/11-buying-a-home.md).
+
 Sources are listed in [SOURCES.md](SOURCES.md).

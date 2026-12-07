@@ -49,6 +49,7 @@ A goal without a date cannot be planned for, and money without a goal tends to g
 7. [Tax planning](08-tax.md).
 8. [Retirement](09-retirement.md).
 9. [Credit and loans](10-credit-and-loans.md).
-10. [Life events](11-life-events.md).
-11. [Paperwork and safety](12-paperwork-and-safety.md).
-12. [Yearly routine](13-yearly-routine.md).
+10. [Buying a home](11-buying-a-home.md).
+11. [Life events](12-life-events.md).
+12. [Paperwork and safety](13-paperwork-and-safety.md).
+13. [Yearly routine](14-yearly-routine.md).

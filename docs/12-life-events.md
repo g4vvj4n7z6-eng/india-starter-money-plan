@@ -42,12 +42,10 @@ What changes in your money when life changes. Each event below lists what to loo
 
 ## Buying a home
 
-- Lenders can finance up to 90% of the property's value for a loan up to ₹30 lakh, 80% up to ₹75 lakh and 75% above that. The rest is your down payment.
-- Stamp duty and registration add roughly 5 to 9% on top, varying by state, and are generally paid from your own money, not the loan. Furnishing and moving add more.
-- Check that the project is registered with the state's real estate regulator, and have a lawyer check the title.
-- Compare the instalment with the rent for a similar home. In most Indian cities rent is a small share of the price each year, well below loan interest rates, so buying costs more month to month in the early years.
+- This has its own chapter: [Buying a home](11-buying-a-home.md).
 - Do not empty the emergency fund for the down payment.
 - A home loan usually needs term cover large enough to clear it.
+- Update nominees and the will once the home is yours.
 
 ## Children
 

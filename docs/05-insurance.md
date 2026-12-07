@@ -70,4 +70,4 @@ Health insurance and medical insurance are the same thing; insurers and hospital
 
 ## When to review cover
 
-Review all cover at marriage, a birth, a home loan and each large rise in income. See [Life events](11-life-events.md).
+Review all cover at marriage, a birth, a home loan and each large rise in income. See [Life events](12-life-events.md).
