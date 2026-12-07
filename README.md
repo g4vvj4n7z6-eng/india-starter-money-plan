@@ -1,0 +1,171 @@
+# India Starter Money Plan
+
+A step-by-step setup plan for someone in their mid-20s in India who is starting from zero. It covers which accounts to open, in what order, and how five common building blocks work:
+
+1. PPF (Public Provident Fund)
+2. Term insurance till age 60
+3. Mutual funds bought as lump sums (no SIP)
+4. Shares
+5. Physical gold and silver, kept in a bank locker
+
+> **Educational only.** This is not investment, tax or insurance advice, and the author is not a licensed adviser. The plan explains how each part works and what it costs. It does not say how much to put where, or which fund, share, insurer, bank or broker to choose. Those decisions are yours.
+
+**Figures last checked: December 2026.** Interest rates, premiums, fees and tax rules change. Check the linked sources before acting on any number here.
+
+## Contents
+
+- [Before you start](#before-you-start)
+- [Accounts to open](#accounts-to-open)
+- [Papers needed](#papers-needed)
+- [Order of setup](#order-of-setup)
+- [The five parts](#the-five-parts)
+- [Bank locker](#bank-locker)
+- [Yearly routine](#yearly-routine)
+- [What is fixed and what is open](#what-is-fixed-and-what-is-open)
+- [What the numbers look like](#what-the-numbers-look-like)
+- [Sources](#sources)
+
+## Before you start
+
+Three things usually come before any investing:
+
+- **A cash buffer.** Typically 3 to 6 months of spending in a savings account, so a bad month never forces a sale. Nothing else in this plan is both quick and safe to withdraw.
+- **Your own health insurance**, not only an employer's or a parent's policy.
+- **No expensive debt.** Credit card balances and personal loans cost more than investments earn.
+
+## Accounts to open
+
+| Account | Where | Cost | Time |
+|---|---|---|---|
+| Savings bank | A large bank that also offers PPF online | Depends on the minimum balance | Same day to 3 days, by video KYC |
+| PPF | The same bank's net banking, or a post office | Free; minimum ₹500 a year | Minutes online |
+| Demat + trading | One application at a broker opens both | Opening is usually free; yearly fee ₹0 to ₹300 plus GST | 1 to 3 days |
+| Mutual funds | No separate account; the demat KYC covers it | Free | Same day |
+| Bank locker | The branch that holds your savings account | Yearly rent plus 18% GST; see [Bank locker](#bank-locker) | Same week, or a waiting list |
+
+## Papers needed
+
+- PAN
+- Aadhaar, with your mobile number linked to it
+- A passport photo
+- A signature on white paper
+- A cancelled cheque or bank statement
+- Income proof for the term plan: salary slips and Form 16, or two to three years of tax returns if self-employed
+
+## Order of setup
+
+1. **Bank account.** An existing salary account works.
+2. **PPF**, the same day, from net banking.
+3. **Term insurance**, applied for in the same week, because the medical test and approval take 1 to 3 weeks.
+4. **Demat and trading**, with only the equity segment switched on. The derivatives segment needs separate income proof and can stay off.
+5. **Bank locker.** Apply early if the branch has a waiting list, otherwise before the first metal purchase.
+6. **Nominees** on every account and policy.
+
+## The five parts
+
+### 1. PPF
+
+- Deposit ₹500 to ₹1.5 lakh in each financial year. More than ₹1.5 lakh is not accepted.
+- The rate is set by the government every quarter. It is 7.1% for October to December 2026 and has been 7.1% since April 2020.
+- Interest and the maturity amount are tax-free.
+- The account runs for 15 full financial years after the year you open it. One opened before 31 March 2027 matures on 1 April 2042.
+- **Deposit by the 5th of April.** Interest is paid on the lowest balance between the 5th and the end of each month, so a later deposit earns nothing for that month.
+- Partial withdrawals start only from the 7th year. One person can hold only one PPF account.
+- PPF deposits count toward the old tax regime's ₹1.5 lakh deduction. The default new regime does not give that deduction.
+
+### 2. Term insurance
+
+- Pure term cover pays the sum assured if you die during the term and nothing if you survive it. That is why it is cheap.
+- **Insurers cap cover by income**, at roughly 20 to 25 times annual income for people under 35. A ₹2 crore cover needs about ₹8 to 10 lakh of provable yearly income.
+- Indicative premium for a 26-year-old non-smoking man, ₹2 crore, cover till 60: about ₹13,200 to ₹16,300 a year. See [NUMBERS.md](NUMBERS.md) for where this comes from.
+- Cover till 65 costs about 25% more. Smokers pay 40 to 100% more. Women pay about 15 to 20% less.
+- There has been no GST on individual term premiums since 22 September 2025.
+- "Return of premium" variants cost about double for the same cover.
+- **Fill the proposal form truthfully**: smoking, alcohol, illnesses, family history, other policies. Hidden facts are the main reason claims are rejected.
+- Compare insurers on the claim settlement ratio in the IRDAI annual report and on premium for the same cover and term. Buying online direct is cheaper than through an agent.
+- Name nominees with a percentage split, using names exactly as on Aadhaar. Parents, spouse and children are beneficial nominees, so the money is theirs outright.
+- You get 30 days after the policy arrives to cancel for a refund.
+- Tell your nominees the insurer's name and policy number. A claim can only be made if they know the policy exists.
+
+### 3. Mutual funds, bought as lump sums
+
+- Every fund has a "direct" plan and a "regular" plan. Direct plans carry lower yearly fees because no distributor is paid.
+- The "growth" option reinvests gains instead of paying them out.
+- A lump-sum purchase is a one-time order of any amount above the fund's minimum, typically ₹100 to ₹5,000. Nothing recurs.
+- Index funds track a market index and charge about 0.1 to 0.3% a year. Actively managed funds charge more, and most large-cap ones have not beaten the index after fees.
+- Many equity funds charge an exit load of about 1% if you sell within a year.
+- Tax on equity funds: 20% on gains if sold within a year. After a year, 12.5% on gains above ₹1.25 lakh in a financial year.
+- Equity is not guaranteed. Large-cap indices fell about 50% in 2008 and about 38% in March 2020.
+
+### 4. Shares
+
+- Shares are bought through the trading account and held in the demat account. "Delivery" means you buy and hold; this plan uses nothing else.
+- Brokerage on delivery is zero at some discount brokers and a percentage at others. Check the broker's own tariff page.
+- Other costs: 0.1% securities transaction tax on each side, stamp duty on purchases, and a depository fee of roughly ₹13 to ₹16 for each stock sold.
+- A Basic Services Demat Account has no yearly fee while holdings stay under ₹4 lakh.
+- Tax on gains is the same as for equity funds. Dividends are taxed at your slab rate.
+- A single share can go to zero. A diversified fund cannot, short of the whole market failing.
+
+### 5. Physical gold and silver
+
+- Coins and bars of 999 purity with a BIS hallmark are the standard. Check the hallmark code in the BIS Care app.
+- 3% GST is charged on purchase, plus the seller's premium. Coins and bars cost less in charges than jewellery, which adds making charges.
+- Banks sell coins but do not buy them back. Jewellers and bullion dealers buy back at a discount.
+- Between GST, the premium and the buyback discount, metal is worth less than you paid on the day you buy it. The price has to rise by that much before you break even.
+- Keep every invoice. It proves purity and purchase price when you sell.
+- PAN is required for purchases of ₹2 lakh or more, and cash is not allowed at that level.
+- Tax: your slab rate on gains if sold within 24 months, 12.5% after that.
+
+## Bank locker
+
+Needed once you hold physical metal.
+
+- Banks rarely give lockers to non-customers, so apply at the branch that holds your savings account.
+- Rent depends on the bank, the city and the locker size. A small locker runs from about ₹1,000 to ₹5,000 a year, plus 18% GST and a one-time registration fee. Ask the branch for its current tariff.
+- RBI lets the bank take a fixed deposit at allotment that covers three years of rent plus break-open charges.
+- You sign a locker agreement on stamp paper and get one key. The bank holds the second.
+- **The bank does not insure the contents.** If the loss is the bank's fault (fire, theft, building collapse, staff fraud), it pays at most 100 times the yearly rent. On a ₹1,500 locker that is ₹1.5 lakh.
+- Nothing is paid for floods, earthquakes or your own negligence. Cover beyond the bank's limit needs a separate jewellery or locker insurance policy.
+- Keep a list and photos of the contents, with the purchase invoices stored somewhere else.
+- Visit at least once a year. A locker left unused for years can be broken open after notice.
+- Add a nominee, or hold it jointly with a family member.
+
+## Yearly routine
+
+| When | What |
+|---|---|
+| 1 to 5 April | PPF deposit |
+| Policy anniversary | Term premium, by auto-debit |
+| Whenever cash builds up | Lump sum into funds, shares or metal |
+| July | Income tax return, reporting capital gains and dividends |
+| Once a year | Check nominees, read the consolidated account statement, visit the locker |
+
+## What is fixed and what is open
+
+- **Fixed by the rules:** the term premium, and PPF up to ₹1.5 lakh a year.
+- **Open, and yours to decide:** the split between funds, shares and metal, and which ones to buy.
+
+## What the numbers look like
+
+All figures assume the stated rate holds for the whole period, which it will not. Full workings are in [NUMBERS.md](NUMBERS.md).
+
+| Deposit each April for 15 years | PPF at 7.1% | Equity at 10% | Equity at 12% |
+|---|---|---|---|
+| ₹10,000 a year | ₹2.71 lakh | ₹3.49 lakh | ₹4.18 lakh |
+| ₹1,50,000 a year | ₹40.68 lakh | ₹52.42 lakh | ₹62.63 lakh |
+
+PPF is government-backed and tax-free. The equity columns are before tax and are not guaranteed.
+
+## Sources
+
+- PPF rate, October to December 2026: [Business Today](https://www.businesstoday.in/personal-finance/story/small-savings-scheme-interest-rates-unchanged-for-q3-fy27-check-ppf-scss-ssy-rates-558892-2026-09-30), [Free Press Journal](https://www.freepressjournal.in/business/small-savings-interest-rates-unchanged-for-oct-dec-ppf-at-71-per-cent-nsc-at-77-pc)
+- Term premiums: [Policybazaar term calculator](https://www.policybazaar.com/life-insurance/term-insurance-calculator/), [Ditto premium chart](https://joinditto.in/articles/term-insurance/term-insurance-premium-chart/), [OnePaisa comparison](https://www.onepaisa.in/articles/2-crore-term-insurance-premium-comparison)
+- Demat charges: [Zerodha annual maintenance charge](https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge)
+- Gold and silver tax: [MMTC-PAMP](https://www.mmtcpamp.com/blog/blog-detail/gold-taxation-rules-india), [Kotak Neo](https://www.kotakneo.com/news/market-news/gold-silver-tax-rules-post-budget-2026/)
+- Bank lockers: [RBI safe deposit locker directions](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12146&Mode=0), [SBI safe deposit lockers](https://sbi.bank.in/en/web/personal-banking/information-services/kyc-guidelines/safe-deposit-lockers)
+
+Further reading: the community-run [India Investments wiki](https://www.indiainvestments.wiki).
+
+## Licence
+
+Text is released under [CC BY 4.0](LICENSE). Corrections are welcome through issues and pull requests.

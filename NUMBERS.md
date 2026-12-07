@@ -1,0 +1,97 @@
+# The numbers
+
+Workings behind the figures in the [README](README.md). Checked December 2026.
+
+Every table assumes one rate held constant for the whole period. Real rates and returns move every year, so read these as illustrations, not forecasts.
+
+## Formula
+
+For a deposit `P` made at the start of each year for `n` years at yearly rate `r`:
+
+```
+value = P × ((1 + r)^n − 1) / r × (1 + r)
+```
+
+For a single amount `A` left alone for `n` years:
+
+```
+value = A × (1 + r)^n
+```
+
+## PPF, 15 yearly deposits made by 5 April
+
+| Yearly deposit | Total put in | At 6.5% | At 7.1% | At 7.5% |
+|---|---|---|---|---|
+| ₹10,000 | ₹1,50,000 | ₹2,57,540 | ₹2,71,214 | ₹2,80,772 |
+| ₹1,50,000 | ₹22,50,000 | ₹38,63,102 | ₹40,68,209 | ₹42,11,586 |
+
+7.1% is the rate for October to December 2026. PPF interest and maturity are tax-free.
+
+### Opening the account part-way through a year
+
+The 15 years are counted from the end of the financial year in which the account is opened. So an account opened in December 2026 matures on 1 April 2042 and can take 16 deposits: one in the opening year and 15 more each April.
+
+- The opening-year deposit earns interest only for the months left. ₹1,50,000 deposited in December earns about ₹2,660 that year instead of ₹10,650.
+- With all 16 deposits of ₹1,50,000 at 7.1%, the maturity value is about ₹44.95 lakh on ₹24 lakh put in.
+
+### Cost of a late deposit
+
+A deposit made after the 5th earns no interest for that month. On ₹1,50,000 at 7.1%, each missed month costs about ₹890.
+
+## Equity, 15 yearly deposits of ₹1,50,000
+
+Total put in: ₹22,50,000.
+
+| Average yearly return | Value | After tax if sold at once |
+|---|---|---|
+| 8% | ₹43,98,642 | ₹41,45,687 |
+| 10% | ₹52,42,459 | ₹48,84,027 |
+| 12% | ₹62,62,992 | ₹57,76,993 |
+| 14% | ₹74,97,053 | ₹68,56,796 |
+
+- Tax is 12.5% on gains above ₹1.25 lakh, assuming everything is sold in one financial year.
+- Fund fees are not deducted. An index fund takes about 0.1 to 0.3% a year off the return; a regular-plan active fund takes 1 to 2%.
+- 10 to 12% is roughly what large Indian companies have returned over long periods. The worst 15-year stretches have ended close to PPF-level returns.
+- These are averages. Individual years have ranged from about −50% to well above +50%.
+
+## Why the monthly amount matters more than the first lump sum
+
+| | After 15 years at 10% | At 12% |
+|---|---|---|
+| ₹1,00,000 once, left alone | ₹4,17,725 | ₹5,47,357 |
+| ₹40,000 at the start of every month | ₹1,67,16,971 | ₹2,01,83,040 |
+
+The monthly rows use the yearly rate divided by 12, compounded monthly. Before tax.
+
+## Inflation
+
+At 5 to 6% inflation, ₹60 lakh fifteen years from now buys what about ₹25 to ₹29 lakh buys today. The same shrinkage applies to every figure on this page.
+
+## Term insurance premiums
+
+Published comparison-site figures for a healthy non-smoking man, ₹2 crore cover, yearly premium, base plan without riders. These are indicative, taken before underwriting.
+
+### Cover till 60
+
+| Entry age | Lowest yearly premium | Source |
+|---|---|---|
+| 25 | ₹12,752 | Policybazaar calculator |
+| 26 | about ₹13,200 to ₹13,400 | Estimated between the two published rows |
+| 30 | ₹15,900 | Policybazaar calculator |
+
+Across large insurers, expect roughly ₹13,200 to ₹16,300 at age 26. That range is an estimate, scaled from the till-65 figures below.
+
+### Cover till 65, entry age 25
+
+| Plan | Yearly premium |
+|---|---|
+| SBI Life eShield Next | about ₹16,500 |
+| Bajaj Life eTouch II | about ₹16,800 |
+| Tata AIA Sampoorna Raksha Promise | about ₹17,000 |
+| Axis Max Life Smart Term Plan Plus | about ₹17,200 |
+| ICICI Pru iProtect Smart Plus | about ₹16,000 to ₹17,800 |
+| HDFC Life Click 2 Protect Supreme Plus | about ₹18,300 to ₹19,700 |
+
+Where a range is shown, two comparison sites published different figures for the same plan. Premiums rise by roughly 3 to 4% for each year of delay in your 20s. No GST applies.
+
+Sources are listed in the [README](README.md#sources).
