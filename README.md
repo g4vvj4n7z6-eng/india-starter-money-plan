@@ -1,6 +1,6 @@
 # India Starter Money Plan
 
-A money guide for people in India in their 20s who are setting up their financial life from zero. It starts with habits, moves through accounts, safety nets and investing, and ends with retirement, loans, buying a home and a car, life events and paperwork.
+A money guide for people in India in their 20s who are setting up their financial life from zero. It starts with habits, moves through accounts, safety nets and investing, and ends with retirement, loans, buying a home and a car, higher studies, life events and paperwork.
 
 > **Educational only.** This is not investment, tax, insurance or legal advice, and the author is not a licensed adviser. The guide explains how things work and what they cost. It does not say how much to put where, or which fund, share, insurer, bank or broker to choose. Those decisions are yours.
 
@@ -22,9 +22,10 @@ A money guide for people in India in their 20s who are setting up their financia
 | 10 | [Credit and loans](docs/10-credit-and-loans.md) | Credit score, credit cards, loan costs and what to check before borrowing |
 | 11 | [Buying a home](docs/11-buying-a-home.md) | Rent or buy, the real cost, how a home loan works, checks before paying, tax and paying it off sooner |
 | 12 | [Buying a car](docs/12-buying-a-car.md) | The on-road price, insurance, the car loan, what a car costs to own, new or used, electric cars |
-| 13 | [Life events](docs/13-life-events.md) | First job, marriage, a home, children, parents, job loss, a windfall |
-| 14 | [Paperwork and safety](docs/14-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
-| 15 | [Yearly routine](docs/15-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
+| 13 | [Higher studies and education loans](docs/13-higher-studies.md) | Weighing a course, how education loans work, government help, tax, and studying abroad |
+| 14 | [Life events](docs/14-life-events.md) | First job, marriage, a home, children, parents, job loss, a windfall |
+| 15 | [Paperwork and safety](docs/15-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
+| 16 | [Yearly routine](docs/16-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
 
 Supporting pages:
 
@@ -49,8 +50,8 @@ Supporting pages:
 
 - Read chapters 1 to 5 in order and act on them first. They are the base.
 - Chapters 6 to 9 are the long-term part. Answer the [self-interview](SELF-INTERVIEW.md) before deciding amounts.
-- Chapters 10 to 14 are reference for when you need them.
-- Chapter 15 is the page to come back to each year.
+- Chapters 10 to 15 are reference for when you need them.
+- Chapter 16 is the page to come back to each year.
 
 ## Licence
 

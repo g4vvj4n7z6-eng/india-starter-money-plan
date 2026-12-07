@@ -51,7 +51,7 @@ What changes in your money when life changes. Each event below lists what to loo
 
 - Raise term and health cover before or soon after the birth, and add the child to the health policy.
 - Write or update the will and name a guardian.
-- Education costs rise every year, and fees for professional courses can jump sharply. Treat higher education as a dated goal with its own money.
+- Education costs rise every year, and fees for professional courses can jump sharply. Treat higher education as a dated goal with its own money. See [Higher studies and education loans](13-higher-studies.md).
 - For a daughter, the government's Sukanya Samriddhi scheme pays 8.2% (rate for October to December 2026) and can be opened until she is 10.
 
 ## Supporting parents

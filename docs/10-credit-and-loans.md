@@ -50,7 +50,7 @@ Before signing any loan, find out:
 - prepayment terms. Lenders cannot charge for early repayment of a floating-rate loan taken by an individual for non-business use. This covers loans sanctioned or renewed from 1 January 2026. Fixed-rate loans can carry a charge;
 - what share of your income all instalments together will take. Each lender sets its own ceiling.
 
-A longer term lowers the instalment and raises the total cost. A ₹50 lakh home loan at 8.5% over 20 years costs about ₹54 lakh in interest, more than the amount borrowed. Worked examples are in [NUMBERS.md](../NUMBERS.md). Home loans and car loans have their own chapters: [Buying a home](11-buying-a-home.md) and [Buying a car](12-buying-a-car.md).
+A longer term lowers the instalment and raises the total cost. A ₹50 lakh home loan at 8.5% over 20 years costs about ₹54 lakh in interest, more than the amount borrowed. Worked examples are in [NUMBERS.md](../NUMBERS.md). Home, car and education loans have their own chapters: [Buying a home](11-buying-a-home.md), [Buying a car](12-buying-a-car.md) and [Higher studies and education loans](13-higher-studies.md).
 
 ## Things to be careful about
 

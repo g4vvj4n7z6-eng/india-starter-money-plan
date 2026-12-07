@@ -110,7 +110,7 @@ At 5 to 6% inflation, ₹60 lakh fifteen years from now buys what about ₹25 to
 
 ## Income tax
 
-New regime, salaried person, tax year 2026-27. Taxable income is salary minus the ₹75,000 standard deduction. Tax includes the 4% cess.
+New regime, salaried person, tax year 2026-27. Taxable income is salary minus the ₹75,000 standard deduction. Tax includes the 4% cess. The slabs are nil up to ₹4 lakh, then 5%, 10%, 15%, 20% and 25% on each further ₹4 lakh, and 30% above ₹24 lakh. A rebate removes the tax on taxable income up to ₹12 lakh, with relief just above that level.
 
 | Yearly salary | Taxable income | Tax for the year |
 |---|---|---|
@@ -324,5 +324,29 @@ Five years of owning that car, with ₹2,00,000 down and ₹8,00,000 borrowed ov
 | Per kilometre | ₹19 |
 
 Insurance renewals, servicing, tyres, parking and tolls are not included. See [Buying a car](docs/12-buying-a-car.md).
+
+## Education loan
+
+Simple interest is charged during the course and the repayment holiday, then equal monthly instalments. Both examples assume the whole loan is drawn on the first day.
+
+₹7,50,000 at 10%, a two-year course and a one-year holiday, repaid over 10 years:
+
+| | Interest left to build up | Interest paid every month |
+|---|---|---|
+| Paid during the three years | nil | ₹6,250 a month, ₹2,25,000 in all |
+| Loan when repayment starts | ₹9,75,000 | ₹7,50,000 |
+| Monthly instalment | ₹12,885 | ₹9,911 |
+| Total paid | ₹15,46,164 | ₹14,14,357 |
+
+₹40,00,000 at 10%, a two-year course and a six-month holiday, repaid over 15 years:
+
+| | Interest left to build up | Interest paid every month |
+|---|---|---|
+| Paid during the two and a half years | nil | ₹33,333 a month, ₹10,00,000 in all |
+| Loan when repayment starts | ₹50,00,000 | ₹40,00,000 |
+| Monthly instalment | ₹53,730 | ₹42,984 |
+| Total paid | ₹96,71,446 | ₹87,37,157 |
+
+See [Higher studies and education loans](docs/13-higher-studies.md).
 
 Sources are listed in [SOURCES.md](SOURCES.md).
