@@ -23,6 +23,7 @@ A step-by-step setup plan for someone in their mid-20s in India who is starting 
 - [The seven parts](#the-seven-parts)
 - [Bank locker](#bank-locker)
 - [Risk profile](#risk-profile)
+- [Self-interview](SELF-INTERVIEW.md)
 - [Yearly routine](#yearly-routine)
 - [What is fixed and what is open](#what-is-fixed-and-what-is-open)
 - [What the numbers look like](#what-the-numbers-look-like)
@@ -221,6 +222,7 @@ Your risk profile decides the part of this plan that is left open: how much goes
 - Every mutual fund carries a SEBI riskometer with six levels, from Low to Very High. It rates the fund, not you, but it shows what you are taking on.
 - SEBI-registered investment advisers are required to assess a client's risk profile before recommending anything. Many fund houses and brokers offer free questionnaires that do a simpler version.
 - Rules of thumb such as "100 minus your age in equity" exist. They look only at age, so they are a starting point at best.
+- [SELF-INTERVIEW.md](SELF-INTERVIEW.md) has the questions a wealth manager asks a new client, written so you can answer them yourself.
 - The real test is your own behaviour in the first serious fall. Many people begin with a smaller equity share and raise it once they have seen one.
 
 Review the profile when something changes: a new job, marriage, a dependant, a loan, or a goal coming within five years.
