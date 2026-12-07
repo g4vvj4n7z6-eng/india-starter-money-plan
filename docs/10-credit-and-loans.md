@@ -19,7 +19,7 @@ Borrowing is a tool. Used well it buys a home or an education. Used badly it is 
 ## Credit cards
 
 - **Pay the total amount due, not the minimum due.** Paying the minimum keeps the account in good standing but charges interest on the rest.
-- Interest on unpaid balances runs at about 2.5 to 3.75% a month, which is 30 to 45% a year.
+- Interest on unpaid balances runs at about 2.5 to 3.75% a month, which is 30 to 45% a year before interest is charged on interest, and more once it is.
 - The interest-free period applies only when the previous bill was paid in full. Carry a balance and new purchases attract interest from the day you make them.
 - Cash withdrawn on a card carries a fee and interest from the first day.
 - Setting up automatic payment of the full bill removes the risk of a missed date.

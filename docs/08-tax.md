@@ -44,7 +44,7 @@ A 4% cess is added to every tax figure.
 - **File a return every year, even when the tax is nil.** For most salaried people the date is 31 July. A return carries losses forward, gets deducted tax refunded, and serves as income proof for loans, visas and term insurance.
 - **Check the Annual Information Statement before filing.** It lists the interest, dividends and sales that banks, fund houses and brokers have already reported against your PAN.
 - **Tax deducted at source is not the final tax.** Banks deduct it on deposit interest above a yearly threshold; it is adjusted or refunded when you file.
-- **Advance tax** applies when the tax still due after deductions at source is more than ₹10,000 in a year, which a large capital gain or freelance income can cause. It is paid in four instalments; see [NUMBERS.md](../NUMBERS.md).
+- **Advance tax** applies when the tax still due after deductions at source is ₹10,000 or more in a year, which a large capital gain or freelance income can cause. It is paid in four instalments; see [NUMBERS.md](../NUMBERS.md).
 - **Freelancers and professionals** can use the presumptive scheme, which treats half of receipts as income. It applies up to ₹50 lakh of receipts, or ₹75 lakh when no more than 5% of receipts are in cash. GST registration is required once yearly receipts for services cross ₹20 lakh, or ₹10 lakh in some hill and north-eastern states.
 - **Keep the paperwork:** metal invoices, the broker's and fund house's capital gains statements, premium receipts and the PPF passbook.
 

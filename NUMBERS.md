@@ -51,7 +51,7 @@ The gap between a savings account and a deposit or liquid fund is a few thousand
 
 The 15 years are counted from the end of the financial year in which the account is opened. So an account opened in December 2026 matures on 1 April 2042 and can take 16 deposits: one in the opening year and 15 more each April.
 
-- The opening-year deposit earns interest only for the months left. ₹1,50,000 deposited in December earns about ₹2,660 that year instead of ₹10,650.
+- The opening-year deposit earns interest only for the months left. ₹1,50,000 deposited after 5 December earns interest for three months, about ₹2,660, instead of ₹10,650 for a full year.
 - With all 16 deposits of ₹1,50,000 at 7.1%, the maturity value is about ₹44.95 lakh on ₹24 lakh put in.
 
 ### Cost of a late deposit
@@ -130,7 +130,7 @@ Tax on equity gains, including cess:
 | ₹50,000 | Under a year | ₹10,400 |
 | ₹2,00,000 | Under a year | ₹41,600 |
 
-Advance tax instalments, when tax due after TDS is more than ₹10,000 for the year:
+Advance tax instalments, when tax due after TDS is ₹10,000 or more for the year:
 
 | By | Share of the year's tax paid |
 |---|---|
@@ -164,7 +164,7 @@ Across large insurers, expect roughly ₹13,200 to ₹16,300 at age 26. That ran
 | ICICI Pru iProtect Smart Plus | about ₹16,000 to ₹17,800 |
 | HDFC Life Click 2 Protect Supreme Plus | about ₹18,300 to ₹19,700 |
 
-Where a range is shown, two comparison sites published different figures for the same plan. Premiums rise by roughly 3 to 4% for each year of delay in your 20s. No GST applies.
+Where a range is shown, two comparison sites published different figures for the same plan. Premiums rise by roughly 4 to 5% for each year of delay in your 20s, going by the age 25 and age 30 rows above. No GST applies.
 
 ## Health insurance premiums
 
@@ -317,7 +317,7 @@ Five years of owning that car, with ₹2,00,000 down and ₹8,00,000 borrowed ov
 |---|---|
 | Loss in value: ₹10,00,000 paid less ₹5,01,500 resale | ₹4,98,500 |
 | Loan interest | ₹2,08,089 |
-| Fuel: 667 litres a year for 5 years | ₹3,50,000 |
+| Fuel: about 667 litres a year for 5 years | ₹3,50,000 |
 | Total | ₹10,56,589 |
 | Per month | ₹17,610 |
 | Per kilometre | ₹21 |
