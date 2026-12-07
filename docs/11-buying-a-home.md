@@ -18,7 +18,7 @@ Buying tends to go well when these are already true:
 ## Rent or buy
 
 - Rent for a home in the large cities runs at about 3 to 4.5% of its price each year. Home loan rates are roughly twice that.
-- So in the early years, owning costs more each month than renting the same home. On a ₹60 lakh home, rent is about ₹17,500 to ₹22,500 a month, against an instalment of about ₹41,700 on a ₹48 lakh loan.
+- So in the early years, owning costs more each month than renting the same home. On a ₹60 lakh home, rent is about ₹15,000 to ₹22,500 a month, against an instalment of about ₹41,700 on a ₹48 lakh loan.
 - What buying gives in return: an instalment that does not rise with rents, no landlord, and an asset once the loan is paid.
 - What renting gives: freedom to move for work, no maintenance or property tax, and the down payment stays invested.
 - Neither is right for everyone. The sums depend on how long you stay, how fast rents and prices rise, and what the down payment would otherwise earn.
@@ -30,19 +30,19 @@ The price on the brochure is not the amount you need. For a ₹60 lakh home with
 | Item | Amount | Notes |
 |---|---|---|
 | Down payment | ₹12,00,000 | 20% of the price |
-| Stamp duty and registration | about ₹4,20,000 | Taken at 7%; states range from about 5 to 9% |
+| Stamp duty and registration | about ₹4,20,000 | Taken at 7%; most states fall between about 5 and 9%, and a few charge more |
 | Loan processing fee | about ₹28,000 | Taken at 0.5% plus GST; lenders differ |
 | **Your own money, ready home** | **about ₹16.5 lakh** | About 27% of the price |
-| GST, only if under construction | ₹3,00,000 more | 5% of the price; 1% for affordable homes |
+| GST, only if under construction | ₹3,00,000 more | 5% of the price; 1% for affordable homes, meaning those priced up to ₹45 lakh and within a size limit |
 
 On top of this come brokerage, legal fees, interiors, moving, society deposits, and property tax and maintenance every year.
 
 ## How much a lender will give
 
 - **Share of the property's value.** Up to 90% for a loan up to ₹30 lakh, 80% up to ₹75 lakh and 75% above that. Stamp duty and registration are generally left out of the value.
-- **Share of your income.** Lenders usually want all your instalments together to stay within about 40 to 55% of take-home pay.
+- **Share of your income.** Lenders usually want all your instalments together to stay within about 40 to 50% of take-home pay, sometimes more for high incomes. This is each lender's own rule, not a Reserve Bank limit.
 - **Term.** Up to 30 years, usually ending by retirement age.
-- **Credit score.** A higher score gets a lower rate. Lenders commonly look for about 700 or more.
+- **Credit score.** A higher score gets a lower rate. There is no official minimum, and lenders keep their best rates for the highest scores.
 - **A co-applicant's income** can be added to raise the amount. Both of you are then liable for the whole loan.
 
 What a lender will give and what is comfortable to repay are different numbers. A ₹48 lakh loan at 8.5% over 20 years needs about ₹41,700 a month, which is 40% of a take-home pay of ₹1.04 lakh.
@@ -72,7 +72,7 @@ Going from 20 to 30 years lowers the instalment by about ₹4,900 and adds about
 
 ## Paying it off sooner
 
-- A floating-rate home loan can be prepaid in part or in full at any time, with no charge.
+- A floating-rate home loan taken by an individual can be prepaid in part or in full at any time, with no charge.
 - Small extra payments early in the loan cut years off it. On ₹50 lakh at 8.5% over 20 years:
   - one extra instalment a year ends the loan in under 17 years and saves about ₹10 lakh of interest;
   - raising the instalment by 5% every year ends it in a little over 12 years and saves about ₹19.5 lakh.
@@ -90,12 +90,12 @@ Going from 20 to 30 years lowers the instalment by about ₹4,900 and adds about
 
 The real estate law, RERA, protects buyers of homes still being built:
 
-- Every project has to be registered with the state regulator. Check the registration number on the state's RERA site before paying anything.
+- Every project has to be registered with the state regulator, except very small ones (land up to 500 square metres or up to eight flats). Check the registration number on the state's RERA site before paying anything.
 - A builder cannot take more than 10% of the price before a registered agreement for sale.
 - 70% of buyers' money has to sit in a separate account used only for that project.
 - If possession is late, the buyer can claim interest for the delay or a refund.
 - Structural defects found within five years of possession have to be fixed by the builder.
-- The agreement has to state the carpet area, the usable floor inside the walls.
+- The builder has to disclose each flat's carpet area, which the law defines as the net usable floor area inside the outer walls, leaving out balconies, verandahs and open terraces.
 
 ## What to check before paying
 
@@ -109,9 +109,9 @@ The real estate law, RERA, protects buyers of homes still being built:
 
 ## Papers and taxes at purchase
 
-- **Agreement for sale,** then the **sale deed**, registered at the sub-registrar's office. Ownership passes on registration.
+- **Agreement for sale,** then the **sale deed**, registered at the sub-registrar's office. A sale of a home is valid only through a registered sale deed. An agreement for sale alone does not make you the owner.
 - **Stamp duty and registration** are paid on the higher of the agreed price and the government's guidance value. Several states charge women buyers a lower rate.
-- **Tax deducted at source.** When the price or the stamp duty value is ₹50 lakh or more, the buyer deducts 1% of the higher of the two from the payment to the seller and deposits it with the tax department, on Form 141 (Form 26QB before April 2026). The seller's PAN is needed.
+- **Tax deducted at source.** When the seller is resident in India and the price or the stamp duty value is ₹50 lakh or more, the buyer deducts 1% of the higher of the two from the payment to the seller and deposits it with the tax department, on Form 141 (Form 26QB before April 2026). The seller's PAN is needed.
 - **After registration:** transfer the property in the municipal records, and the electricity, water and society accounts.
 
 ## Tax and the home loan
@@ -124,7 +124,7 @@ The real estate law, RERA, protects buyers of homes still being built:
 | Interest paid before possession | Claimed in five yearly parts after possession, inside the ₹2 lakh limit | No deduction for a home you live in |
 
 - The ₹2 lakh limit needs construction to finish within five years of the year the loan was taken. Otherwise it drops to ₹30,000.
-- Joint owners who are also joint borrowers can each claim their share.
+- Joint owners who are also joint borrowers, and who repay the loan together, can each claim up to ₹2 lakh of interest on a home they live in, in line with their share of the loan.
 - At a 30% slab, a ₹2 lakh deduction saves about ₹62,400 a year. That is real, but small next to the ₹4 lakh or so of interest paid in an early year, and it exists only under the old regime. See [Tax planning](08-tax.md).
 
 ## Government help
@@ -140,13 +140,13 @@ The real estate law, RERA, protects buyers of homes still being built:
 
 ## When the loan ends
 
-- The lender has to return the original property papers and remove its charge within 30 days of full repayment, or pay ₹5,000 for each day of delay.
+- The lender has to return the original property papers and remove its charge within 30 days of full repayment. If the delay is the lender's fault, it pays ₹5,000 for each day.
 - Collect a no-dues certificate and keep it permanently.
 - Check your credit report a month later to see the loan marked closed.
 
 ## If you sell later
 
-- A home held for more than 24 months is taxed at 12.5% of the gain. A home bought before 23 July 2024 can instead be taxed at 20% after adjusting the purchase price for inflation, whichever is lower.
+- A home held for more than 24 months is taxed at 12.5% of the gain. For resident individuals and Hindu undivided families, a home bought before 23 July 2024 can instead be taxed at 20% after adjusting the purchase price for inflation, whichever is lower.
 - A home sold within 24 months is taxed at your slab rate.
 - The tax on a long-held home can be reduced by putting the gain into another home within set time limits. The relief is capped at ₹10 crore.
 
