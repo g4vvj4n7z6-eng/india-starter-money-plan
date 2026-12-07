@@ -1,0 +1,55 @@
+# Salaried or self-employed
+
+[Back to the guide](../README.md)
+
+Most of this guide applies to everyone. This page covers what differs depending on how you earn.
+
+## Side by side
+
+| Area | If you are salaried | If you are self-employed or freelance |
+|---|---|---|
+| Income | The same amount every month | Irregular; some months may bring nothing |
+| Emergency fund | 3 to 6 months of spending is the usual size | Often 6 to 12 months, because income can stop without notice |
+| Retirement saving | Provident fund is deducted automatically and the employer adds to it | Nothing is automatic; PPF, NPS and your own investing have to do the job |
+| Gratuity | Paid when you leave, typically after five years with one employer | None |
+| Health cover | The employer's group policy, which ends with the job | Only what you buy yourself |
+| Paid leave | Yes | None; a month of illness is a month without income |
+| Income proof | Salary slips and Form 16 | Two to three years of income tax returns |
+| Term insurance | Cover is based on salary | Cover is based on the income shown in your returns |
+| Loans | Easier to get, at lower rates | Lenders ask for more papers and often charge more |
+| Tax | The employer deducts it every month | You work it out and pay it yourself, in instalments |
+
+## If you are salaried
+
+- **Read the salary slip.** The cost-to-company figure in an offer letter is not what reaches the bank. Provident fund, professional tax and income tax come off first.
+- **Provident fund (EPF).** You put in 12% of basic pay and the employer adds a matching amount, part of which goes to a pension scheme. Each member has one Universal Account Number for life.
+  - Check the passbook on the EPFO site once a year.
+  - Add a nominee online.
+  - When you change jobs, transfer the balance. Do not withdraw it. Money taken out before five years of service is taxable, and the long-term growth is lost.
+- **Choose the tax regime** with your employer at the start of the year. You can choose differently when you file. See [Tax planning](08-tax.md).
+- **Form 16** arrives by mid-June and is the basis of your return. Compare it with the Annual Information Statement before filing.
+- **Know the group health policy:** the amount, who is covered and whether parents can be added. Keep your own policy as well. See [Insurance](05-insurance.md).
+- **An employer's contribution to NPS** is deductible in both tax regimes, if your employer offers it.
+- **Notice period and emergency fund go together.** The fund should cover the gap between one job ending and the next one paying.
+
+## If you are self-employed or freelance
+
+- **Keep a separate bank account** for work income and expenses. It makes tax, records and loan applications far simpler.
+- **Pay yourself a fixed monthly amount** from that account into your personal one. It turns irregular income into something you can budget on.
+- **Set tax aside from every payment received.** Nobody deducts it for you, apart from the tax some clients deduct at source.
+- **Advance tax** is due in four instalments, in June, September, December and March, once the year's tax is more than ₹10,000. The dates are in [NUMBERS.md](../NUMBERS.md).
+- **The presumptive scheme** lets professionals treat half of their receipts as income, up to ₹75 lakh of receipts, without keeping full books. Small businesses have a similar scheme based on a fixed share of turnover.
+- **GST registration** is required once yearly receipts for services cross ₹20 lakh.
+- **Tax deducted by clients** shows in your Annual Information Statement. Claim it when you file.
+- **File a return every year, on time.** For you it is the only income proof there is. Loans, visas, term insurance and credit cards all depend on it.
+- **Build your own benefits.** An employee gets these by default; you have to buy or fund each one:
+  - health insurance;
+  - term insurance;
+  - accident and disability cover, which matters more when there is no paid leave;
+  - retirement saving, as a fixed share of every payment received.
+- **Some professions need professional indemnity cover** against claims from clients.
+
+## If you move between the two
+
+- Leaving a job for self-employment: keep the provident fund account rather than cashing it out, buy your own health cover before the group policy ends, and build the larger emergency fund first if you can.
+- Taking a job after self-employment: keep filing returns for any side income, and keep the insurance you bought yourself.

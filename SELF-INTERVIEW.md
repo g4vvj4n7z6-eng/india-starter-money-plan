@@ -1,6 +1,6 @@
 # Self-interview
 
-The questions a wealth manager asks a new client at the first meeting, written so you can ask them of yourself. Answer them on paper before deciding the open parts of the [plan](README.md).
+The questions a wealth manager asks a new client at the first meeting, written so you can ask them of yourself. Answer them on paper before deciding the open parts of the [guide](README.md).
 
 This is a general discovery checklist, not any firm's actual form, and answering it is not advice. Its use is that most of the open decisions become easier once the answers are written down.
 

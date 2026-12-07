@@ -1,6 +1,6 @@
 # The numbers
 
-Workings behind the figures in the [README](README.md). Checked December 2026.
+Workings behind the figures in the [guide](README.md). Checked December 2026.
 
 Every table assumes one rate held constant for the whole period. Real rates and returns move every year, so read these as illustrations, not forecasts.
 
@@ -182,4 +182,66 @@ Comparison-site figures for a young individual buyer, ₹10 lakh cover, yearly p
 - Unlike a term premium, this figure rises as you move up age bands. A family floater for three or four people at ₹10 lakh runs roughly ₹15,000 to ₹22,000 a year.
 - Published claim settlement figures for the same insurer differ widely between sites. Use the IRDAI annual report or the insurer's own public disclosures.
 
-Sources are listed in the [README](README.md#sources).
+## Budget split
+
+The 50/30/20 rule of thumb applied to monthly income after tax:
+
+| Monthly income | Needs, 50% | Wants, 30% | Saving, 20% |
+|---|---|---|---|
+| ₹50,000 | ₹25,000 | ₹15,000 | ₹10,000 |
+| ₹70,000 | ₹35,000 | ₹21,000 | ₹14,000 |
+| ₹90,000 | ₹45,000 | ₹27,000 | ₹18,000 |
+
+## Retirement
+
+What today's monthly spending becomes at 60 for a 26-year-old, at 6% inflation over 34 years, and the fund the 25-to-33-times rule of thumb points to:
+
+| Monthly spending today | Monthly spending at 60 | Fund at 25 times a year's spending | Fund at 33 times |
+|---|---|---|---|
+| ₹30,000 | ₹2,17,531 | ₹6.53 crore | ₹8.61 crore |
+| ₹50,000 | ₹3,62,551 | ₹10.88 crore | ₹14.36 crore |
+| ₹75,000 | ₹5,43,827 | ₹16.31 crore | ₹21.54 crore |
+
+What ₹10,000 at the start of every month grows to by age 60:
+
+| Starting age | Total put in | At 10% a year | At 12% a year |
+|---|---|---|---|
+| 26 | ₹40,80,000 | ₹3,45,39,344 | ₹5,75,28,539 |
+| 31 | ₹34,80,000 | ₹2,05,18,043 | ₹3,12,12,516 |
+| 36 | ₹28,80,000 | ₹1,19,96,057 | ₹1,67,26,872 |
+| 41 | ₹22,80,000 | ₹68,16,491 | ₹87,53,254 |
+
+- Raising the ₹10,000 by 10% every year from age 26, at 10% a year, gives about ₹10.75 crore on ₹2.95 crore put in.
+- In today's rupees, the age-26 figure of ₹3.45 crore buys what about ₹48 lakh buys now, at 6% inflation.
+
+Monthly amount needed to reach ₹5 crore at 60, at 10% a year:
+
+| Starting age | Needed every month |
+|---|---|
+| 26 | ₹14,476 |
+| 31 | ₹24,369 |
+| 36 | ₹41,680 |
+| 41 | ₹73,352 |
+
+All retirement figures are before tax, use monthly compounding and assume a constant return.
+
+## Loans
+
+Equal monthly instalments at typical rates:
+
+| Loan | Amount | Rate | Term | Monthly instalment | Total interest |
+|---|---|---|---|---|---|
+| Home | ₹50,00,000 | 8.5% | 20 years | ₹43,391 | ₹54,13,879 |
+| Education | ₹10,00,000 | 10.5% | 7 years | ₹16,861 | ₹4,16,297 |
+| Vehicle | ₹8,00,000 | 9.5% | 5 years | ₹16,801 | ₹2,08,089 |
+| Personal | ₹3,00,000 | 14% | 3 years | ₹10,253 | ₹69,118 |
+
+Credit card balance of ₹50,000 at 3.5% a month:
+
+| | Amount |
+|---|---|
+| Interest in the first month | ₹1,750 |
+| Interest over a year, if nothing is paid and interest compounds | ₹25,553 |
+| Effective yearly rate | about 51% |
+
+Sources are listed in [SOURCES.md](SOURCES.md).
