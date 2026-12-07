@@ -141,45 +141,46 @@ Advance tax instalments, when tax due after TDS is ₹10,000 or more for the yea
 
 ## Term insurance premiums
 
-Published comparison-site figures for a healthy non-smoking man, ₹2 crore cover, yearly premium, base plan without riders. These are indicative, taken before underwriting.
+Published yearly premiums for a healthy non-smoking man, ₹2 crore cover till age 65, base plan without riders. These are indicative, taken before underwriting.
 
-### Cover till 60
+| Plan | Entry age 25 | Entry age 30 | Published by |
+|---|---|---|---|
+| ICICI Pru iProtect Smart Plus | ₹15,951 | ₹19,093 | Ditto, November 2026 |
+| Axis Max Life Smart Term Plan Plus | ₹17,222 | ₹20,656 | Ditto, November 2026 |
+| HDFC Life Click 2 Protect Supreme | ₹19,333 | ₹24,660 | Ditto, November 2026 |
+| SBI Life eShield Next | about ₹16,500 | about ₹19,800 | OnePaisa, September 2026 |
+| Bajaj Life eTouch II | about ₹16,800 | about ₹20,000 | OnePaisa, September 2026 |
+| Tata AIA Sampoorna Raksha Promise | about ₹17,000 | about ₹20,400 | OnePaisa, September 2026 |
 
-| Entry age | Lowest yearly premium | Source |
-|---|---|---|
-| 25 | ₹12,752 | Policybazaar calculator |
-| 26 | about ₹13,200 to ₹13,400 | Estimated between the two published rows |
-| 30 | ₹15,900 | Policybazaar calculator |
-
-Across large insurers, expect roughly ₹13,200 to ₹16,300 at age 26. That range is an estimate, scaled from the till-65 figures below.
-
-### Cover till 65, entry age 25
-
-| Plan | Yearly premium |
-|---|---|
-| SBI Life eShield Next | about ₹16,500 |
-| Bajaj Life eTouch II | about ₹16,800 |
-| Tata AIA Sampoorna Raksha Promise | about ₹17,000 |
-| Axis Max Life Smart Term Plan Plus | about ₹17,200 |
-| ICICI Pru iProtect Smart Plus | about ₹16,000 to ₹17,800 |
-| HDFC Life Click 2 Protect Supreme Plus | about ₹18,300 to ₹19,700 |
-
-Where a range is shown, two comparison sites published different figures for the same plan. Premiums rise by roughly 4 to 5% for each year of delay in your 20s, going by the age 25 and age 30 rows above. No GST applies.
+- Sites publish different figures for the same insurer. For age 25, a second page lists ICICI Pru at ₹16,111 and a plan from HDFC Life at ₹17,747.
+- From 25 to 30 these premiums rise by about 20 to 28%, which is roughly 4 to 5% for each year of delay.
+- For a woman aged 25 the same page lists ₹13,694 to ₹15,085, about 15% less than for a man.
+- No chart for cover ending at 60 was found. One published example for ₹1 crore at age 30 shows ₹9,800 for cover till 60 and ₹11,600 till 65.
+- No GST applies.
 
 ## Health insurance premiums
 
-Comparison-site figures for a young individual buyer, ₹10 lakh cover, yearly premium. The sites do not all state the exact age or city, and they disagree with each other, so treat these as rough bands.
+Indicative yearly premiums for ₹10 lakh of cover in the Delhi region, where the oldest person covered is 25 to 30. Published by PolicyX in November 2026:
+
+| Who is covered | Yearly premium |
+|---|---|
+| One adult | ₹6,000 to ₹9,000 |
+| A couple | ₹11,000 to ₹16,000 |
+| Two adults and one child | ₹15,000 to ₹22,000 |
+| Two adults and two children | ₹18,000 to ₹26,000 |
+
+Individual plans for a 25-year-old with ₹10 lakh of cover, as published in 2026:
 
 | Plan | Yearly premium |
 |---|---|
-| Star Health | about ₹6,500 to ₹8,500 |
-| Care Supreme | about ₹7,000 to ₹9,500 |
-| Niva Bupa ReAssure 2.0 | about ₹8,500 to ₹11,000 |
-| HDFC ERGO Optima Secure | about ₹9,000 to ₹12,000 |
+| Star Health Super Star | about ₹5,500 to ₹6,700, by zone |
+| Niva Bupa ReAssure 3.0 Elite | about ₹7,800 in Delhi |
+| HDFC ERGO Optima Secure Plus | about ₹13,100 in Delhi |
+| Care Supreme | about ₹13,800 in Delhi |
 
-- One guide puts a ₹10 lakh individual plan at age 25 at ₹6,000 to ₹10,000 a year.
+- Plans with more features cost more, which is why the plan figures run above the general range.
 - No GST applies to individual policies.
-- Unlike a term premium, this figure rises as you move up age bands. A family floater for three or four people at ₹10 lakh runs roughly ₹15,000 to ₹22,000 a year.
+- Unlike a term premium, this figure rises as you move up age bands.
 - Published claim settlement figures for the same insurer differ widely between sites. Use the IRDAI annual report or the insurer's own public disclosures.
 
 ## Budget split
