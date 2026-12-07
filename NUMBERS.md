@@ -94,4 +94,20 @@ Across large insurers, expect roughly ₹13,200 to ₹16,300 at age 26. That ran
 
 Where a range is shown, two comparison sites published different figures for the same plan. Premiums rise by roughly 3 to 4% for each year of delay in your 20s. No GST applies.
 
+## Health insurance premiums
+
+Comparison-site figures for a young individual buyer, ₹10 lakh cover, yearly premium. The sites do not all state the exact age or city, and they disagree with each other, so treat these as rough bands.
+
+| Plan | Yearly premium |
+|---|---|
+| Star Health | about ₹6,500 to ₹8,500 |
+| Care Supreme | about ₹7,000 to ₹9,500 |
+| Niva Bupa ReAssure 2.0 | about ₹8,500 to ₹11,000 |
+| HDFC ERGO Optima Secure | about ₹9,000 to ₹12,000 |
+
+- One guide puts a ₹10 lakh individual plan at age 25 at ₹6,000 to ₹10,000 a year.
+- No GST applies to individual policies.
+- Unlike a term premium, this figure rises as you move up age bands. A family floater for three or four people at ₹10 lakh runs roughly ₹15,000 to ₹22,000 a year.
+- Published claim settlement figures for the same insurer differ widely between sites. Use the IRDAI annual report or the insurer's own public disclosures.
+
 Sources are listed in the [README](README.md#sources).

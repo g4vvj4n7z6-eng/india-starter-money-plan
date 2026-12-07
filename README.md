@@ -1,12 +1,13 @@
 # India Starter Money Plan
 
-A step-by-step setup plan for someone in their mid-20s in India who is starting from zero. It covers which accounts to open, in what order, and how five common building blocks work:
+A step-by-step setup plan for someone in their mid-20s in India who is starting from zero. It covers which accounts to open, in what order, and how six common building blocks work:
 
 1. PPF (Public Provident Fund)
 2. Term insurance till age 60
-3. Mutual funds bought as lump sums (no SIP)
-4. Shares
-5. Physical gold and silver, kept in a bank locker
+3. Health insurance
+4. Mutual funds bought as lump sums (no SIP)
+5. Shares
+6. Physical gold and silver, kept in a bank locker
 
 > **Educational only.** This is not investment, tax or insurance advice, and the author is not a licensed adviser. The plan explains how each part works and what it costs. It does not say how much to put where, or which fund, share, insurer, bank or broker to choose. Those decisions are yours.
 
@@ -18,7 +19,7 @@ A step-by-step setup plan for someone in their mid-20s in India who is starting 
 - [Accounts to open](#accounts-to-open)
 - [Papers needed](#papers-needed)
 - [Order of setup](#order-of-setup)
-- [The five parts](#the-five-parts)
+- [The six parts](#the-six-parts)
 - [Bank locker](#bank-locker)
 - [Yearly routine](#yearly-routine)
 - [What is fixed and what is open](#what-is-fixed-and-what-is-open)
@@ -27,10 +28,9 @@ A step-by-step setup plan for someone in their mid-20s in India who is starting 
 
 ## Before you start
 
-Three things usually come before any investing:
+Two things usually come before any investing:
 
 - **A cash buffer.** Typically 3 to 6 months of spending in a savings account, so a bad month never forces a sale. Nothing else in this plan is both quick and safe to withdraw.
-- **Your own health insurance**, not only an employer's or a parent's policy.
 - **No expensive debt.** Credit card balances and personal loans cost more than investments earn.
 
 ## Accounts to open
@@ -50,18 +50,18 @@ Three things usually come before any investing:
 - A passport photo
 - A signature on white paper
 - A cancelled cheque or bank statement
-- Income proof for the term plan: salary slips and Form 16, or two to three years of tax returns if self-employed
+- Income proof for the term plan (health insurance does not need it): salary slips and Form 16, or two to three years of tax returns if self-employed
 
 ## Order of setup
 
 1. **Bank account.** An existing salary account works.
 2. **PPF**, the same day, from net banking.
-3. **Term insurance**, applied for in the same week, because the medical test and approval take 1 to 3 weeks.
+3. **Term and health insurance**, applied for in the same week. The term plan's medical test and approval take 1 to 3 weeks. Health cover for a healthy young buyer is usually issued within days.
 4. **Demat and trading**, with only the equity segment switched on. The derivatives segment needs separate income proof and can stay off.
 5. **Bank locker.** Apply early if the branch has a waiting list, otherwise before the first metal purchase.
 6. **Nominees** on every account and policy.
 
-## The five parts
+## The six parts
 
 ### 1. PPF
 
@@ -87,7 +87,33 @@ Three things usually come before any investing:
 - You get 30 days after the policy arrives to cancel for a refund.
 - Tell your nominees the insurer's name and policy number. A claim can only be made if they know the policy exists.
 
-### 3. Mutual funds, bought as lump sums
+### 3. Health insurance
+
+- It pays hospital bills. Without it, one hospital stay can undo years of saving, which is why it sits ahead of every investment in this plan.
+- **An employer's cover ends with the job.** A policy bought later costs more, and conditions picked up in between start their waiting periods from zero.
+- Indicative premium for an individual in their mid-20s, ₹10 lakh cover: about ₹6,000 to ₹12,000 a year, depending on insurer and city. See [NUMBERS.md](NUMBERS.md).
+- There has been no GST on individual health premiums since 22 September 2025. Group policies still carry 18%.
+- **The premium is not fixed.** Unlike a term plan, it rises with your age band and with medical costs.
+- **Waiting periods** are the main reason to buy while young and healthy:
+  - Illness claims typically start 30 days after purchase. Accidents are covered from the first day.
+  - Pre-existing conditions are covered after a wait of up to 3 years.
+  - A listed set of treatments, such as cataract or hernia surgery, also carries a wait of up to 3 years.
+- After 5 continuous years, the insurer cannot reject a claim for non-disclosure unless it proves fraud. Declare everything anyway; the same rule as for term cover applies.
+- What to compare between policies:
+  - **Room rent limit.** A cap on the room cuts the whole bill in proportion, not just the room charge.
+  - **Co-payment**, where you pay a fixed share of every claim.
+  - **Sub-limits** on particular illnesses or procedures.
+  - Whether the cover is restored after a claim in the same year, and the no-claim bonus.
+  - Cashless network hospitals near where you live.
+  - The insurer's claim settlement record in the IRDAI annual report.
+- An individual policy covers one person. A family floater shares one sum between members and is priced on the oldest member, which is why parents are usually put on a separate policy.
+- A super top-up policy raises cover cheaply. It pays only the part of the year's bills above a threshold that you or your base policy bear.
+- For cashless claims, the insurer must decide the request within 1 hour and clear the final discharge within 3 hours.
+- Policies must be renewable for life, and there is no maximum entry age. You can port to another insurer and keep the waiting time already served.
+- You get 30 days after the policy arrives to cancel for a refund.
+- Premiums count toward a separate old-regime deduction: up to ₹25,000 a year for yourself and family, plus up to ₹25,000 for parents, or ₹50,000 if they are senior citizens. The default new regime does not give it.
+
+### 4. Mutual funds, bought as lump sums
 
 - Every fund has a "direct" plan and a "regular" plan. Direct plans carry lower yearly fees because no distributor is paid.
 - The "growth" option reinvests gains instead of paying them out.
@@ -97,7 +123,7 @@ Three things usually come before any investing:
 - Tax on equity funds: 20% on gains if sold within a year. After a year, 12.5% on gains above ₹1.25 lakh in a financial year.
 - Equity is not guaranteed. Large-cap indices fell about 50% in 2008 and about 38% in March 2020.
 
-### 4. Shares
+### 5. Shares
 
 - Shares are bought through the trading account and held in the demat account. "Delivery" means you buy and hold; this plan uses nothing else.
 - Brokerage on delivery is zero at some discount brokers and a percentage at others. Check the broker's own tariff page.
@@ -106,7 +132,7 @@ Three things usually come before any investing:
 - Tax on gains is the same as for equity funds. Dividends are taxed at your slab rate.
 - A single share can go to zero. A diversified fund cannot, short of the whole market failing.
 
-### 5. Physical gold and silver
+### 6. Physical gold and silver
 
 - Coins and bars of 999 purity with a BIS hallmark are the standard. Check the hallmark code in the BIS Care app.
 - 3% GST is charged on purchase, plus the seller's premium. Coins and bars cost less in charges than jewellery, which adds making charges.
@@ -135,14 +161,14 @@ Needed once you hold physical metal.
 | When | What |
 |---|---|
 | 1 to 5 April | PPF deposit |
-| Policy anniversary | Term premium, by auto-debit |
+| Policy anniversaries | Term and health premiums, by auto-debit |
 | Whenever cash builds up | Lump sum into funds, shares or metal |
 | July | Income tax return, reporting capital gains and dividends |
 | Once a year | Check nominees, read the consolidated account statement, visit the locker |
 
 ## What is fixed and what is open
 
-- **Fixed by the rules:** the term premium, and PPF up to ₹1.5 lakh a year.
+- **Fixed by the rules:** the term premium, the health premium for that year, and PPF up to ₹1.5 lakh a year.
 - **Open, and yours to decide:** the split between funds, shares and metal, and which ones to buy.
 
 ## What the numbers look like
@@ -160,6 +186,7 @@ PPF is government-backed and tax-free. The equity columns are before tax and are
 
 - PPF rate, October to December 2026: [Business Today](https://www.businesstoday.in/personal-finance/story/small-savings-scheme-interest-rates-unchanged-for-q3-fy27-check-ppf-scss-ssy-rates-558892-2026-09-30), [Free Press Journal](https://www.freepressjournal.in/business/small-savings-interest-rates-unchanged-for-oct-dec-ppf-at-71-per-cent-nsc-at-77-pc)
 - Term premiums: [Policybazaar term calculator](https://www.policybazaar.com/life-insurance/term-insurance-calculator/), [Ditto premium chart](https://joinditto.in/articles/term-insurance/term-insurance-premium-chart/), [OnePaisa comparison](https://www.onepaisa.in/articles/2-crore-term-insurance-premium-comparison)
+- Health insurance rules and premiums: [Ditto on IRDAI health rules](https://www.joinditto.in/articles/health-insurance/irdai-health-insurance/), [PolicyX on IRDAI rules 2026](https://www.policyx.com/health-insurance/articles/irdai-new-rules-2026/), [PolicyX plan comparison](https://www.policyx.com/health-insurance/best-health-insurance-plans/), [Rivo guide for young professionals](https://rivo.pe/blog/best-health-insurance-young-professionals-india)
 - Demat charges: [Zerodha annual maintenance charge](https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge)
 - Gold and silver tax: [MMTC-PAMP](https://www.mmtcpamp.com/blog/blog-detail/gold-taxation-rules-india), [Kotak Neo](https://www.kotakneo.com/news/market-news/gold-silver-tax-rules-post-budget-2026/)
 - Bank lockers: [RBI safe deposit locker directions](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12146&Mode=0), [SBI safe deposit lockers](https://sbi.bank.in/en/web/personal-banking/information-services/kyc-guidelines/safe-deposit-lockers)
