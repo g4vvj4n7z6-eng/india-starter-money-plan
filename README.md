@@ -24,6 +24,7 @@ A step-by-step setup plan for someone in their mid-20s in India who is starting 
 - [Bank locker](#bank-locker)
 - [Risk profile](#risk-profile)
 - [Self-interview](SELF-INTERVIEW.md)
+- [Tax planning](#tax-planning)
 - [Yearly routine](#yearly-routine)
 - [What is fixed and what is open](#what-is-fixed-and-what-is-open)
 - [What the numbers look like](#what-the-numbers-look-like)
@@ -227,6 +228,56 @@ Your risk profile decides the part of this plan that is left open: how much goes
 
 Review the profile when something changes: a new job, marriage, a dependant, a loan, or a goal coming within five years.
 
+## Tax planning
+
+Tax planning here means knowing how each part of the plan is taxed and using the allowances the law already gives. Rules below are for tax year 2026-27. The Income-tax Act, 2025 replaced the old Act on 1 April 2026 and renumbered every section, so this page uses no section numbers.
+
+### The two regimes
+
+| | New regime (the default) | Old regime |
+|---|---|---|
+| Slab rates | Lower; nil up to ₹4 lakh, rising in steps to 30% above ₹24 lakh | Higher; nil up to ₹2.5 lakh, then 5%, 20% and 30% above ₹10 lakh |
+| Standard deduction for salary | ₹75,000 | ₹50,000 |
+| Rebate | No tax if taxable income is ₹12 lakh or less | No tax if taxable income is ₹5 lakh or less |
+| Deductions | Almost none; an employer's NPS contribution is one of the few | The ₹1.5 lakh basket (PPF, life premium, provident fund), health premium, house rent allowance, home loan interest |
+
+- A salaried person can pick either regime each year. Someone with business or professional income can switch back to the new regime only once.
+- For a salaried person, the new regime means no tax up to ₹12.75 lakh of salary. At that level the old-regime deductions for PPF and insurance save nothing extra; those products still do their own jobs.
+- The old regime tends to win only when deductions are large, typically with house rent allowance or a home loan. The Income Tax Department's online calculator compares the two.
+
+### How each part of the plan is taxed
+
+| Part | Going in | While it grows | Coming out |
+|---|---|---|---|
+| Savings account, fixed deposit | No deduction | Interest taxed every year at your slab rate | Nothing further |
+| Liquid fund | No deduction | Not taxed until you withdraw | Gain taxed at your slab rate |
+| PPF | Old-regime deduction | Tax-free | Tax-free |
+| Term insurance | Old-regime deduction | Not applicable | Payout to nominees is tax-free |
+| Health insurance | Old-regime deduction | Not applicable | Claims are not income |
+| Equity funds and shares | No deduction | Not taxed until you sell; dividends taxed at your slab rate | 20% if held under a year; 12.5% on gains above ₹1.25 lakh if held longer |
+| Physical gold and silver | 3% GST on purchase | Not taxed until you sell | Slab rate if held under 24 months; 12.5% if held longer |
+
+A 4% cess is added to every tax figure.
+
+### Allowances worth knowing
+
+- **₹1.25 lakh of long-term equity gains is tax-free every year.** The limit does not carry forward, so an unused year is lost.
+- **Holding periods change the rate.** Equity crosses from 20% to 12.5% after one year. Metal crosses from your slab rate to 12.5% after 24 months.
+- **Losses can be set against gains.** A short-term loss offsets any capital gain; a long-term loss offsets only long-term gains. Unused losses carry forward for 8 years, but only if the return was filed on time.
+- **The ₹12 lakh rebate does not cover equity capital gains.** They are taxed at their own rates even when tax on salary is nil.
+- **An employer's NPS contribution** is deductible in both regimes.
+
+### Housekeeping
+
+- **File a return every year, even when the tax is nil.** For most salaried people the date is 31 July. A return carries losses forward, gets deducted tax refunded, and serves as income proof for loans, visas and term insurance.
+- **Check the Annual Information Statement before filing.** It lists the interest, dividends and sales that banks, fund houses and brokers have already reported against your PAN.
+- **Tax deducted at source is not the final tax.** Banks deduct it on deposit interest above a yearly threshold; it is adjusted or refunded when you file.
+- **Advance tax** applies when the tax still due after deductions at source is more than ₹10,000 in a year, which a large capital gain or freelance income can cause. It is paid in four instalments; see [NUMBERS.md](NUMBERS.md).
+- **Freelancers and professionals** can use the presumptive scheme, which treats half of receipts as income up to ₹75 lakh of receipts. GST registration is required once yearly receipts for services cross ₹20 lakh.
+- **Keep the paperwork:** metal invoices, the broker's and fund house's capital gains statements, premium receipts and the PPF passbook.
+
+Anything outside this, such as property, foreign income or a business, is a question for a chartered accountant.
+
 ## Yearly routine
 
 | When | What |
@@ -234,6 +285,7 @@ Review the profile when something changes: a new job, marriage, a dependant, a l
 | 1 to 5 April | PPF deposit |
 | Policy anniversaries | Term and health premiums, by auto-debit |
 | Whenever cash builds up | Lump sum into funds, shares or metal |
+| By 31 March | Review the year's realised gains and losses; old-regime filers finish deductible payments |
 | July | Income tax return, reporting capital gains and dividends |
 | Once a year | Check nominees, read the consolidated account statement, visit the locker, and top up the emergency fund if spending has gone up |
 
@@ -259,6 +311,7 @@ PPF is government-backed and tax-free. The equity columns are before tax and are
 - PPF rate, October to December 2026: [Business Today](https://www.businesstoday.in/personal-finance/story/small-savings-scheme-interest-rates-unchanged-for-q3-fy27-check-ppf-scss-ssy-rates-558892-2026-09-30), [Free Press Journal](https://www.freepressjournal.in/business/small-savings-interest-rates-unchanged-for-oct-dec-ppf-at-71-per-cent-nsc-at-77-pc)
 - Term premiums: [Policybazaar term calculator](https://www.policybazaar.com/life-insurance/term-insurance-calculator/), [Ditto premium chart](https://joinditto.in/articles/term-insurance/term-insurance-premium-chart/), [OnePaisa comparison](https://www.onepaisa.in/articles/2-crore-term-insurance-premium-comparison)
 - Health insurance rules and premiums: [Ditto on IRDAI health rules](https://www.joinditto.in/articles/health-insurance/irdai-health-insurance/), [PolicyX on IRDAI rules 2026](https://www.policyx.com/health-insurance/articles/irdai-new-rules-2026/), [PolicyX plan comparison](https://www.policyx.com/health-insurance/best-health-insurance-plans/), [Rivo guide for young professionals](https://rivo.pe/blog/best-health-insurance-young-professionals-india)
+- Income tax: [Income Tax Department](https://www.incometax.gov.in), [Value Research on equity capital gains, FY 2026-27](https://www.valueresearchonline.com/learn/stocks/ltcg-stcg-tax-stock-gains-fy-2026-27/), [Axis Max Life slab guide, FY 2026-27](https://www.axismaxlife.com/blog/tax-savings/income-tax-slab-2026-27), [advance tax dates](https://taxslabs.com/advance-tax-fy-2026-27/)
 - Demat charges: [Zerodha annual maintenance charge](https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/what-is-the-annual-maintenance-charge)
 - Gold and silver tax: [MMTC-PAMP](https://www.mmtcpamp.com/blog/blog-detail/gold-taxation-rules-india), [Kotak Neo](https://www.kotakneo.com/news/market-news/gold-silver-tax-rules-post-budget-2026/)
 - Bank lockers: [RBI safe deposit locker directions](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12146&Mode=0), [SBI safe deposit lockers](https://sbi.bank.in/en/web/personal-banking/information-services/kyc-guidelines/safe-deposit-lockers)

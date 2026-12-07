@@ -64,12 +64,12 @@ Total put in: ₹22,50,000.
 
 | Average yearly return | Value | After tax if sold at once |
 |---|---|---|
-| 8% | ₹43,98,642 | ₹41,45,687 |
-| 10% | ₹52,42,459 | ₹48,84,027 |
-| 12% | ₹62,62,992 | ₹57,76,993 |
-| 14% | ₹74,97,053 | ₹68,56,796 |
+| 8% | ₹43,98,642 | ₹41,35,569 |
+| 10% | ₹52,42,459 | ₹48,69,690 |
+| 12% | ₹62,62,992 | ₹57,57,553 |
+| 14% | ₹74,97,053 | ₹68,31,186 |
 
-- Tax is 12.5% on gains above ₹1.25 lakh, assuming everything is sold in one financial year.
+- Tax is 12.5% plus 4% cess on gains above ₹1.25 lakh, assuming everything is sold in one financial year.
 - Fund fees are not deducted. An index fund takes about 0.1 to 0.3% a year off the return; a regular-plan active fund takes 1 to 2%.
 - 10 to 12% is roughly what large Indian companies have returned over long periods. The worst 15-year stretches have ended close to PPF-level returns.
 - These are averages. Individual years have ranged from about −50% to well above +50%.
@@ -107,6 +107,37 @@ The monthly rows use the yearly rate divided by 12, compounded monthly. Before t
 ## Inflation
 
 At 5 to 6% inflation, ₹60 lakh fifteen years from now buys what about ₹25 to ₹29 lakh buys today. The same shrinkage applies to every figure on this page.
+
+## Income tax
+
+New regime, salaried person, tax year 2026-27. Taxable income is salary minus the ₹75,000 standard deduction. Tax includes the 4% cess.
+
+| Yearly salary | Taxable income | Tax for the year |
+|---|---|---|
+| ₹8,00,000 | ₹7,25,000 | Nil |
+| ₹12,75,000 | ₹12,00,000 | Nil |
+| ₹15,00,000 | ₹14,25,000 | ₹97,500 |
+| ₹20,00,000 | ₹19,25,000 | ₹1,92,400 |
+| ₹30,00,000 | ₹29,25,000 | ₹4,75,800 |
+
+Tax on equity gains, including cess:
+
+| Gain in the year | Held | Tax |
+|---|---|---|
+| ₹1,00,000 | More than a year | Nil; inside the ₹1.25 lakh limit |
+| ₹2,00,000 | More than a year | ₹9,750 |
+| ₹5,00,000 | More than a year | ₹48,750 |
+| ₹50,000 | Under a year | ₹10,400 |
+| ₹2,00,000 | Under a year | ₹41,600 |
+
+Advance tax instalments, when tax due after TDS is more than ₹10,000 for the year:
+
+| By | Share of the year's tax paid |
+|---|---|
+| 15 June | 15% |
+| 15 September | 45% |
+| 15 December | 75% |
+| 15 March | 100% |
 
 ## Term insurance premiums
 
