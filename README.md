@@ -1,13 +1,14 @@
 # India Starter Money Plan
 
-A step-by-step setup plan for someone in their mid-20s in India who is starting from zero. It covers which accounts to open, in what order, and how six common building blocks work:
+A step-by-step setup plan for someone in their mid-20s in India who is starting from zero. It covers which accounts to open, in what order, and how seven common building blocks work:
 
-1. PPF (Public Provident Fund)
-2. Term insurance till age 60
-3. Health insurance
-4. Mutual funds bought as lump sums (no SIP)
-5. Shares
-6. Physical gold and silver, kept in a bank locker
+1. Emergency fund
+2. PPF (Public Provident Fund)
+3. Term insurance till age 60
+4. Health insurance
+5. Mutual funds bought as lump sums (no SIP)
+6. Shares
+7. Physical gold and silver, kept in a bank locker
 
 > **Educational only.** This is not investment, tax or insurance advice, and the author is not a licensed adviser. The plan explains how each part works and what it costs. It does not say how much to put where, or which fund, share, insurer, bank or broker to choose. Those decisions are yours.
 
@@ -19,7 +20,7 @@ A step-by-step setup plan for someone in their mid-20s in India who is starting 
 - [Accounts to open](#accounts-to-open)
 - [Papers needed](#papers-needed)
 - [Order of setup](#order-of-setup)
-- [The six parts](#the-six-parts)
+- [The seven parts](#the-seven-parts)
 - [Bank locker](#bank-locker)
 - [Yearly routine](#yearly-routine)
 - [What is fixed and what is open](#what-is-fixed-and-what-is-open)
@@ -28,10 +29,11 @@ A step-by-step setup plan for someone in their mid-20s in India who is starting 
 
 ## Before you start
 
-Two things usually come before any investing:
+One thing comes before everything else:
 
-- **A cash buffer.** Typically 3 to 6 months of spending in a savings account, so a bad month never forces a sale. Nothing else in this plan is both quick and safe to withdraw.
 - **No expensive debt.** Credit card balances and personal loans cost more than investments earn.
+
+The emergency fund comes next. It is part 1 of the plan.
 
 ## Accounts to open
 
@@ -54,16 +56,46 @@ Two things usually come before any investing:
 
 ## Order of setup
 
-1. **Bank account.** An existing salary account works.
+1. **Bank account.** An existing salary account works. The emergency fund starts here.
 2. **PPF**, the same day, from net banking.
 3. **Term and health insurance**, applied for in the same week. The term plan's medical test and approval take 1 to 3 weeks. Health cover for a healthy young buyer is usually issued within days.
-4. **Demat and trading**, with only the equity segment switched on. The derivatives segment needs separate income proof and can stay off.
+4. **Demat and trading**, with only the equity segment switched on. The derivatives segment needs separate income proof and can stay off. The same KYC lets you buy mutual funds, including a liquid fund for the emergency money.
 5. **Bank locker.** Apply early if the branch has a waiting list, otherwise before the first metal purchase.
 6. **Nominees** on every account and policy.
 
-## The six parts
+## The seven parts
 
-### 1. PPF
+### 1. Emergency fund
+
+- Money set aside for a lost job, a medical bill the insurer does not pay, or an urgent repair. It is built before any investing and refilled after it is used.
+- The usual size is 3 to 6 months of spending. People with irregular income or dependants often hold more.
+- It has to be safe and reachable within a day or two. The return matters least.
+- That rules out the rest of this plan: PPF is locked, shares and equity funds can be down on the day you need them, and metal sells at a discount.
+
+Three common places to keep it:
+
+| Where | How fast you get it | Indicative return | Safety |
+|---|---|---|---|
+| Savings account | Instantly | The lowest of the three; a few percent a year | Deposit insurance covers ₹5 lakh per person per bank |
+| Fixed deposit, or a sweep-in deposit linked to the account | Same day; a small penalty for breaking it early | About 6 to 6.5% at large banks in early 2026 | The same ₹5 lakh cover |
+| Liquid mutual fund | Next working day; up to ₹50,000 a day instantly at most fund houses | About 6.5% over the year to September 2026 | Not guaranteed and not covered by deposit insurance |
+
+Interest and gains from all three are taxed at your slab rate.
+
+**Liquid funds, and keeping the money out of sight**
+
+- A liquid fund lends for very short periods, up to 91 days, to banks, companies and the government. Its value rises a little almost every day.
+- Money in a liquid fund does not show in your bank or UPI balance, and getting it back takes a working day. That delay is what stops it being spent casually.
+- Instant redemption returns up to ₹50,000, or 90% of your holding if that is lower, in minutes on any day. Larger amounts follow the normal route.
+- A normal withdrawal placed before the afternoon cut-off on a working day is paid on the next working day. Weekends and holidays add to the wait.
+- A very small exit load applies in the first week after each purchase and nothing after that.
+- The direct plan and growth option carry the lowest fees, typically 0.1 to 0.2% a year.
+- Tax is due only when you withdraw, on the gain, at your slab rate.
+- The risk is small but real: if a borrower defaults, the fund's value can dip. It is not a bank deposit.
+- Because instant access is capped, many people keep about a month of spending in the bank and the rest in the liquid fund.
+- A second savings account with no debit card or UPI linked gives the same separation without a fund, at a lower return.
+
+### 2. PPF
 
 - Deposit ₹500 to ₹1.5 lakh in each financial year. More than ₹1.5 lakh is not accepted.
 - The rate is set by the government every quarter. It is 7.1% for October to December 2026 and has been 7.1% since April 2020.
@@ -73,7 +105,7 @@ Two things usually come before any investing:
 - Partial withdrawals start only from the 7th year. One person can hold only one PPF account.
 - PPF deposits count toward the old tax regime's ₹1.5 lakh deduction. The default new regime does not give that deduction.
 
-### 2. Term insurance
+### 3. Term insurance
 
 - Pure term cover pays the sum assured if you die during the term and nothing if you survive it. That is why it is cheap.
 - **Insurers cap cover by income**, at roughly 20 to 25 times annual income for people under 35. A ₹2 crore cover needs about ₹8 to 10 lakh of provable yearly income.
@@ -87,7 +119,7 @@ Two things usually come before any investing:
 - You get 30 days after the policy arrives to cancel for a refund.
 - Tell your nominees the insurer's name and policy number. A claim can only be made if they know the policy exists.
 
-### 3. Health insurance
+### 4. Health insurance
 
 - It pays hospital bills. Without it, one hospital stay can undo years of saving, which is why it sits ahead of every investment in this plan.
 - **An employer's cover ends with the job.** A policy bought later costs more, and conditions picked up in between start their waiting periods from zero.
@@ -113,7 +145,7 @@ Two things usually come before any investing:
 - You get 30 days after the policy arrives to cancel for a refund.
 - Premiums count toward a separate old-regime deduction: up to ₹25,000 a year for yourself and family, plus up to ₹25,000 for parents, or ₹50,000 if they are senior citizens. The default new regime does not give it.
 
-### 4. Mutual funds, bought as lump sums
+### 5. Mutual funds, bought as lump sums
 
 - Every fund has a "direct" plan and a "regular" plan. Direct plans carry lower yearly fees because no distributor is paid.
 - The "growth" option reinvests gains instead of paying them out.
@@ -123,7 +155,7 @@ Two things usually come before any investing:
 - Tax on equity funds: 20% on gains if sold within a year. After a year, 12.5% on gains above ₹1.25 lakh in a financial year.
 - Equity is not guaranteed. Large-cap indices fell about 50% in 2008 and about 38% in March 2020.
 
-### 5. Shares
+### 6. Shares
 
 - Shares are bought through the trading account and held in the demat account. "Delivery" means you buy and hold; this plan uses nothing else.
 - Brokerage on delivery is zero at some discount brokers and a percentage at others. Check the broker's own tariff page.
@@ -132,7 +164,7 @@ Two things usually come before any investing:
 - Tax on gains is the same as for equity funds. Dividends are taxed at your slab rate.
 - A single share can go to zero. A diversified fund cannot, short of the whole market failing.
 
-### 6. Physical gold and silver
+### 7. Physical gold and silver
 
 - Coins and bars of 999 purity with a BIS hallmark are the standard. Check the hallmark code in the BIS Care app.
 - 3% GST is charged on purchase, plus the seller's premium. Coins and bars cost less in charges than jewellery, which adds making charges.
@@ -164,7 +196,7 @@ Needed once you hold physical metal.
 | Policy anniversaries | Term and health premiums, by auto-debit |
 | Whenever cash builds up | Lump sum into funds, shares or metal |
 | July | Income tax return, reporting capital gains and dividends |
-| Once a year | Check nominees, read the consolidated account statement, visit the locker |
+| Once a year | Check nominees, read the consolidated account statement, visit the locker, and top up the emergency fund if spending has gone up |
 
 ## What is fixed and what is open
 
@@ -184,6 +216,7 @@ PPF is government-backed and tax-free. The equity columns are before tax and are
 
 ## Sources
 
+- Emergency fund and liquid funds: [DICGC guide to deposit insurance](https://dicgc.org.in/node/120), [Value Research on liquid funds](https://www.valueresearchonline.com/learn/debt-funds/best-liquid-mutual-funds/), [Univest liquid fund review, September 2026](https://univest.in/blogs/bank-of-india-liquid-fund-direct-growth-review-2026), [Business Standard on FD rates, January 2026](https://www.business-standard.com/finance/personal-finance/fixed-deposit-rates-in-mid-jan-2026-at-5-8-check-best-bank-offers-126011600520_1.html)
 - PPF rate, October to December 2026: [Business Today](https://www.businesstoday.in/personal-finance/story/small-savings-scheme-interest-rates-unchanged-for-q3-fy27-check-ppf-scss-ssy-rates-558892-2026-09-30), [Free Press Journal](https://www.freepressjournal.in/business/small-savings-interest-rates-unchanged-for-oct-dec-ppf-at-71-per-cent-nsc-at-77-pc)
 - Term premiums: [Policybazaar term calculator](https://www.policybazaar.com/life-insurance/term-insurance-calculator/), [Ditto premium chart](https://joinditto.in/articles/term-insurance/term-insurance-premium-chart/), [OnePaisa comparison](https://www.onepaisa.in/articles/2-crore-term-insurance-premium-comparison)
 - Health insurance rules and premiums: [Ditto on IRDAI health rules](https://www.joinditto.in/articles/health-insurance/irdai-health-insurance/), [PolicyX on IRDAI rules 2026](https://www.policyx.com/health-insurance/articles/irdai-new-rules-2026/), [PolicyX plan comparison](https://www.policyx.com/health-insurance/best-health-insurance-plans/), [Rivo guide for young professionals](https://rivo.pe/blog/best-health-insurance-young-professionals-india)

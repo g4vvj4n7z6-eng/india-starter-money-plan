@@ -18,6 +18,26 @@ For a single amount `A` left alone for `n` years:
 value = A × (1 + r)^n
 ```
 
+## Emergency fund
+
+Size, at 3 to 6 months of spending:
+
+| Monthly spending | 3 months | 6 months |
+|---|---|---|
+| ₹20,000 | ₹60,000 | ₹1,20,000 |
+| ₹30,000 | ₹90,000 | ₹1,80,000 |
+| ₹50,000 | ₹1,50,000 | ₹3,00,000 |
+
+What ₹2,00,000 earns in a year, before tax:
+
+| Rate | Earned in a year |
+|---|---|
+| 3% | ₹6,000 |
+| 6% | ₹12,000 |
+| 6.5% | ₹13,000 |
+
+The gap between a savings account and a deposit or liquid fund is a few thousand rupees a year at this size. The stronger reason people move the money is to keep it out of the spending account.
+
 ## PPF, 15 yearly deposits made by 5 April
 
 | Yearly deposit | Total put in | At 6.5% | At 7.1% | At 7.5% |
