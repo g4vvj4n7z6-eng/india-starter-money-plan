@@ -10,7 +10,7 @@ Borrowing is a tool. Used well it buys a home or an education. Used badly it is 
 - Four bureaus keep these records in India: CIBIL, Experian, Equifax and CRIF High Mark.
 - Each bureau must give you one free full report a year. Read it for loans or cards you do not recognise.
 - What moves the score:
-  - **Paying on time.** One missed payment stays on the record for years.
+  - **Paying on time.** A missed payment shows on your report and lowers the score.
   - **How much of your limit you use.** Staying under about 30% of a card's limit is the commonly quoted mark.
   - **How long you have had credit.** Older accounts help.
   - **How often you apply.** Many applications in a short time lower it.
@@ -19,7 +19,7 @@ Borrowing is a tool. Used well it buys a home or an education. Used badly it is 
 ## Credit cards
 
 - **Pay the total amount due, not the minimum due.** Paying the minimum keeps the account in good standing but charges interest on the rest.
-- Interest on unpaid balances runs at about 2.5 to 3.75% a month, which is 30 to 45% a year before interest is charged on interest, and more once it is.
+- Interest on unpaid balances runs up to about 3.75% a month, which is 45% a year before interest is charged on interest. Some cards charge less.
 - The interest-free period applies only when the previous bill was paid in full. Carry a balance and new purchases attract interest from the day you make them.
 - Cash withdrawn on a card carries a fee and interest from the first day.
 - Setting up automatic payment of the full bill removes the risk of a missed date.
@@ -28,7 +28,7 @@ Borrowing is a tool. Used well it buys a home or an education. Used badly it is 
 ## Pay-later and "no-cost" instalments
 
 - Buy-now-pay-later and instalment offers are loans. They appear on your credit report and a missed instalment hurts the score.
-- "No-cost" usually means the interest is built into the price or offset by a discount you would otherwise have received. A processing fee and GST on the interest are often added.
+- "No-cost" usually means the interest is built into the price or offset by a discount you would otherwise have received.
 
 ## Loans
 
@@ -36,19 +36,19 @@ Typical yearly interest rates. Lenders set their own, so check the current figur
 
 | Loan | Typical rate | Secured by |
 |---|---|---|
-| Home loan | About 7.25 to 9.5% | The property |
-| Education loan | About 7 to 13%; public banks sit at the lower end | Often a co-borrower, sometimes collateral |
-| Vehicle loan | About 8.5 to 12% | The vehicle |
-| Personal loan | About 10 to 24%, and more from some lenders | Nothing |
-| Credit card balance | About 30 to 45% | Nothing |
+| Home loan | About 7.5 to 10%, more for weaker credit records | The property |
+| Education loan | About 7 to 10% at a large public bank; about 10% and up at specialist lenders | Often a co-borrower, sometimes collateral |
+| Vehicle loan | About 8.5 to 9.5% for a new car at a large public bank; 10.5 to 16% for a used car; 12 to 16% for a two-wheeler | The vehicle |
+| Personal loan | About 10 to 15% at a large public bank, and higher at other lenders | Nothing |
+| Credit card balance | Up to about 45% | Nothing |
 
 Before signing any loan, find out:
 
 - the interest rate, and whether it is fixed or floating;
 - the processing fee and any insurance bundled in;
 - the total interest over the full term, not just the monthly instalment;
-- prepayment terms. Lenders cannot charge for early repayment of a floating-rate loan taken by an individual for non-business use. Fixed-rate loans can carry a charge;
-- what share of your income all instalments together will take. Lenders commonly stop at around 40 to 50%.
+- prepayment terms. Lenders cannot charge for early repayment of a floating-rate loan taken by an individual for non-business use. This covers loans sanctioned or renewed from 1 January 2026. Fixed-rate loans can carry a charge;
+- what share of your income all instalments together will take. Each lender sets its own ceiling.
 
 A longer term lowers the instalment and raises the total cost. A ₹50 lakh home loan at 8.5% over 20 years costs about ₹54 lakh in interest, more than the amount borrowed. Worked examples are in [NUMBERS.md](../NUMBERS.md). Home loans and car loans have their own chapters: [Buying a home](11-buying-a-home.md) and [Buying a car](12-buying-a-car.md).
 

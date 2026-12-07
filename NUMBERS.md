@@ -303,25 +303,25 @@ Cash needed to buy a ₹60,00,000 ready home with an 80% loan: down payment ₹1
 | 5 years | ₹16,801 | ₹2,08,089 |
 | 7 years | ₹13,075 | ₹2,98,316 |
 
-Loan balance against the car's value. On-road price ₹10,00,000, of which ₹8,50,000 is the ex-showroom price. Value falls by 21%, 33% and 41% of the ex-showroom price after one, three and five years, the averages in the 2026 resale study. Loans at 9.5%:
+Loan balance against the car's value. On-road price ₹10,00,000. Value falls by 21%, 33% and 41% of the on-road price after one, three and five years, the averages in the 2026 resale study. Loans at 9.5%:
 
 | After | Car's value | Balance, ₹10,00,000 over 7 years | Balance, ₹8,00,000 over 5 years |
 |---|---|---|---|
-| 1 year | ₹6,71,500 | ₹8,94,351 | ₹6,68,766 |
-| 3 years | ₹5,69,500 | ₹6,50,555 | ₹3,65,930 |
-| 5 years | ₹5,01,500 | ₹3,55,966 | nil |
+| 1 year | ₹7,90,000 | ₹8,94,351 | ₹6,68,766 |
+| 3 years | ₹6,70,000 | ₹6,50,555 | ₹3,65,930 |
+| 5 years | ₹5,90,000 | ₹3,55,966 | nil |
 
 Five years of owning that car, with ₹2,00,000 down and ₹8,00,000 borrowed over 5 years. Fuel assumes 10,000 km a year at 15 km a litre and ₹105 a litre:
 
 | Cost | Amount |
 |---|---|
-| Loss in value: ₹10,00,000 paid less ₹5,01,500 resale | ₹4,98,500 |
+| Loss in value: ₹10,00,000 paid less ₹5,90,000 resale | ₹4,10,000 |
 | Loan interest | ₹2,08,089 |
 | Fuel: about 667 litres a year for 5 years | ₹3,50,000 |
-| Total | ₹10,56,589 |
-| Per month | ₹17,610 |
-| Per kilometre | ₹21 |
+| Total | ₹9,68,089 |
+| Per month | ₹16,135 |
+| Per kilometre | ₹19 |
 
-Insurance renewals, servicing, tyres, parking and tolls are not included. The study does not say which price its percentages are measured against; the ex-showroom price is assumed here. See [Buying a car](docs/12-buying-a-car.md).
+Insurance renewals, servicing, tyres, parking and tolls are not included. See [Buying a car](docs/12-buying-a-car.md).
 
 Sources are listed in [SOURCES.md](SOURCES.md).

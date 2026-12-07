@@ -24,8 +24,8 @@ On those assumptions, ₹30,000 a month today needs roughly ₹6.5 to ₹8.6 cro
 
 | Vehicle | Who it is for | Return | Access | Tax |
 |---|---|---|---|---|
-| Provident fund (EPF) | Salaried employees | Set yearly; 8.25% for 2025-26 | At retirement, and in part for some needs | Tax-free after five years of service; interest on your own contributions above ₹2.5 lakh a year is taxed |
-| National Pension System (NPS) | Anyone | Market-linked mix of shares and bonds | Locked until 60, with limited partial withdrawals | See below |
+| Provident fund (EPF) | Salaried employees | Set yearly; 8.25% for 2025-26 | Up to 75% of the balance after one year of service; at least 25% stays invested until retirement | Tax-free after five years of continuous service; interest on your own contributions above ₹2.5 lakh a year is taxed |
+| National Pension System (NPS) | Anyone | Market-linked mix of shares and bonds | Normal exit at 60 or after 15 years, whichever is earlier; limited partial withdrawals before that | See below |
 | PPF | Anyone | Set quarterly; 7.1% now | 15 years, then extendable in blocks of 5 | Tax-free |
 | Equity mutual funds and shares | Anyone | Not guaranteed; the highest long-run potential | Any time | Capital gains tax on sale |
 | Annuity | Bought at retirement | Fixed income for life | None once bought | Income taxed at your slab rate |
@@ -35,14 +35,15 @@ On those assumptions, ₹30,000 a month today needs roughly ₹6.5 to ₹8.6 cro
 - Rules notified in December 2025 allow up to 80% of the fund as a lump sum, with at least 20% used to buy an annuity.
 - A fund of ₹8 lakh or less can be taken out in full.
 - You can stay invested and delay withdrawal up to age 85.
-- Sources disagree on how the part of the lump sum above 60% is taxed. Check the current position before relying on it.
+- Only 60% of the fund is tax-free as a lump sum. Anything taken above that is added to income and taxed at your slab rate.
+- Leaving before the normal exit puts 80% of the fund into an annuity.
 - Annuity income is taxed at your slab rate.
 
 **Provident fund points**
 
-- You contribute 12% of basic pay and the employer adds a matching amount, part of which goes to the pension scheme.
+- You contribute 12% of basic pay plus dearness allowance. This is compulsory on pay up to ₹25,000 a month, a ceiling in force since 17 September 2026. The employer matches it, and 8.33% of pay goes to the pension scheme.
 - Transfer the balance when you change jobs. Withdrawing it resets the clock and can make it taxable.
-- A voluntary contribution on top of the 12% earns the same rate.
+- You can choose to contribute more than 12%.
 
 ## What matters most over the years
 

@@ -55,6 +55,11 @@ The Reserve Bank raised its repo rate from 5.5% to 6% on 4 December 2026. Loan a
 - Registration and transfer of a car: [Motor Vehicles Act, 1988, sections 41, 50 and 51](https://devgan.in/mva/chapter_04.php), [sections 146 and 157](https://devgan.in/mva/chapter_11.php), [Autocar India on transferring ownership](https://www.autocarindia.com/auto-features/how-to-transfer-vehicle-ownership-in-india-process-documents-fees-explained-441160), [Spinny on used car documents](https://www.spinny.com/blog/which-used-car-documents-should-i-verify-before-making-payment-in-india/)
 - Older vehicles in Delhi: [Upstox on the Supreme Court order](https://upstox.com/news/business-news/latest-updates/sc-halts-action-against-end-of-life-diesel-petrol-vehicles-owner-in-delhi-ncr-for-now/article-179632/)
 - The 20/4/10 yardstick: [IDFC FIRST Bank](https://www.idfcfirst.bank.in/finfirst-blogs/finance/what-is-20-4-10-rule)
+- Provident fund rules, 2026: [EPFO wage ceiling FAQ, September 2026](https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2026/09/EPFO_Wage_Ceiling_FAQs.pdf), [EPFO FAQ](https://epfo.gov.in/faq-epfo)
+- NPS exit rules and tax: [PFRDA press release, December 2025](https://pfrda.org.in/documents/33652/86710/Press+Release+-+Key+changes+-+Exit+Regulations+.pdf), [NPS record-keeper on tax](https://npscra.proteantech.in/tax-benefits-under-nps.php)
+- Credit reports and card rules: [RBI Credit Information Companies Directions](https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12926), [RBI credit card Directions](https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13155), [SBI Card terms](https://www.sbicard.com/en/most-important-terms-and-conditions.page), [Equifax FAQ](https://www.equifax.co.in/support/faq)
+- Lender rate pages: [SBI home loans](https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/home-loans-interest-rates-current), [SBI education loans](https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/education-loan-scheme)
+- Motor rules checked again: [IRDAI circulars](https://irdai.gov.in/circulars), [LiveLaw on the Supreme Court order](https://www.livelaw.in), [All India Radio on Delhi's electric vehicle policy](https://www.newsonair.gov.in/delhi-begins-implementation-of-electric-vehicle-policy-2026), [SBI General on Uttar Pradesh road tax](https://www.sbigeneral.in/blog/motor-insurance/rto/uttar-pradesh-road-tax), [Acko on the no-claim bonus](https://www.acko.com/articles/car-insurance/why-is-ncb-so-important-in-car-insurance)
 
 Further reading: the community-run [India Investments wiki](https://www.indiainvestments.wiki).
 
@@ -73,6 +78,6 @@ Go to these for the current rule, and to check that a firm is registered.
 
 ## What rests on convention
 
-Some figures in this guide are rules of thumb, not rules: the 50/30/20 split, 750 as a good credit score, using under 30% of a card limit, instalments at 40 to 50% of income, a retirement fund of 25 to 33 times yearly spending, rent deposits, a 30-year title search, the 20/4/10 yardstick for a car, and keeping tax papers for eight years.
+Some figures in this guide are rules of thumb, not rules: the 50/30/20 split, 750 as a good credit score, using under 30% of a card limit, a retirement fund of 25 to 33 times yearly spending, rent deposits, a 30-year title search, the 20/4/10 yardstick for a car, and keeping tax papers for eight years.
 
 Loan and card rate ranges come from comparison sites and move with each lender. Many sources above are summaries by news and finance sites, not the official text. Where a rule matters to a decision, read it at the official body.

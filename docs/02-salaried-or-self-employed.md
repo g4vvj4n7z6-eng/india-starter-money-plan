@@ -22,7 +22,7 @@ Most of this guide applies to everyone. This page covers what differs depending 
 ## If you are salaried
 
 - **Read the salary slip.** The cost-to-company figure in an offer letter is not what reaches the bank. Provident fund, professional tax and income tax come off first.
-- **Provident fund (EPF).** You put in 12% of basic pay and the employer adds a matching amount, part of which goes to a pension scheme. Each member has one Universal Account Number for life.
+- **Provident fund (EPF).** You put in 12% of basic pay plus dearness allowance and the employer adds a matching amount, part of which goes to a pension scheme. It is compulsory on pay up to ₹25,000 a month. Each member has one Universal Account Number for life.
   - Check the passbook on the EPFO site once a year.
   - Add a nominee online.
   - When you change jobs, transfer the balance. Do not withdraw it. Money taken out before five years of service is taxable, and the long-term growth is lost.

@@ -40,7 +40,7 @@ On top of this come brokerage, legal fees, interiors, moving, society deposits, 
 ## How much a lender will give
 
 - **Share of the property's value.** Up to 90% for a loan up to ₹30 lakh, 80% up to ₹75 lakh and 75% above that. Stamp duty and registration are generally left out of the value.
-- **Share of your income.** Lenders usually want all your instalments together to stay within about 40 to 50% of take-home pay, sometimes more for high incomes. This is each lender's own rule, not a Reserve Bank limit.
+- **Share of your income.** Each lender caps the share of take-home pay that all your instalments together can take. This is the lender's own rule, not a Reserve Bank limit.
 - **Term.** Up to 30 years, usually ending by retirement age.
 - **Credit score.** A higher score gets a lower rate. There is no official minimum, and lenders keep their best rates for the highest scores.
 - **A co-applicant's income** can be added to raise the amount. Both of you are then liable for the whole loan.
