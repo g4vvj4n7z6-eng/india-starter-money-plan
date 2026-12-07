@@ -28,9 +28,9 @@ What changes in your money when life changes. Each event below lists what to loo
 
 ## Buying a vehicle
 
-- Third-party motor insurance is compulsory by law. Comprehensive cover also pays for damage to your own vehicle.
-- Count the full cost of owning it: fuel, insurance, servicing, parking and the fall in resale value.
-- A vehicle loses value from the first day, so the loan for it is best kept short.
+- This has its own chapter: [Buying a car](12-buying-a-car.md).
+- Third-party motor insurance is compulsory by law.
+- Count the full cost of owning it, not just the instalment.
 
 ## Marriage
 
