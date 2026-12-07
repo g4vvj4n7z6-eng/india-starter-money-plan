@@ -22,6 +22,7 @@ A step-by-step setup plan for someone in their mid-20s in India who is starting 
 - [Order of setup](#order-of-setup)
 - [The seven parts](#the-seven-parts)
 - [Bank locker](#bank-locker)
+- [Risk profile](#risk-profile)
 - [Yearly routine](#yearly-routine)
 - [What is fixed and what is open](#what-is-fixed-and-what-is-open)
 - [What the numbers look like](#what-the-numbers-look-like)
@@ -188,6 +189,42 @@ Needed once you hold physical metal.
 - Visit at least once a year. A locker left unused for years can be broken open after notice.
 - Add a nominee, or hold it jointly with a family member.
 
+## Risk profile
+
+Your risk profile decides the part of this plan that is left open: how much goes into funds, shares and metal. It has three pieces, and they do not always agree.
+
+| Piece | The question | What drives it |
+|---|---|---|
+| Capacity | How much loss can your situation absorb? | Age, years until the money is needed, income stability, dependants, debts, size of the emergency fund |
+| Tolerance | How much loss can you watch without selling? | Temperament and experience; mostly unknown until you have lived through a fall |
+| Need | How much return do your goals require? | The goal amount, the time left and what you can save |
+
+- **Capacity is usually high in the mid-20s**: decades of earning ahead and often no dependants. It drops when income is unstable, when others rely on you, or when the money has a near date on it.
+- **Tolerance is the one people misjudge.** Saying you can sit through a 40% fall is different from watching ₹4 lakh of a ₹10 lakh holding disappear. See [NUMBERS.md](NUMBERS.md) for what falls look like in rupees.
+- When the three disagree, the lowest one sets the limit. High capacity does not help if you sell at the bottom.
+- Money needed within about 3 to 5 years is generally kept out of equity, whatever the profile.
+
+**How each part of the plan sits on the risk scale**
+
+| Part | Risk to the amount you put in | Other risks |
+|---|---|---|
+| Savings account, fixed deposit | Very low, within the ₹5 lakh deposit insurance | Inflation outruns it |
+| Liquid fund | Low | A rare borrower default |
+| PPF | None; government-backed | Locked for 15 years; the rate can be cut |
+| Term and health insurance | Not investments; they transfer risk away from you | Claim rejected if facts were hidden |
+| Equity mutual funds | Very high over months, lower over 10 years or more | Falls of 30 to 50% have happened |
+| Shares | Very high | A single company can go to zero |
+| Physical gold and silver | High; silver swings more than gold | Earns no income; costs to buy, store and sell |
+
+**Ways to find out your profile**
+
+- Every mutual fund carries a SEBI riskometer with six levels, from Low to Very High. It rates the fund, not you, but it shows what you are taking on.
+- SEBI-registered investment advisers are required to assess a client's risk profile before recommending anything. Many fund houses and brokers offer free questionnaires that do a simpler version.
+- Rules of thumb such as "100 minus your age in equity" exist. They look only at age, so they are a starting point at best.
+- The real test is your own behaviour in the first serious fall. Many people begin with a smaller equity share and raise it once they have seen one.
+
+Review the profile when something changes: a new job, marriage, a dependant, a loan, or a goal coming within five years.
+
 ## Yearly routine
 
 | When | What |
@@ -201,7 +238,7 @@ Needed once you hold physical metal.
 ## What is fixed and what is open
 
 - **Fixed by the rules:** the term premium, the health premium for that year, and PPF up to ₹1.5 lakh a year.
-- **Open, and yours to decide:** the split between funds, shares and metal, and which ones to buy.
+- **Open, and yours to decide:** the split between funds, shares and metal, and which ones to buy. Your [risk profile](#risk-profile) is what guides the split.
 
 ## What the numbers look like
 

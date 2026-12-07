@@ -74,6 +74,27 @@ Total put in: ₹22,50,000.
 - 10 to 12% is roughly what large Indian companies have returned over long periods. The worst 15-year stretches have ended close to PPF-level returns.
 - These are averages. Individual years have ranged from about −50% to well above +50%.
 
+## What a fall looks like
+
+Loss in rupees for a given amount held in equity:
+
+| Amount in equity | Falls 20% | Falls 35% | Falls 50% |
+|---|---|---|---|
+| ₹1,00,000 | ₹20,000 | ₹35,000 | ₹50,000 |
+| ₹5,00,000 | ₹1,00,000 | ₹1,75,000 | ₹2,50,000 |
+| ₹10,00,000 | ₹2,00,000 | ₹3,50,000 | ₹5,00,000 |
+| ₹25,00,000 | ₹5,00,000 | ₹8,75,000 | ₹12,50,000 |
+
+Gain needed to get back to where you started:
+
+| Fall | Gain needed to recover |
+|---|---|
+| 20% | 25% |
+| 35% | 54% |
+| 50% | 100% |
+
+Large-cap Indian indices fell about 50% in 2008 and about 38% in early 2020. The same percentage fall costs far more in rupees late in the plan than early, because the amount invested is larger.
+
 ## Why the monthly amount matters more than the first lump sum
 
 | | After 15 years at 10% | At 12% |
