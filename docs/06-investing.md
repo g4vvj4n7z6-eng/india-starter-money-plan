@@ -7,7 +7,7 @@ Four places for long-term money, from the safest to the most volatile. How much 
 ## PPF
 
 - Deposit ₹500 to ₹1.5 lakh in each financial year. More than ₹1.5 lakh is not accepted.
-- The rate is set by the government every quarter. It is 7.1% for October to December 2026 and has been 7.1% since April 2020.
+- The rate is set by the government every quarter. It is 7.1% for October to December 2026 and has been 7.1% since April 2020. The rate for January to March 2027 is due around 31 December 2026.
 - Interest and the maturity amount are tax-free.
 - The account runs for 15 full financial years after the year you open it. One opened before 31 March 2027 matures on 1 April 2042.
 - **Deposit by the 5th of April.** Interest is paid on the lowest balance between the 5th and the end of each month, so a later deposit earns nothing for that month.

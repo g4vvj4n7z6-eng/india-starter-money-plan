@@ -33,7 +33,7 @@ The showroom quotes an ex-showroom price. What you pay is the on-road price.
 ## Insurance on a new car
 
 - **Third-party cover is compulsory.** It pays for injury or damage you cause to other people. Driving without it is an offence.
-- **A new car is sold with several years of third-party cover paid up front.** The requirement has been three years since 2018. In August 2026 the Supreme Court ordered it raised to four years for cars and six for two-wheelers. As of early December 2026 the insurance regulator had not issued that direction, so new cars were still being sold with three years. Check which term applies on the day you buy.
+- **A new car is sold with several years of third-party cover paid up front.** The requirement has been three years since 2018. In August 2026 the Supreme Court ordered it raised to four years for cars and six for two-wheelers. As of 11 December 2026 the insurance regulator had not issued that direction, so new cars were still being sold with three years. Check which term applies on the day you buy.
 - **The third-party premium is set by the government,** by engine size. The widely quoted yearly rates are ₹2,094 up to 1,000 cc, ₹3,416 from 1,000 to 1,500 cc and ₹7,897 above that, plus GST.
 - **Own-damage cover is optional** and insurers set its price. It pays for damage to, or theft of, your own car.
 - **Personal accident cover for the owner-driver is compulsory,** with a minimum of ₹15 lakh. It can be left out only if you already hold a separate personal accident policy of at least ₹15 lakh.
@@ -47,7 +47,7 @@ The showroom quotes an ex-showroom price. What you pay is the on-road price.
 
 ## The car loan
 
-- **Rates.** One large public bank listed new car loans at 8.55 to 9.50% in October 2026, electric car loans from 8.45%, and used car loans at 10.60 to 15.75%. These figures were collected before the repo rate rose to 6% on 4 December 2026.
+- **Rates.** One large public bank listed new car loans at 8.55 to 9.50% in October 2026, electric car loans from 8.45%, and used car loans at 10.60 to 15.75%. These were still its rates on 11 December, a week after the repo rate rose to 6% on 4 December 2026.
 - **Many car loans are fixed-rate,** including that bank's. The rate at the start stays for the whole loan, so a later change in the repo rate does not move your instalment. It does change what new borrowers are offered.
 - **Term and amount.** Lenders offer terms up to seven or eight years and advertise up to 100% of the on-road price.
 - **Fees.** A processing fee is charged at the start. It ranges from a small flat amount at some banks to about 0.5 to 1% of the loan at others.
@@ -76,7 +76,7 @@ With the full price borrowed, the loan is still larger than the car's value a ye
 ## What a car costs to own
 
 - **Loss in value is the largest cost.** A 2026 study of more than 11,000 resale deals found that a new car loses on average 21% of its on-road price after one year, 33% after three and 41% after five.
-- **Fuel.** Petrol cost about ₹102 a litre in Delhi and ₹111 in Mumbai in early December 2026.
+- **Fuel.** Petrol cost about ₹102 a litre in Delhi and ₹111 in Mumbai on 11 December 2026, unchanged since May.
 
 Five years with the ₹10 lakh car above, bought with 20% down and an ₹8 lakh loan at 9.5% over five years, driven 10,000 km a year at 15 km a litre and ₹105 a litre:
 

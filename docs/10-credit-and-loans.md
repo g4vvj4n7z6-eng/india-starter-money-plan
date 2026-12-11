@@ -32,11 +32,11 @@ Borrowing is a tool. Used well it buys a home or an education. Used badly it is 
 
 ## Loans
 
-Typical yearly interest rates. Lenders set their own, so check the current figure. The Reserve Bank raised its repo rate by half a point to 6% on 4 December 2026, so floating rates are moving up from the figures below.
+Typical yearly interest rates. Lenders set their own, so check the current figure. The Reserve Bank raised its repo rate by half a point to 6% on 4 December 2026. By 11 December one large private bank had moved its home loans up, while the largest public bank was still on the rates it set in October, which are the ones below.
 
 | Loan | Typical rate | Secured by |
 |---|---|---|
-| Home loan | About 7.5 to 10%, more for weaker credit records | The property |
+| Home loan | From 7.5% at the largest public bank, not yet repriced; from 8.6% at a large private bank after the December rise; more for weaker credit records | The property |
 | Education loan | About 7 to 10% at a large public bank; about 10% and up at specialist lenders | Often a co-borrower, sometimes collateral |
 | Vehicle loan | About 8.5 to 9.5% for a new car at a large public bank; 10.5 to 16% for a used car; 12 to 16% for a two-wheeler | The vehicle |
 | Personal loan | About 10 to 15% at a large public bank, and higher at other lenders | Nothing |

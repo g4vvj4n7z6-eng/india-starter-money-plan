@@ -50,7 +50,7 @@ What a lender will give and what is comfortable to repay are different numbers. 
 ## How a home loan works
 
 - **Floating rate.** Most home loans float. Banks link them to an outside benchmark, usually the Reserve Bank's repo rate, plus a spread. When the repo rate moves, your rate follows at the next reset, which comes at least once in three months.
-- **The repo rate rose by half a point to 6% on 4 December 2026.** Repo-linked loans rise by the same amount at their next reset.
+- **The repo rate rose by half a point to 6% on 4 December 2026.** Repo-linked loans rise by the same amount at their next reset. By 11 December one large private bank had already priced its home loans at the repo rate plus 2.6% and up, which is 8.6% and up; the largest public bank had not yet changed its rates.
 - **When the rate rises,** the lender has to tell you and offer a choice: a higher instalment, a longer term or a mix. Lenders can also offer a switch to a fixed rate, for a fee.
 - **Fixed rate.** The rate is set for a period or for the full term, and is usually higher than the floating rate on offer the same day. Fixed-rate loans can carry a prepayment charge.
 - **The spread matters more than today's rate.** Two loans at the same rate today can differ for 20 years if one has a larger spread over the benchmark.

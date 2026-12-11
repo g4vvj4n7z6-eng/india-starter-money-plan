@@ -45,7 +45,7 @@ Rates at one large public bank, as listed in October 2026:
 | Study abroad | 9.15 to 9.65% |
 
 - Women students get 0.50% off that bank's standard student loan and standard study-abroad loan, but not its premier-institution rates.
-- These rates float. They were set when the repo rate was 5.5%, and it rose to 6% on 4 December 2026.
+- These rates float. They were set when the repo rate was 5.5%. It rose to 6% on 4 December 2026, and the bank had not changed them by 11 December, so expect them to rise.
 - A specialist education lender lists rates from 9.95% with collateral and from 11.25% without, with a processing fee of up to 1.25% plus GST.
 - At the public bank the processing fee is nil up to ₹10 lakh and ₹5,000 plus GST from ₹10 lakh to ₹20 lakh. Its study-abroad loan charges 0.5%, between ₹10,000 and ₹50,000, plus GST.
 
@@ -85,7 +85,7 @@ Letting the interest build up costs about ₹1.3 lakh more and raises the instal
 
 - **The loan is larger and usually needs collateral.** One large bank lends up to ₹3 crore for study abroad against security.
 - **Repayment can start sooner.** That bank's study-abroad loan starts repayment six months after the course ends, not a year.
-- **The rupee adds a risk.** The loan is in rupees and the fees are in foreign currency. The dollar cost about ₹93 in early December 2026, and the Reserve Bank's reference rate moved between about ₹90 and ₹97 in the first half of the year. Fees of 40,000 dollars a year cost ₹36.0 lakh at ₹90 and ₹38.8 lakh at ₹97.
+- **The rupee adds a risk.** The loan is in rupees and the fees are in foreign currency. The dollar cost about ₹93 in early December 2026 (₹92.75 at the close on 10 December), and the Reserve Bank's reference rate moved between about ₹90 and ₹97 in the first half of the year. Fees of 40,000 dollars a year cost ₹36.0 lakh at ₹90 and ₹38.8 lakh at ₹97.
 - **Sending the money.** A resident can send up to 250,000 dollars abroad in a financial year, and studies fall within that limit.
 - **Tax collected when money is sent abroad for education:**
   - nothing, when it is paid out of an education loan from a bank or financial institution;
