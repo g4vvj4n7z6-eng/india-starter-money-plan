@@ -49,7 +49,7 @@ On those assumptions, ₹30,000 a month today needs roughly ₹6.5 to ₹8.6 cro
 
 - **Start, then raise the amount** with every pay rise.
 - **Do not touch it.** Retirement money withdrawn for a wedding or a car is the most common way a plan fails.
-- **Risk falls as the date approaches.** People usually move money needed in the next few years out of equity as they near retirement, so that a late crash cannot force a sale. See [Risk profile](07-risk-profile.md).
+- **Risk falls as the date approaches.** People usually move money needed in the next few years out of equity as they near retirement, so that a late crash cannot force a sale. See [Risk profile](08-risk-profile.md).
 - **Inflation does not stop at 60.** A retirement can last 25 to 30 years, so part of the fund usually stays in assets that can grow.
 - **Health cover has to outlast the job.** An employer's policy ends at retirement. A policy of your own, bought young, can keep being renewed into retirement.
 - **Term cover is meant to end.** By 60 the fund you have built replaces the need for it.

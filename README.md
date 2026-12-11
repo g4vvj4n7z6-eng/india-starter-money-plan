@@ -1,6 +1,6 @@
 # India Starter Money Plan
 
-A money guide for people in India in their 20s who are setting up their financial life from zero. It starts with habits, moves through accounts, safety nets and investing, and ends with retirement, loans, buying a home and a car, higher studies, life events, paperwork and the traps to avoid.
+A money guide for people in India in their 20s who are setting up their financial life from zero. It starts with habits and the first salary, moves through accounts, safety nets and investing, and ends with retirement, loans, buying a home and a car, higher studies, life events, paperwork and the traps to avoid.
 
 > **Educational only.** This is not investment, tax, insurance or legal advice, and the author is not a licensed adviser. The guide explains how things work and what they cost. It does not say how much to put where, or which fund, share, insurer, bank or broker to choose. Those decisions are yours.
 
@@ -12,21 +12,22 @@ A money guide for people in India in their 20s who are setting up their financia
 |---|---|---|
 | 1 | [Money basics](docs/01-money-basics.md) | Tracking spending, saving first, clearing expensive debt, goals with dates, growing income |
 | 2 | [Salaried or self-employed](docs/02-salaried-or-self-employed.md) | What differs for each: provident fund, tax, insurance, income proof |
-| 3 | [Accounts and setup](docs/03-accounts-and-setup.md) | Bank, PPF, demat and trading accounts, the bank locker, papers and the order to open them |
-| 4 | [Emergency fund](docs/04-emergency-fund.md) | How much, and where to keep it: savings account, deposit or liquid fund |
-| 5 | [Insurance](docs/05-insurance.md) | Term, health (medical), accident and disability, critical illness, and why ULIPs and endowment plans are avoided |
-| 6 | [Investing](docs/06-investing.md) | PPF, lump-sum mutual funds, shares, physical gold and silver |
-| 7 | [Risk profile](docs/07-risk-profile.md) | Capacity, tolerance and need, and how each investment sits on the risk scale |
-| 8 | [Tax planning](docs/08-tax.md) | The two regimes, how each product is taxed, allowances and filing |
-| 9 | [Retirement](docs/09-retirement.md) | How much is needed, provident fund, NPS, and why starting early matters |
-| 10 | [Credit and loans](docs/10-credit-and-loans.md) | Credit score, credit cards, loan costs and what to check before borrowing |
-| 11 | [Buying a home](docs/11-buying-a-home.md) | Rent or buy, the real cost, how a home loan works, checks before paying, tax and paying it off sooner |
-| 12 | [Buying a car](docs/12-buying-a-car.md) | The on-road price, insurance, the car loan, what a car costs to own, new or used, electric cars |
-| 13 | [Higher studies and education loans](docs/13-higher-studies.md) | Weighing a course, how education loans work, government help, tax, and studying abroad |
-| 14 | [Life events](docs/14-life-events.md) | First job, marriage, a home, children, parents, job loss, a windfall |
-| 15 | [Paperwork and safety](docs/15-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
-| 16 | [Money traps](docs/16-money-traps.md) | Trading futures and options, tip groups, crypto, insurance sold as investment, "guaranteed" schemes, risky platforms and borrowing traps |
-| 17 | [Yearly routine](docs/17-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
+| 3 | [Your first salary](docs/03-first-salary.md) | The offer letter, CTC against in-hand pay, the payslip, tax from the first month, negotiating, leaving |
+| 4 | [Accounts and setup](docs/04-accounts-and-setup.md) | Bank, PPF, demat and trading accounts, the bank locker, papers and the order to open them |
+| 5 | [Emergency fund](docs/05-emergency-fund.md) | How much, and where to keep it: savings account, deposit or liquid fund |
+| 6 | [Insurance](docs/06-insurance.md) | Term, health (medical), accident and disability, critical illness, and why ULIPs and endowment plans are avoided |
+| 7 | [Investing](docs/07-investing.md) | PPF, lump-sum mutual funds, shares, physical gold and silver |
+| 8 | [Risk profile](docs/08-risk-profile.md) | Capacity, tolerance and need, and how each investment sits on the risk scale |
+| 9 | [Tax planning](docs/09-tax.md) | The two regimes, how each product is taxed, allowances and filing |
+| 10 | [Retirement](docs/10-retirement.md) | How much is needed, provident fund, NPS, and why starting early matters |
+| 11 | [Credit and loans](docs/11-credit-and-loans.md) | Credit score, credit cards, loan costs and what to check before borrowing |
+| 12 | [Buying a home](docs/12-buying-a-home.md) | Rent or buy, the real cost, how a home loan works, checks before paying, tax and paying it off sooner |
+| 13 | [Buying a car](docs/13-buying-a-car.md) | The on-road price, insurance, the car loan, what a car costs to own, new or used, electric cars |
+| 14 | [Higher studies and education loans](docs/14-higher-studies.md) | Weighing a course, how education loans work, government help, tax, and studying abroad |
+| 15 | [Life events](docs/15-life-events.md) | First job, marriage, a home, children, parents, job loss, a windfall |
+| 16 | [Paperwork and safety](docs/16-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
+| 17 | [Money traps](docs/17-money-traps.md) | Trading futures and options, tip groups, crypto, insurance sold as investment, "guaranteed" schemes, risky platforms and borrowing traps |
+| 18 | [Yearly routine](docs/18-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
 
 Supporting pages:
 
@@ -49,11 +50,11 @@ Supporting pages:
 
 ## How to use it
 
-- Read chapters 1 to 5 in order and act on them first. They are the base.
-- Chapters 6 to 9 are the long-term part. Answer the [self-interview](SELF-INTERVIEW.md) before deciding amounts.
-- Chapters 10 to 15 are reference for when you need them.
-- Chapter 16 is worth reading before any money decision that looks like a shortcut.
-- Chapter 17 is the page to come back to each year.
+- Read chapters 1 to 6 in order and act on them first. They are the base.
+- Chapters 7 to 10 are the long-term part. Answer the [self-interview](SELF-INTERVIEW.md) before deciding amounts.
+- Chapters 11 to 16 are reference for when you need them.
+- Chapter 17 is worth reading before any money decision that looks like a shortcut.
+- Chapter 18 is the page to come back to each year.
 
 ## Licence
 

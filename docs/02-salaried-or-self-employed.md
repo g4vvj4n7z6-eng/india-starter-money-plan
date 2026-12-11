@@ -21,14 +21,14 @@ Most of this guide applies to everyone. This page covers what differs depending 
 
 ## If you are salaried
 
-- **Read the salary slip.** The cost-to-company figure in an offer letter is not what reaches the bank. Provident fund, professional tax and income tax come off first.
+- **Read the salary slip.** The cost-to-company figure in an offer letter is not what reaches the bank. Provident fund, professional tax and income tax come off first. [Your first salary](03-first-salary.md) explains each line.
 - **Provident fund (EPF).** You put in 12% of basic pay plus dearness allowance and the employer adds a matching amount, part of which goes to a pension scheme. It is compulsory on pay up to ₹25,000 a month. Each member has one Universal Account Number for life.
   - Check the passbook on the EPFO site once a year.
   - Add a nominee online.
   - When you change jobs, transfer the balance. Do not withdraw it. Money taken out before five years of service is taxable, and the long-term growth is lost.
-- **Tell your employer which tax regime to use** for deducting tax each year. If you say nothing, the employer uses the new regime. You can choose differently when you file, but the old regime can be chosen only in a return filed by the due date. See [Tax planning](08-tax.md).
+- **Tell your employer which tax regime to use** for deducting tax each year. If you say nothing, the employer uses the new regime. You can choose differently when you file, but the old regime can be chosen only in a return filed by the due date. See [Tax planning](09-tax.md).
 - **Form 16** is the employer's certificate of salary paid and tax deducted. It arrives by 15 June and is the basis of your return. For salary earned from April 2026 it is renamed Form 130. Compare it with the Annual Information Statement before filing.
-- **Know the group health policy:** the amount, who is covered and whether parents can be added. Keep your own policy as well. See [Insurance](05-insurance.md).
+- **Know the group health policy:** the amount, who is covered and whether parents can be added. Keep your own policy as well. See [Insurance](06-insurance.md).
 - **An employer's contribution to NPS** is deductible in both tax regimes, if your employer offers it. The limit is 14% of salary under the new regime. Under the old regime it is 10% for private-sector staff and 14% for government staff.
 - **Notice period and emergency fund go together.** The fund should cover the gap between one job ending and the next one paying.
 

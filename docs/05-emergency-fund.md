@@ -5,7 +5,7 @@
 - Money set aside for a lost job, a medical bill the insurer does not pay, or an urgent repair. It is built before any investing and refilled after it is used.
 - The usual size is 3 to 6 months of spending. People with irregular income or dependants often hold more.
 - It has to be safe and reachable within a day or two. The return matters least.
-- That rules out everything in the [investing chapter](06-investing.md): PPF is locked, shares and equity funds can be down on the day you need them, and metal sells at a discount.
+- That rules out everything in the [investing chapter](07-investing.md): PPF is locked, shares and equity funds can be down on the day you need them, and metal sells at a discount.
 
 Three common places to keep it:
 

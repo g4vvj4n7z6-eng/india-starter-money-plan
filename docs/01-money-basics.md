@@ -20,7 +20,7 @@ The habits that everything else in this guide rests on. None of them needs an ac
 ## Clear expensive debt before investing
 
 - A credit card balance at a large issuer costs up to 45% a year, and some cards charge more. No investment in this guide earns that.
-- Personal loans and app loans come next. See [Credit and loans](10-credit-and-loans.md).
+- Personal loans and app loans come next. See [Credit and loans](11-credit-and-loans.md).
 
 ## Give every goal a date and an amount
 
@@ -42,17 +42,18 @@ A goal without a date cannot be planned for, and money without a goal tends to g
 
 1. [Money basics](01-money-basics.md): this page.
 2. [Salaried or self-employed](02-salaried-or-self-employed.md): what differs for you.
-3. [Accounts and setup](03-accounts-and-setup.md).
-4. [Emergency fund](04-emergency-fund.md).
-5. [Insurance](05-insurance.md).
-6. [Investing](06-investing.md), guided by your [risk profile](07-risk-profile.md).
-7. [Tax planning](08-tax.md).
-8. [Retirement](09-retirement.md).
-9. [Credit and loans](10-credit-and-loans.md).
-10. [Buying a home](11-buying-a-home.md).
-11. [Buying a car](12-buying-a-car.md).
-12. [Higher studies and education loans](13-higher-studies.md).
-13. [Life events](14-life-events.md).
-14. [Paperwork and safety](15-paperwork-and-safety.md).
-15. [Money traps](16-money-traps.md).
-16. [Yearly routine](17-yearly-routine.md).
+3. [Your first salary](03-first-salary.md): the offer, the payslip and the first month.
+4. [Accounts and setup](04-accounts-and-setup.md).
+5. [Emergency fund](05-emergency-fund.md).
+6. [Insurance](06-insurance.md).
+7. [Investing](07-investing.md), guided by your [risk profile](08-risk-profile.md).
+8. [Tax planning](09-tax.md).
+9. [Retirement](10-retirement.md).
+10. [Credit and loans](11-credit-and-loans.md).
+11. [Buying a home](12-buying-a-home.md).
+12. [Buying a car](13-buying-a-car.md).
+13. [Higher studies and education loans](14-higher-studies.md).
+14. [Life events](15-life-events.md).
+15. [Paperwork and safety](16-paperwork-and-safety.md).
+16. [Money traps](17-money-traps.md).
+17. [Yearly routine](18-yearly-routine.md).

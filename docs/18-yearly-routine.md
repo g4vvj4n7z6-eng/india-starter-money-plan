@@ -18,7 +18,7 @@ Once everything is set up, the whole system needs a few fixed dates a year.
 ## What is fixed and what is open
 
 - **Fixed by the rules:** the term premium, the health premium for that year, and PPF up to ₹1.5 lakh a year.
-- **Open, and yours to decide:** the split between funds, shares and metal, and which ones to buy. Your [risk profile](07-risk-profile.md) is what guides the split.
+- **Open, and yours to decide:** the split between funds, shares and metal, and which ones to buy. Your [risk profile](08-risk-profile.md) is what guides the split.
 
 ## A checklist by stage
 

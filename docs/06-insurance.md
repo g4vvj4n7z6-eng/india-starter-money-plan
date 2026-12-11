@@ -69,7 +69,7 @@ Two kinds of plan join life cover and saving in one product:
 - **ULIPs** (unit-linked insurance plans), where your premium buys units in a market fund.
 - **Traditional plans**, called endowment, money-back, whole-life or "guaranteed" plans, where the insurer invests for you and pays a bonus.
 
-LIC and private insurers sell both. This guide keeps the two jobs apart: a term plan for protection, and the [investing chapter](06-investing.md) for growth. The rest of this section explains why, with the insurers' own numbers. Worked figures are in [NUMBERS.md](../NUMBERS.md#ulip-against-an-index-fund).
+LIC and private insurers sell both. This guide keeps the two jobs apart: a term plan for protection, and the [investing chapter](07-investing.md) for growth. The rest of this section explains why, with the insurers' own numbers. Worked figures are in [NUMBERS.md](../NUMBERS.md#ulip-against-an-index-fund).
 
 ### ULIPs: the charges
 
@@ -141,4 +141,4 @@ What this looks like in real plans:
 
 ## When to review cover
 
-Review all cover at marriage, a birth, a home loan and each large rise in income. See [Life events](14-life-events.md).
+Review all cover at marriage, a birth, a home loan and each large rise in income. See [Life events](15-life-events.md).

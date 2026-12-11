@@ -212,6 +212,37 @@ From LIC's own benefit illustrations, with premiums paid at the start of each ye
 - The yearly return is the internal rate of return on those payments.
 - Neither scenario is guaranteed. Only declared bonuses are.
 
+## First salary: from CTC to in-hand pay
+
+A CTC of ₹9,00,000 a year, with ₹90,000 of it variable pay, paid in Maharashtra under the new tax regime. Provident fund wages are above ₹25,000 a month. The employee has joined the provident fund anyway, which needs the employer's consent above the ceiling, and the employer limits both contributions to 12% of ₹25,000. Having joined above the ceiling, the employee is not in the pension scheme, and the employer's whole share goes to the provident fund account. The employer's 0.5% insurance and 0.5% administration charges are assumed to sit outside the CTC.
+
+| Line | Yearly | Monthly |
+|---|---|---|
+| Basic pay | ₹4,20,000 | ₹35,000 |
+| House rent allowance | ₹1,68,000 | ₹14,000 |
+| Special allowance | ₹1,59,808 | ₹13,317 |
+| **Fixed gross pay** | **₹7,47,808** | **₹62,317** |
+| Variable pay, if paid in full | ₹90,000 | |
+| Employer's provident fund, 12% of ₹25,000 | ₹36,000 | ₹3,000 |
+| Gratuity set aside, 15/26 of a month's basic pay | ₹20,192 | |
+| Group health premium | ₹6,000 | |
+| **CTC** | **₹9,00,000** | |
+
+From the ₹62,317 monthly gross:
+
+| Deduction | Monthly |
+|---|---|
+| Employee's provident fund, 12% of ₹25,000 | ₹3,000 |
+| Professional tax (Maharashtra; ₹300 in February) | ₹200 |
+| Income tax | Nil |
+| **In-hand pay** | **₹59,117** |
+
+- CTC divided by 12 is ₹75,000. In-hand pay is 79% of that.
+- Income tax is nil: taxable salary is ₹7,47,808 + ₹90,000 − ₹75,000 standard deduction = ₹7,62,808, under the ₹12 lakh rebate limit.
+- ₹72,000 a year goes into the provident fund, ₹36,000 from each side. It is the employee's money, saved for retirement.
+- The ₹20,192 a year is what the employer sets aside for gratuity. It is paid only after five years of service, and the amount then depends on the last wage and the years served.
+- If the provident fund were worked out on the full basic pay, each side would pay 12% of ₹35,000 = ₹4,200 a month. With the employer's share inside the same CTC, in-hand pay falls by 2 × (₹4,200 − ₹3,000) = ₹2,400 a month, and the provident fund gets ₹2,400 a month more.
+
 ## Budget split
 
 The 50/30/20 rule of thumb applied to monthly income after tax:
@@ -320,7 +351,7 @@ How a ₹48,00,000 loan at 8.5% over 20 years is repaid. The instalment is ₹41
 | 15 | ₹1,87,163 | ₹3,12,704 | ₹20,30,339 |
 | 20 | ₹22,274 | ₹4,77,593 | nil |
 
-Cash needed to buy a ₹60,00,000 ready home with an 80% loan: down payment ₹12,00,000, stamp duty and registration at 7% ₹4,20,000, processing fee at 0.5% plus GST ₹28,320, a total of ₹16,48,320. See [Buying a home](docs/11-buying-a-home.md).
+Cash needed to buy a ₹60,00,000 ready home with an 80% loan: down payment ₹12,00,000, stamp duty and registration at 7% ₹4,20,000, processing fee at 0.5% plus GST ₹28,320, a total of ₹16,48,320. See [Buying a home](docs/12-buying-a-home.md).
 
 ## Car loan and ownership
 
@@ -352,7 +383,7 @@ Five years of owning that car, with ₹2,00,000 down and ₹8,00,000 borrowed ov
 | Per month | ₹16,135 |
 | Per kilometre | ₹19 |
 
-Insurance renewals, servicing, tyres, parking and tolls are not included. See [Buying a car](docs/12-buying-a-car.md).
+Insurance renewals, servicing, tyres, parking and tolls are not included. See [Buying a car](docs/13-buying-a-car.md).
 
 ## Education loan
 
@@ -376,6 +407,6 @@ Simple interest is charged during the course and the repayment holiday, then equ
 | Monthly instalment | ₹53,730 | ₹42,984 |
 | Total paid | ₹96,71,446 | ₹87,37,157 |
 
-See [Higher studies and education loans](docs/13-higher-studies.md).
+See [Higher studies and education loans](docs/14-higher-studies.md).
 
 Sources are listed in [SOURCES.md](SOURCES.md).

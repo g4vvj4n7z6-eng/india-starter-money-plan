@@ -8,12 +8,12 @@ A home is the largest purchase most people make, and the loan for it is the long
 
 Buying tends to go well when these are already true:
 
-- The [emergency fund](04-emergency-fund.md) is full and will stay full after the down payment.
-- Expensive debt is cleared. See [Credit and loans](10-credit-and-loans.md).
+- The [emergency fund](05-emergency-fund.md) is full and will stay full after the down payment.
+- Expensive debt is cleared. See [Credit and loans](11-credit-and-loans.md).
 - Income is steady enough to carry an instalment for 15 to 20 years.
 - You expect to stay in the city for several years. Stamp duty, registration and brokerage are lost each time you buy and sell, so a short stay rarely recovers them.
 - Your credit score is in good shape. The rate a lender offers depends on it.
-- [Term cover](05-insurance.md) is large enough to clear the loan.
+- [Term cover](06-insurance.md) is large enough to clear the loan.
 
 ## Rent or buy
 
@@ -76,7 +76,7 @@ Going from 20 to 30 years lowers the instalment by about ₹4,900 and adds about
 - Small extra payments early in the loan cut years off it. On ₹50 lakh at 8.5% over 20 years:
   - one extra instalment a year ends the loan in under 17 years and saves about ₹10 lakh of interest;
   - raising the instalment by 5% every year ends it in a little over 12 years and saves about ₹19.5 lakh.
-- Whether to prepay or to invest the money instead depends on your loan rate, your tax position and your [risk profile](07-risk-profile.md). Prepaying gives a certain saving. Investing gives an uncertain return.
+- Whether to prepay or to invest the money instead depends on your loan rate, your tax position and your [risk profile](08-risk-profile.md). Prepaying gives a certain saving. Investing gives an uncertain return.
 - A balance transfer moves the loan to a lender with a lower rate. Compare the saving against the new lender's fees.
 
 ## Ready or under construction
@@ -125,7 +125,7 @@ The real estate law, RERA, protects buyers of homes still being built:
 
 - The ₹2 lakh limit needs construction to finish within five years of the year the loan was taken. Otherwise it drops to ₹30,000.
 - Joint owners who are also joint borrowers, and who repay the loan together, can each claim up to ₹2 lakh of interest on a home they live in, in line with their share of the loan.
-- At a 30% slab, a ₹2 lakh deduction saves about ₹62,400 a year. That is real, but small next to the ₹4 lakh or so of interest paid in an early year, and it exists only under the old regime. See [Tax planning](08-tax.md).
+- At a 30% slab, a ₹2 lakh deduction saves about ₹62,400 a year. That is real, but small next to the ₹4 lakh or so of interest paid in an early year, and it exists only under the old regime. See [Tax planning](09-tax.md).
 
 ## Government help
 

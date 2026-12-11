@@ -2,7 +2,7 @@
 
 [Back to the guide](../README.md)
 
-Most money lost in your twenties is not lost to bad luck. It goes to a handful of products and pitches that look like shortcuts. This chapter names them, with the regulators' own figures. Outright fraud, such as fake calls, OTP theft and "digital arrest", is covered in [Paperwork and safety](15-paperwork-and-safety.md#protecting-yourself-from-fraud).
+Most money lost in your twenties is not lost to bad luck. It goes to a handful of products and pitches that look like shortcuts. This chapter names them, with the regulators' own figures. Outright fraud, such as fake calls, OTP theft and "digital arrest", is covered in [Paperwork and safety](16-paperwork-and-safety.md#protecting-yourself-from-fraud).
 
 ## Trading futures and options
 
@@ -22,7 +22,7 @@ Intraday trading means buying and selling shares on the same day.
 
 - SEBI found that **71% of individual intraday traders lost money** in 2022-23. Among traders under 30, 76% lost.
 - Losing traders also paid trading costs equal to 57% of their trading losses on top.
-- This guide buys shares to hold ("delivery") and nothing else. See [Investing](06-investing.md).
+- This guide buys shares to hold ("delivery") and nothing else. See [Investing](07-investing.md).
 
 ## Tips from social media and paid groups
 
@@ -40,7 +40,7 @@ Intraday trading means buying and selling shares on the same day.
 
 ## Insurance sold as investment
 
-ULIPs, endowment, money-back and "guaranteed" plans are the most commonly sold trap of all, because they pay sellers well. Read [why this guide avoids them](05-insurance.md#plans-that-mix-insurance-and-investing-why-this-guide-avoids-them), with the insurers' own numbers and an answer to each sales pitch.
+ULIPs, endowment, money-back and "guaranteed" plans are the most commonly sold trap of all, because they pay sellers well. Read [why this guide avoids them](06-insurance.md#plans-that-mix-insurance-and-investing-why-this-guide-avoids-them), with the insurers' own numbers and an answer to each sales pitch.
 
 ## "Guaranteed" high returns, chains and unregistered chits
 
@@ -57,7 +57,7 @@ ULIPs, endowment, money-back and "guaranteed" plans are the most commonly sold t
 
 ## Borrowing traps
 
-- **Paying only the minimum due on a credit card.** One large bank charges 3.75% a month (45% a year) plus GST on most of its cards. Pay less than the total and interest runs on the whole balance from the date of each purchase, and new purchases carry interest too until the old balance is cleared. See [Credit and loans](10-credit-and-loans.md#credit-cards).
+- **Paying only the minimum due on a credit card.** One large bank charges 3.75% a month (45% a year) plus GST on most of its cards. Pay less than the total and interest runs on the whole balance from the date of each purchase, and new purchases carry interest too until the old balance is cleared. See [Credit and loans](11-credit-and-loans.md#credit-cards).
 - **"No-cost" EMIs.** In 2013 the Reserve Bank warned that on zero-percent EMI offers, the interest is often hidden in a processing fee. In one large bank's current terms, the bank still charges interest and the seller gives a discount of the same amount. You still pay:
   - a processing fee of ₹99 to ₹699 plus GST, and
   - 18% GST on the interest part.

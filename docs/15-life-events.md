@@ -6,8 +6,8 @@ What changes in your money when life changes. Each event below lists what to loo
 
 ## First job
 
-- Open the accounts in [Accounts and setup](03-accounts-and-setup.md) if you have not already.
-- Read the salary slip and note the provident fund number.
+- Open the accounts in [Accounts and setup](04-accounts-and-setup.md) if you have not already.
+- Read the salary slip and note the provident fund number. [Your first salary](03-first-salary.md) covers the offer, the payslip and the first month.
 - Start the emergency fund with the first salary.
 - Buy your own health insurance even if the employer provides cover.
 - Choose a tax regime with the employer.
@@ -28,7 +28,7 @@ What changes in your money when life changes. Each event below lists what to loo
 
 ## Buying a vehicle
 
-- This has its own chapter: [Buying a car](12-buying-a-car.md).
+- This has its own chapter: [Buying a car](13-buying-a-car.md).
 - Third-party motor insurance is compulsory by law.
 - Count the full cost of owning it, not just the instalment.
 
@@ -42,7 +42,7 @@ What changes in your money when life changes. Each event below lists what to loo
 
 ## Buying a home
 
-- This has its own chapter: [Buying a home](11-buying-a-home.md).
+- This has its own chapter: [Buying a home](12-buying-a-home.md).
 - Do not empty the emergency fund for the down payment.
 - A home loan usually needs term cover large enough to clear it.
 - Update nominees and the will once the home is yours.
@@ -51,7 +51,7 @@ What changes in your money when life changes. Each event below lists what to loo
 
 - Raise term and health cover before or soon after the birth, and add the child to the health policy.
 - Write or update the will and name a guardian.
-- Education costs rise every year, and fees for professional courses can jump sharply. Treat higher education as a dated goal with its own money. See [Higher studies and education loans](13-higher-studies.md).
+- Education costs rise every year, and fees for professional courses can jump sharply. Treat higher education as a dated goal with its own money. See [Higher studies and education loans](14-higher-studies.md).
 - For a daughter, the government's Sukanya Samriddhi scheme pays 8.2% (rate for October to December 2026) and can be opened until she is 10.
 
 ## Supporting parents

@@ -6,8 +6,8 @@ A car is the second largest purchase for most people. Unlike a home, it loses va
 
 ## Before you buy
 
-- The [emergency fund](04-emergency-fund.md) stays full after the down payment.
-- Expensive debt is cleared. See [Credit and loans](10-credit-and-loans.md).
+- The [emergency fund](05-emergency-fund.md) stays full after the down payment.
+- Expensive debt is cleared. See [Credit and loans](11-credit-and-loans.md).
 - You have counted the full cost of owning the car, not just the instalment. The section on owning costs below shows how.
 - A widely quoted yardstick is the 20/4/10 rule: put down at least 20%, borrow for no more than four years, and keep car costs within 10% of monthly income. It is a guide, not a rule, and sources differ on whether the 10% means the instalment alone or all car costs.
 - Measured that way, an ₹8 lakh loan over four years at 9.5% has an instalment of about ₹20,100, which is 10% of a take-home pay of about ₹2 lakh a month.

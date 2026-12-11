@@ -2,7 +2,7 @@
 
 [Back to the guide](../README.md)
 
-Four places for long-term money, from the safest to the most volatile. How much goes into each is your decision; the [risk profile](07-risk-profile.md) chapter is the guide to it.
+Four places for long-term money, from the safest to the most volatile. How much goes into each is your decision; the [risk profile](08-risk-profile.md) chapter is the guide to it.
 
 ## PPF
 
@@ -43,7 +43,7 @@ Four places for long-term money, from the safest to the most volatile. How much 
 - PAN is required for a purchase above ₹2 lakh, and a seller cannot accept ₹2 lakh or more in cash.
 - Tax: your slab rate on gains if sold within 24 months, 12.5% after that.
 
-A [bank locker](03-accounts-and-setup.md#bank-locker) is needed once you hold physical metal.
+A [bank locker](04-accounts-and-setup.md#bank-locker) is needed once you hold physical metal.
 
 ## What the numbers look like
 

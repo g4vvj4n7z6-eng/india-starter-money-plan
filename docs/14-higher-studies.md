@@ -79,7 +79,7 @@ Letting the interest build up costs about ₹1.3 lakh more and raises the instal
 - The loan has to be from a bank, a notified financial institution or an approved charity. A loan from a relative or an employer does not count.
 - It can be claimed by the person repaying, for their own higher education or that of a spouse, a child or a student whose legal guardian they are.
 - **It lasts eight years:** the year you first pay interest and the seven after it, or until the interest is fully paid if that is sooner. Paying interest during the course starts the eight years early.
-- The default new regime does not give this deduction. See [Tax planning](08-tax.md).
+- The default new regime does not give this deduction. See [Tax planning](09-tax.md).
 
 ## Studying abroad
 
@@ -119,7 +119,7 @@ Ask each lender:
 - Tell the lender before missing an instalment, not after.
 - A missed payment is reported against both the student and the co-borrower.
 - The lender can recover from the co-borrower and from any collateral given.
-- Keep the [emergency fund](04-emergency-fund.md) going once you start earning. It is what covers an instalment in a month without pay.
+- Keep the [emergency fund](05-emergency-fund.md) going once you start earning. It is what covers an instalment in a month without pay.
 
 ## What an education loan is not
 
