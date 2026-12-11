@@ -183,6 +183,35 @@ Individual plans for a 25-year-old with ₹10 lakh of cover, as published in 202
 - Unlike a term premium, this figure rises as you move up age bands.
 - Published claim settlement figures for the same insurer differ widely between sites. Use the IRDAI annual report or the insurer's own public disclosures.
 
+## ULIP against an index fund
+
+LIC Index Plus, as shown in LIC's own benefit illustration: age 30, 25-year policy, ₹50,000 every half year (₹1 lakh a year, ₹25 lakh in all), ₹10 lakh of cover, bought offline, Flexi Growth Fund.
+
+| At an 8% yearly fund return | Value after 25 years |
+|---|---|
+| The ULIP, after all its charges (LIC's figure) | ₹59,71,827 |
+| The same payments in a fund with no charges | about ₹77,46,000 |
+| The same payments in an index fund costing 0.3% a year | about ₹73,73,000 |
+| The index fund, after a one-time sale at the end | about ₹67,55,000 |
+
+- LIC prints the ULIP's net yield at 8% as 6.30% a year.
+- **LIC Index Plus refunds its mortality charges at maturity if every premium is paid,** so its ₹10 lakh of cover costs little more than the growth those charges would have earned. It also adds guaranteed additions to the fund. The rest of the gap to the index fund is the other charges.
+- **The index-fund route has no life cover.** Buy that separately with a term plan.
+- The ULIP's maturity is tax-free here: its cover is 10 times the premium and the premium is within ₹2.5 lakh. The index fund's last line assumes the whole fund is sold at once, with 12.5% tax plus 4% cess on gains above ₹1.25 lakh. Selling in stages over several years would lower that tax.
+- The 8% is the regulator's illustration rate, not a forecast.
+
+## Endowment plan returns
+
+From LIC's own benefit illustrations, with premiums paid at the start of each year:
+
+| Plan | Premiums | Cover | At maturity, 4% scenario | At maturity, 8% scenario | Yearly return |
+|---|---|---|---|---|---|
+| Jeevan Labh (736), age 30, 25-year policy | ₹10,025 a year for 16 years | ₹2 lakh | ₹2,20,000 | ₹3,70,000 | about 1.8% / 4.8% |
+| New Endowment (714), age 30, 35-year policy | ₹6,213 a year for 35 years, before GST | ₹2 lakh | ₹2,80,500 | ₹4,91,000 | about 1.4% / 4.2% |
+
+- The yearly return is the internal rate of return on those payments.
+- Neither scenario is guaranteed. Only declared bonuses are.
+
 ## Budget split
 
 The 50/30/20 rule of thumb applied to monthly income after tax:

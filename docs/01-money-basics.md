@@ -54,4 +54,5 @@ A goal without a date cannot be planned for, and money without a goal tends to g
 12. [Higher studies and education loans](13-higher-studies.md).
 13. [Life events](14-life-events.md).
 14. [Paperwork and safety](15-paperwork-and-safety.md).
-15. [Yearly routine](16-yearly-routine.md).
+15. [Money traps](16-money-traps.md).
+16. [Yearly routine](17-yearly-routine.md).
