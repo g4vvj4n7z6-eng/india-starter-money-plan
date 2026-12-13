@@ -2,7 +2,7 @@
 
 [Back to the guide](../README.md)
 
-Most money lost in your twenties is not lost to bad luck. It goes to a handful of products and pitches that look like shortcuts. This chapter names them, with the regulators' own figures. Outright fraud, such as fake calls, OTP theft and "digital arrest", is covered in [Paperwork and safety](16-paperwork-and-safety.md#protecting-yourself-from-fraud).
+Most money lost in your twenties is not lost to bad luck. It goes to a handful of products and pitches that look like shortcuts. This chapter names them, with the regulators' own figures. Outright fraud, such as fake calls, OTP theft and "digital arrest", is covered in [Paperwork and safety](17-paperwork-and-safety.md#protecting-yourself-from-fraud).
 
 ## Trading futures and options
 

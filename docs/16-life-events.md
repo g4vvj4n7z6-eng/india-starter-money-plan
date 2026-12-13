@@ -78,6 +78,7 @@ What changes in your money when life changes. Each event below lists what to loo
 
 ## Moving abroad
 
+- The rules for sending money abroad, and the tax collected on it, are in [Travel and foreign money](15-travel-and-foreign-money.md).
 - Tell your banks, fund houses and broker. Resident accounts have to be converted once you become a non-resident.
 - An existing PPF account can run to maturity but cannot be extended, and a non-resident cannot open a new one.
 - Tax residency decides where your income is taxed. Get advice in the year you move.

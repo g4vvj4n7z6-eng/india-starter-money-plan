@@ -1,6 +1,6 @@
 # India Starter Money Plan
 
-A money guide for people in India in their 20s who are setting up their financial life from zero. It starts with habits and the first salary, moves through accounts, safety nets and investing, and ends with retirement, loans, buying a home and a car, higher studies, life events, paperwork and the traps to avoid.
+A money guide for people in India in their 20s who are setting up their financial life from zero. It starts with habits and the first salary, moves through accounts, safety nets and investing, and ends with retirement, loans, buying a home and a car, higher studies, travel abroad, life events, paperwork and the traps to avoid.
 
 > **Educational only.** This is not investment, tax, insurance or legal advice, and the author is not a licensed adviser. The guide explains how things work and what they cost. It does not say how much to put where, or which fund, share, insurer, bank or broker to choose. Those decisions are yours.
 
@@ -24,10 +24,11 @@ A money guide for people in India in their 20s who are setting up their financia
 | 12 | [Buying a home](docs/12-buying-a-home.md) | Rent or buy, the real cost, how a home loan works, checks before paying, tax and paying it off sooner |
 | 13 | [Buying a car](docs/13-buying-a-car.md) | The on-road price, insurance, the car loan, what a car costs to own, new or used, electric cars |
 | 14 | [Higher studies and education loans](docs/14-higher-studies.md) | Weighing a course, how education loans work, government help, tax, and studying abroad |
-| 15 | [Life events](docs/15-life-events.md) | First job, marriage, a home, children, parents, job loss, a windfall |
-| 16 | [Paperwork and safety](docs/16-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
-| 17 | [Money traps](docs/17-money-traps.md) | Trading futures and options, tip groups, crypto, insurance sold as investment, "guaranteed" schemes, risky platforms and borrowing traps |
-| 18 | [Yearly routine](docs/18-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
+| 15 | [Travel and foreign money](docs/15-travel-and-foreign-money.md) | The yearly limit on money sent abroad, tax collected at source, card markups and forex cards, cash limits, travel insurance |
+| 16 | [Life events](docs/16-life-events.md) | First job, marriage, a home, children, parents, job loss, a windfall |
+| 17 | [Paperwork and safety](docs/17-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
+| 18 | [Money traps](docs/18-money-traps.md) | Trading futures and options, tip groups, crypto, insurance sold as investment, "guaranteed" schemes, risky platforms and borrowing traps |
+| 19 | [Yearly routine](docs/19-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
 
 Supporting pages:
 
@@ -52,9 +53,9 @@ Supporting pages:
 
 - Read chapters 1 to 6 in order and act on them first. They are the base.
 - Chapters 7 to 10 are the long-term part. Answer the [self-interview](SELF-INTERVIEW.md) before deciding amounts.
-- Chapters 11 to 16 are reference for when you need them.
-- Chapter 17 is worth reading before any money decision that looks like a shortcut.
-- Chapter 18 is the page to come back to each year.
+- Chapters 11 to 17 are reference for when you need them.
+- Chapter 18 is worth reading before any money decision that looks like a shortcut.
+- Chapter 19 is the page to come back to each year.
 
 ## Licence
 

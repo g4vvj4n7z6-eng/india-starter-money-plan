@@ -243,6 +243,31 @@ From the ₹62,317 monthly gross:
 - The ₹20,192 a year is what the employer sets aside for gratuity. It is paid only after five years of service, and the amount then depends on the last wage and the years served.
 - If the provident fund were worked out on the full basic pay, each side would pay 12% of ₹35,000 = ₹4,200 a month. With the employer's share inside the same CTC, in-hand pay falls by 2 × (₹4,200 − ₹3,000) = ₹2,400 a month, and the provident fund gets ₹2,400 a month more.
 
+## Travel and foreign money
+
+**Card markup on ₹1,00,000 spent abroad.** Banks add 18% GST to the markup.
+
+| Card's markup | Markup | GST on it | Total extra cost |
+|---|---|---|---|
+| 3.5% (standard cards) | ₹3,500 | ₹630 | ₹4,130, or 4.13% |
+| 2% | ₹2,000 | ₹360 | ₹2,360, or 2.36% |
+| Nil | Nil | Nil | Nil |
+
+**Tax collected at source, tax year 2026-27.**
+
+| Spending | Tax collected |
+|---|---|
+| A ₹3,00,000 overseas tour package bought in India, at 2% from the first rupee | ₹6,000 |
+| ₹12,00,000 sent or loaded in a year for trips booked yourself, at 20% above ₹10 lakh | 20% × ₹2,00,000 = ₹40,000 |
+
+Both amounts are credited against your tax, or refunded, when you file the return.
+
+**A forex card loaded and partly refunded,** at SBI's published dollar card rates on 11 December 2026 (its reference rates for transactions of ₹10 lakh to ₹20 lakh): ₹93.02 to load and ₹91.93 to refund.
+
+- 2,000 dollars loaded costs 2,000 × ₹93.02 = ₹1,86,040.
+- 500 dollars left unspent comes back as 500 × ₹91.93 = ₹45,965. Those dollars had cost 500 × ₹93.02 = ₹46,510.
+- The round trip loses ₹545 on the unspent part, about 1.2%, before fees and GST. SBI also charges ₹100 plus GST for each refund.
+
 ## Budget split
 
 The 50/30/20 rule of thumb applied to monthly income after tax:
