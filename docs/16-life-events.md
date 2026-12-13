@@ -70,6 +70,79 @@ What changes in your money when life changes. Each event below lists what to loo
 - Leave long-term investments alone if you can. Selling in a hurry is usually selling low.
 - Refill the fund before restarting investments.
 
+## Taking a career break
+
+A sabbatical, a course, time caring for a child or a parent, or a gap between jobs. The money question is the same each time: how long the break can last without touching the emergency fund or long-term savings.
+
+### Before the break
+
+- **Work out the runway.** Multiply monthly spending by the months of the break, and add any known one-off costs, such as course fees. Save that amount on top of the [emergency fund](05-emergency-fund.md), so that the fund is still there for a real emergency.
+- **Loan instalments do not pause.** There is no automatic moratorium when you stop earning. If a break will make an instalment hard to pay, talk to the lender before you miss one, because a missed payment goes on your credit report. See [Credit and loans](11-credit-and-loans.md).
+- **Health cover is the first thing to sort out.** Group cover ends with the job. Insurance rules let members of a group policy, including family members on it, move to an individual policy with the same insurer and keep credit for waiting periods already served, up to the old sum insured. Porting to another insurer also carries credit, but check that the insurer accepts a move from group cover. Ask before the group cover ends.
+- **Keep paying term insurance premiums.** The cover is still needed, and a new policy later costs more and needs fresh medical checks.
+
+### During the break
+
+- **The provident fund keeps earning interest** with no new contributions. An account becomes inoperative only if no claim is made for three years after you retire at 55 or later, emigrate permanently or die. A career break does not make it inoperative.
+- **Withdrawing it is limited, and best left alone.**
+  - Under the EPF Scheme, 2026, a member can take out part of the balance for listed purposes, including "special circumstances" up to twice a year, keeping a minimum of 25%. The usual 12 months of membership is not needed once you have left your job.
+  - If you resign, the full balance can be withdrawn only after 12 months out of covered work. Retrenchment, voluntary retirement and emigration have no wait.
+  - The pension scheme pays a lump-sum withdrawal benefit only with under 10 years of service, and only 36 months after the last contribution was due.
+  - On 19 November 2026 EPFO's board approved cutting the minimum to 10% and the wait to 2 months. That had not been notified as of 13 December 2026.
+  - Money taken out now is money not compounding for retirement. See [Retirement](10-retirement.md).
+- **Keep small accounts alive.**
+  - PPF needs at least ₹500 a year. If you miss a year the account is treated as discontinued: it still earns interest, but loans and withdrawals stop until you pay ₹550 for each missed year (₹500 deposit plus a ₹50 fee).
+  - An NPS Tier I account needs ₹1,000 a year, or it is frozen.
+- **Filing a return** is compulsory only above the exemption limit or in listed cases, but filing lets you claim a refund of tax already deducted or carry a loss forward. Lenders and visa offices often ask for past returns.
+- **The main central unemployment allowance is for people covered by ESI.** The Atal Bimit Vyakti Kalyan Yojana pays 50% of average daily earnings for up to 90 days in a lifetime after a job loss, not during a chosen break. It needs 12 months in insured work and at least 78 days of contributions in one contribution period, and it is not paid after dismissal for misconduct. It runs until 30 June 2027. ESI covers wages up to ₹21,000 a month, so many salaried people are not in it. Some states have their own allowances for registered jobseekers.
+
+### Maternity and adoption
+
+- **The Code on Social Security gives 26 weeks of paid maternity leave,** with no more than 8 weeks before the delivery. A woman with two or more surviving children gets 12 weeks.
+  - To qualify, she must have worked at least 80 days in the 12 months before the expected delivery.
+  - It applies to factories, mines and plantations, and to shops and other establishments with 10 or more employees.
+  - If the employer does not provide free care before and after the birth, it pays a medical bonus of ₹3,500, or another amount the government notifies.
+- **Adopting and commissioning mothers get 12 weeks.** In March 2026 the Supreme Court struck down the rule that limited this to a child under three months old.
+- **Work from home after maternity leave:** where the work can be done from home, the employer may allow it on agreed terms. It is not a right.
+- **A workplace with 50 or more employees must provide a crèche** for children up to six.
+- **There is no paternity leave in law for private-sector employees.** Male central government staff with fewer than two surviving children get 15 days, for a birth or an adoption. In March 2026 the Supreme Court urged the government to make paternity leave a legal benefit. In the private sector, any paternity leave comes from the employer's own policy.
+- **Plan for the costs a birth brings:** add the child to the health policy, raise term cover, and write or update the will. See [Children](#children) above.
+
+## Separation and divorce
+
+This section covers the money side only. It is not legal advice, and the rules depend on your personal law and your facts. A lawyer is worth seeing early. Free legal help is described at the end.
+
+### How it works
+
+- **Mutual consent is the faster route.** Under the Hindu Marriage Act and the Special Marriage Act, the couple must have lived separately for at least a year before filing. Both spouses must then confirm the petition together in a second motion, no earlier than six months and no later than eighteen months after filing, and the court grants the divorce.
+  - The Supreme Court has held that the family court can waive the six-month wait in some cases.
+  - In 2023 a Constitution Bench confirmed that the Supreme Court can use its special power under Article 142 to end a marriage in a case already before it, including where the marriage has irretrievably broken down. This is a discretion used with caution, not a route a couple can apply to directly.
+  - Other personal laws have their own routes and periods.
+- **Maintenance depends on need and means:** what the person claiming needs, and what the other side can actually pay. Under the Bharatiya Nagarik Suraksha Sanhita, a wife who cannot maintain herself, children, and parents can claim monthly maintenance. The magistrate fixes the amount, with no upper limit, and can order interim maintenance while the case runs. A divorced wife who has not remarried can claim. A wife who is still married but living apart from her husband by mutual agreement cannot claim for herself under this provision; children's claims are not affected.
+- **Under the Hindu Marriage Act, either the wife or the husband can claim maintenance,** while the case runs and after a decree.
+- **Both sides must disclose their finances.** The Supreme Court has made an affidavit of assets and liabilities compulsory in maintenance cases, and maintenance is paid from the date of the application.
+- **Stridhan stays hers.** The Supreme Court has held that stridhan, a woman's own property such as gifts and jewellery given to her, is her absolute property, and the husband has no control over it.
+
+### Money to sort out
+
+- **Gather the records early:** salary slips, tax returns, bank and card statements, investment and provident fund statements, loan papers, property documents and insurance policies. They are needed for the disclosure affidavit.
+- **Open a bank account in your own name** if you do not have one, and change passwords and PINs on your own accounts, phone and email.
+- **Joint loans stay joint.** A co-borrower remains liable for the whole loan until it is repaid or the lender agrees to release one borrower, and the loan appears on both credit reports. Deciding who keeps a jointly owned home and its loan is part of the settlement. See [Buying a home](12-buying-a-home.md).
+- **Joint accounts and cards.** Check what each of you can do alone on a joint bank account or demat account, and close or convert add-on cards.
+- **Change nominees, beneficiaries and the will.** They do not change on their own. See [Paperwork and safety](17-paperwork-and-safety.md).
+- **A life policy taken for a wife under the Married Women's Property Act** is held in trust for her and is not part of the husband's estate. The Act does not end the trust on divorce, and at least one insurer says the wife named in the policy still receives the payout after a divorce. Check with the insurer.
+- **Health cover.** If you are on a spouse's policy or a family floater, find out when that cover ends, and ask the insurer about moving to a policy of your own that keeps credit for waiting periods served.
+- **Tax.**
+  - Income from assets transferred to a spouse without adequate payment is normally added to the giver's income. This does not apply to transfers made under an agreement to live apart.
+  - The Bombay High Court held in 1982 that monthly alimony is taxable income of the person receiving it, while a one-time lump sum that does not replace monthly payments is not. The tax law has no specific rule, so the tax treatment depends on how a settlement is worded.
+- **Rebuild the plan for one income:** a new budget, emergency fund, term cover sized to who now depends on you, and a fresh look at the [self-interview](../SELF-INTERVIEW.md).
+
+### Help that is free
+
+- **Free legal services** are available under the Legal Services Authorities Act to any woman or child who has to bring or defend a case, whatever their income, if the case has a basis. Men qualify if their income is below the state's limit or they fall in another listed group. Call the national legal aid helpline on 15100, or contact the district legal services authority.
+- **The women's helpline 181** works 24 hours a day in every state and union territory except West Bengal, is linked to 112, and refers callers to One Stop Centres, the police and legal aid.
+- **Under the Protection of Women from Domestic Violence Act,** a woman in a domestic relationship has the right to live in the shared household, whoever owns it. Where there is domestic violence, the magistrate can order monetary relief, including lost earnings, medical expenses and maintenance. Call 112 in an emergency.
+
 ## A windfall
 
 - A bonus, an inheritance or a sale: put it in a bank deposit or liquid fund first and decide slowly.

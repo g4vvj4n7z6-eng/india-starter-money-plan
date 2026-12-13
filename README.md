@@ -25,7 +25,7 @@ A money guide for people in India in their 20s who are setting up their financia
 | 13 | [Buying a car](docs/13-buying-a-car.md) | The on-road price, insurance, the car loan, what a car costs to own, new or used, electric cars |
 | 14 | [Higher studies and education loans](docs/14-higher-studies.md) | Weighing a course, how education loans work, government help, tax, and studying abroad |
 | 15 | [Travel and foreign money](docs/15-travel-and-foreign-money.md) | The yearly limit on money sent abroad, tax collected at source, card markups and forex cards, cash limits, travel insurance |
-| 16 | [Life events](docs/16-life-events.md) | First job, marriage, a home, children, parents, job loss, a windfall |
+| 16 | [Life events](docs/16-life-events.md) | First job, marriage, a home, children, parents, job loss, a career break, separation, a windfall |
 | 17 | [Paperwork and safety](docs/17-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
 | 18 | [Money traps](docs/18-money-traps.md) | Trading futures and options, tip groups, crypto, insurance sold as investment, "guaranteed" schemes, risky platforms and borrowing traps |
 | 19 | [Yearly routine](docs/19-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
