@@ -108,46 +108,51 @@ FACTS: dict[int, tuple[Fact, ...]] = {
         Fact("4", "free credit reports a year, one from each bureau", "Each bureau must give you one free full report a year"),
     ),
     13: (
+        Fact("30%", "of income is a common rule of thumb for the whole cost of housing", "should take no more than about 30% of income"),
+        Fact("2 months", "of rent is the most a landlord may hold as a deposit under the model law", "no more than two months' rent for a home"),
+        Fact("₹50,000", "a month: above this rent, the tenant must deduct tax", "Rent above ₹50,000 for a month or part of a month: you must deduct tax"),
+    ),
+    14: (
         Fact("27%", "of the price is about what you need in cash for a ready home", "About 27% of the price"),
         Fact("₹54 lakh", "of interest on a ₹50 lakh loan at 8.5% over 20 years", "₹54,13,879"),
         Fact("3 to 4.5%", "of the price is a year's rent in the large cities", "about 3 to 4.5% of its price"),
     ),
-    14: (
+    15: (
         Fact("20/4/10", "20% down, 4 years, 10% of income: a common yardstick", "the 20/4/10 rule"),
         Fact("41%", "of the on-road price is gone after five years, on average", "41% after five"),
         Fact("₹16,135", "a month to own a ₹10 lakh car for five years, in the worked example", "₹16,135"),
     ),
-    15: (
+    16: (
         Fact("₹7.5 lakh", "can be borrowed with no collateral at public banks", "Up to ₹7.5 lakh: no collateral"),
         Fact("Course + 1 year", "before repayment has to start", "The course period plus one year"),
         Fact("15 years", "is the longest repayment period after that", "Up to 15 years after the holiday"),
     ),
-    16: (
+    17: (
         Fact("$250,000", "a year is the most a resident can send or spend abroad", "The yearly limit is 250,000 dollars"),
         Fact("4.13%", "extra on spending abroad with a standard credit card", "₹4,130, or 4.13%"),
         Fact("20%", "tax collected on most transfers above ₹10 lakh a year. You claim it back", "20% of the amount above ₹10 lakh in the year"),
     ),
-    17: (
+    18: (
         Fact("₹20 lakh", "of yearly turnover from services before GST registration, in most states", "₹20 lakh for services, or ₹40 lakh if you sell only goods"),
         Fact("45 days", "is the longest a buyer may take to pay a registered small supplier", "no later than 45 days after accepting"),
         Fact("Free", "to register as a small enterprise, on the official Udyam portal only", "Free, only at [udyamregistration.gov.in]"),
     ),
-    18: (
+    19: (
         Fact("26 weeks", "of paid maternity leave under the Code on Social Security", "26 weeks of paid maternity leave"),
         Fact("12 months", "out of work before a full provident fund withdrawal, if you resign", "only after 12 months out of covered work"),
         Fact("15100", "is the free national legal aid helpline", "legal aid helpline on 15100"),
     ),
-    19: (
+    20: (
         Fact("1930", "is the cybercrime helpline. Call it straight away", "national cybercrime helpline, **1930**"),
         Fact("5 days", "to report bank fraud, for transactions from 1 January 2027", "five calendar days from the transaction"),
         Fact("4", "nominees at most on a bank account", "up to four nominees"),
     ),
-    20: (
+    21: (
         Fact("₹1.17 lakh", "lost per futures and options trader studied, in 2025-26", "about ₹1.17 lakh per trader"),
         Fact("43%", "of those traders were under 30", "People under 30 were 43% of all traders"),
         Fact("30%", "flat tax on crypto gains, plus surcharge and cess", "taxed at a flat 30%"),
     ),
-    21: (
+    22: (
         Fact("5 April", "is the date to have the PPF deposit in by", "PPF deposit by 5 April"),
         Fact("31 July", "is the return date for most salaried people", "| 31 July | Income tax return"),
         Fact("Once a year", "credit reports, provident fund passbook and nominees", "Check the provident fund passbook. Check nominees"),
@@ -262,7 +267,17 @@ CHARTS: dict[int, Chart | Stack] = {
         ),
         "loans",
     ),
-    13: Stack(
+    13: Chart(
+        "Moving into a home at ₹30,000 a month",
+        "With a three-month deposit and a broker. The first day costs five months of rent, ₹1,50,000.",
+        (
+            Bar("Security deposit", 90000, "₹90,000", "| Deposit, three months | ₹90,000 |", True),
+            Bar("First month's rent", 30000, "₹30,000", "| First month's rent | ₹30,000 |"),
+            Bar("Brokerage", 30000, "₹30,000", "| Brokerage, one month | ₹30,000 |"),
+        ),
+        "renting-a-home",
+    ),
+    14: Stack(
         "Where each year's home loan instalments go",
         "A ₹48 lakh loan at 8.5% over 20 years. The instalment is ₹41,656 throughout.",
         ("Interest", "Loan repaid"),
@@ -275,7 +290,7 @@ CHARTS: dict[int, Chart | Stack] = {
         ),
         "home-loan",
     ),
-    14: Chart(
+    15: Chart(
         "What a ₹10 lakh car is worth as it ages",
         "Average fall in value in a 2026 resale study, on the on-road price.",
         (
@@ -286,7 +301,7 @@ CHARTS: dict[int, Chart | Stack] = {
         ),
         "car-loan-and-ownership",
     ),
-    15: Chart(
+    16: Chart(
         "What a ₹7.5 lakh education loan costs in the end",
         "At 10%: a two-year course, a one-year holiday, then ten years of repayment.",
         (
@@ -296,7 +311,7 @@ CHARTS: dict[int, Chart | Stack] = {
         ),
         "education-loan",
     ),
-    16: Chart(
+    17: Chart(
         "Extra cost of spending ₹1 lakh abroad on a card",
         "The card's foreign currency markup plus 18% GST on it.",
         (
@@ -306,7 +321,7 @@ CHARTS: dict[int, Chart | Stack] = {
         ),
         "travel-and-foreign-money",
     ),
-    17: Chart(
+    18: Chart(
         "Income tax on ₹20 lakh of profit left in the business",
         "Tax year 2026-27, with no other income. Pay to partners or directors changes these figures.",
         (
@@ -316,7 +331,7 @@ CHARTS: dict[int, Chart | Stack] = {
         ),
         "starting-a-business",
     ),
-    20: Chart(
+    21: Chart(
         "How many individual traders lost money",
         "SEBI's studies: futures and options in 2025-26, intraday in 2022-23.",
         (
@@ -328,7 +343,7 @@ CHARTS: dict[int, Chart | Stack] = {
     ),
 }
 
-PERCENT_CHARTS = {20}
+PERCENT_CHARTS = {21}
 
 
 def missing_proofs(number: int, chapter: str, numbers: str) -> list[str]:

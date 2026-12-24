@@ -17,6 +17,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **BIS (Bureau of Indian Standards).** The body behind the hallmark that certifies the purity of gold and silver.
 - **Bond (employment).** A clause that asks you to stay for a set time or pay an amount if you leave. See [Your first salary](docs/03-first-salary.md).
 - **Break-even.** The level of sales at which a business covers its costs and has made neither a profit nor a loss.
+- **Brokerage.** The fee paid to an agent for finding a home or carrying out a trade.
 
 ## C
 
@@ -26,7 +27,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **Clawback.** A clause that makes you return money, such as a joining bonus, if you leave early.
 - **Clubbing.** Adding someone else's income to yours for tax, for example income from money you gave to your spouse.
 - **Collateral.** Something of value pledged for a loan. The lender can sell it if the loan is not repaid.
-- **Composition scheme.** A simpler form of GST for small businesses: a low rate on turnover, with no right to charge GST or claim it back. See [Starting a business](docs/17-starting-a-business.md).
+- **Composition scheme.** A simpler form of GST for small businesses: a low rate on turnover, with no right to charge GST or claim it back. See [Starting a business](docs/18-starting-a-business.md).
 - **Compounding.** Earning a return on past returns as well as on the money you put in.
 - **Consolidated account statement.** One statement that lists your mutual funds and demat holdings together.
 - **Co-payment.** The share of every health claim that you pay yourself.
@@ -41,13 +42,13 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **Demat account.** An account that holds shares and other securities in electronic form.
 - **Deposit insurance.** Protection that pays back up to ₹5 lakh per person per bank if a bank fails.
 - **Direct plan.** The version of a mutual fund bought without a distributor. Its yearly fee is lower than the regular plan's.
-- **Dynamic currency conversion.** An offer abroad to charge your card in rupees. The merchant's side sets the rate and adds a fee. See [Travel and foreign money](docs/16-travel-and-foreign-money.md).
+- **Dynamic currency conversion.** An offer abroad to charge your card in rupees. The merchant's side sets the rate and adds a fee. See [Travel and foreign money](docs/17-travel-and-foreign-money.md).
 
 ## E
 
 - **EDLI (Employees' Deposit Linked Insurance).** Life cover that comes with the provident fund. The employer pays for it.
 - **EMI (equated monthly instalment).** The fixed amount paid each month on a loan, part interest and part repayment.
-- **Encumbrance certificate.** A paper from the sub-registrar showing whether a loan or claim is registered against a property. See [Buying a home](docs/13-buying-a-home.md).
+- **Encumbrance certificate.** A paper from the sub-registrar showing whether a loan or claim is registered against a property. See [Buying a home](docs/14-buying-a-home.md).
 - **Endowment plan.** A life policy that also saves. It pays an amount at the end if you survive. See [Insurance](docs/06-insurance.md).
 - **EPF (Employees' Provident Fund).** Retirement saving taken from a salary each month, with a contribution from the employer too.
 - **EPFO (Employees' Provident Fund Organisation).** The government body that runs the provident fund and its pension scheme.
@@ -63,7 +64,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **Family floater.** One health policy whose cover is shared by the whole family.
 - **FD (fixed deposit).** Money left with a bank for a set time at a set rate.
 - **Floating rate.** A loan rate that moves with an outside benchmark, such as the repo rate.
-- **F&O (futures and options).** Contracts that bet on where a share or index will go, with borrowed exposure. Most individuals who trade them lose money. See [Money traps](docs/20-money-traps.md).
+- **F&O (futures and options).** Contracts that bet on where a share or index will go, with borrowed exposure. Most individuals who trade them lose money. See [Money traps](docs/21-money-traps.md).
 - **Form 130.** The yearly certificate from an employer showing salary paid and tax deducted. It was called Form 16.
 - **Free-look period.** The 30 days after a new life or health policy arrives, in which you can return it for a refund, less small charges.
 - **FSSAI (Food Safety and Standards Authority of India).** The regulator that registers and licenses food businesses.
@@ -99,6 +100,8 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 ## L
 
 - **Lakh and crore.** One lakh is 1,00,000. One crore is 1,00,00,000, or 100 lakh.
+- **Lease.** An agreement that gives you a right in a property for a set time in return for rent. See [Renting a home](docs/13-renting-a-home.md).
+- **Leave and licence.** An agreement, common in Maharashtra, that gives permission to live in a home without creating a right in the property.
 - **Leave encashment.** Pay for leave you did not take.
 - **Legal heir.** A person entitled by law to a share of what someone leaves when there is no will.
 - **Letter of undertaking.** A yearly declaration that lets a business registered for GST export without charging it.
@@ -123,7 +126,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 
 - **NAV (net asset value).** The price of one unit of a mutual fund or ULIP, usually worked out each business day.
 - **No-claim bonus.** A reward for a year without a claim: a discount on the own-damage part of a motor premium or, in many health policies, more cover.
-- **Nominee.** The person an institution hands your money to if you die. Often they receive it on behalf of your legal heirs. See [Paperwork and safety](docs/19-paperwork-and-safety.md).
+- **Nominee.** The person an institution hands your money to if you die. Often they receive it on behalf of your legal heirs. See [Paperwork and safety](docs/20-paperwork-and-safety.md).
 - **NPS (National Pension System).** A retirement account that invests in shares and bonds, open from age 18 to 85.
 
 ## O
@@ -151,6 +154,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **RBI (Reserve Bank of India).** The central bank. It regulates banks and most lenders and sets the repo rate.
 - **Rebate.** An amount taken off the tax itself. In the new regime it brings a resident's tax to nil on taxable income up to ₹12 lakh, but it does not cover income with its own rate, such as gains on shares.
 - **Regime, old and new.** The two sets of income tax rules you can choose between. The new one has lower rates and few deductions, and applies unless you choose the old one.
+- **Rent Authority.** The office where rent agreements are reported, and which decides some rent disputes, in states with a law based on the Model Tenancy Act. Some states have a separate rent court for eviction.
 - **Repo rate.** The rate at which the Reserve Bank lends to banks for short periods. Many home loan rates follow it.
 - **RERA (Real Estate Regulatory Authority).** The state authority that registers housing projects and hears buyers' complaints. The name also refers to the law behind it.
 - **Reverse mortgage.** A loan that pays an owner aged 60 or more against their home while they go on living in it.
@@ -162,6 +166,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 
 - **SCSS (Senior Citizens' Savings Scheme).** A government deposit for people aged 60 or more, and some who retire from 55, that pays interest every quarter.
 - **SEBI (Securities and Exchange Board of India).** The regulator for shares, mutual funds, brokers and investment advisers.
+- **Security deposit.** Refundable money a tenant leaves with the landlord against unpaid rent or damage.
 - **Set-off.** Using a loss to reduce a taxable gain or other income.
 - **SIP (systematic investment plan).** Putting a fixed amount into a mutual fund at regular intervals.
 - **Slab rate.** The rate of income tax on each band of income.
@@ -169,6 +174,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **Stamp duty.** A state tax on documents, such as the sale deed of a home.
 - **Standard deduction.** A fixed amount taken off salary before tax: ₹75,000 in the new regime and ₹50,000 in the old.
 - **Stridhan.** Property that belongs to a woman herself, such as gifts and jewellery given to her around her marriage.
+- **Sublet.** To rent out all or part of a home that you yourself rent.
 - **Sum assured.** The amount a life policy promises to pay on death. Health policies call their limit the sum insured.
 - **Super top-up.** A health policy that starts paying once the year's bills pass a set amount.
 - **Surcharge.** An extra tax on the income tax of people and firms with high incomes.
@@ -180,7 +186,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **TCS (tax collected at source).** Tax a seller or bank collects from you on certain payments, such as money sent abroad. You set it against your own tax or claim it back.
 - **TDS (tax deducted at source).** Tax taken off a payment, such as salary or deposit interest, before it reaches you.
 - **Term insurance.** Life cover that pays only if you die during the term. It has no savings part, which is why it costs little.
-- **Third-party cover.** Motor insurance, compulsory by law, that pays for injury or damage you cause to other people. See [Buying a car](docs/14-buying-a-car.md).
+- **Third-party cover.** Motor insurance, compulsory by law, that pays for injury or damage you cause to other people. See [Buying a car](docs/15-buying-a-car.md).
 
 ## U
 

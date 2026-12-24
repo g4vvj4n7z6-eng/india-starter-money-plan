@@ -18,7 +18,7 @@ Once everything is set up, the whole system needs a few fixed dates a year. The 
 | Policy anniversaries | Term and health premiums, by auto-debit. Check the cover still fits |
 | Whenever cash builds up | Lump sum into funds, shares or metal |
 | Once a year | Download the free credit report from each of the four bureaus. Check the provident fund passbook. Check nominees, read the consolidated account statement, visit the locker, and top up the emergency fund if spending has gone up |
-| After a big change | Job, marriage, a child, a move abroad: see [Life events](18-life-events.md) |
+| After a big change | Job, marriage, a child, a move abroad: see [Life events](19-life-events.md) |
 
 ## What is fixed and what is open
 

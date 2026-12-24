@@ -2,7 +2,7 @@
 
 [Back to the guide](../README.md)
 
-This page covers the rules for taking money out of India, the tax collected when you send or spend it abroad, what each way of paying abroad really costs, and travel insurance. Rules and fees are as of December 2026. Worked figures are in [NUMBERS.md](../NUMBERS.md#travel-and-foreign-money). For fees paid abroad for a course, see [Higher studies](15-higher-studies.md#studying-abroad).
+This page covers the rules for taking money out of India, the tax collected when you send or spend it abroad, what each way of paying abroad really costs, and travel insurance. Rules and fees are as of December 2026. Worked figures are in [NUMBERS.md](../NUMBERS.md#travel-and-foreign-money). For fees paid abroad for a course, see [Higher studies](16-higher-studies.md#studying-abroad).
 
 ## The rules for taking money abroad
 
@@ -57,7 +57,7 @@ The exchange rate is only part of the price. Each way of paying adds its own fee
 - **Switch on international use only when you need it.** Under the Reserve Bank's card rules, cards are issued for use in India only. Online, international and contactless use must each be switched on separately, and the bank must let you switch each one off or set a limit at any time, through its app, internet banking, ATMs or phone banking.
 - **Carry two ways to pay,** so that one blocked or lost card does not leave you without money.
 - **Keep the forex receipts and the bank's TCS certificate,** and check that the tax collected shows in your Annual Information Statement before you file.
-- **Report a fraudulent charge to the bank at once.** How much you lose depends on how quickly you report. See [Paperwork and safety](19-paperwork-and-safety.md).
+- **Report a fraudulent charge to the bank at once.** How much you lose depends on how quickly you report. See [Paperwork and safety](20-paperwork-and-safety.md).
 
 ## Travel insurance
 
@@ -71,4 +71,4 @@ The exchange rate is only part of the price. Each way of paying adds its own fee
 - **A bank transfer under the scheme** needs Form A2 and a purpose code, and the TCS in the table above applies.
 - **Gifts and support for relatives abroad** attract 20% TCS on the amount above ₹10 lakh in a year.
 - **UPI transfers to Singapore** through its PayNow system fall under the scheme, up to ₹60,000 a day, and only person to person, for gifts or support of relatives.
-- Fees for a course abroad, and education loans, are covered in [Higher studies](15-higher-studies.md#studying-abroad).
+- Fees for a course abroad, and education loans, are covered in [Higher studies](16-higher-studies.md#studying-abroad).

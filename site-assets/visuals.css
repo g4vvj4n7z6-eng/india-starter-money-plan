@@ -114,12 +114,12 @@
 .md-typeset .sm-cards { grid-template-columns: repeat(auto-fill, minmax(14.5rem, 1fr)); gap: 1rem; }
 @media screen and (min-width: 60em) {
   .md-typeset .sm-cards--6, .md-typeset .sm-cards--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .md-typeset .sm-cards--4, .md-typeset .sm-cards--5 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .md-typeset .sm-cards--5 .sm-card { grid-column: span 2; }
-  .md-typeset .sm-cards--4 .sm-card, .md-typeset .sm-cards--5 .sm-card:nth-child(-n + 2) { grid-column: span 3; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-content: stretch; }
-    .md-typeset .sm-cards--4 .sm-card__art, .md-typeset .sm-cards--5 .sm-card:nth-child(-n + 2) .sm-card__art { display: flex; align-items: center; padding: 0.6rem 0.7rem; }
-  .md-typeset .sm-cards--4 .sm-card__body, .md-typeset .sm-cards--5 .sm-card:nth-child(-n + 2) .sm-card__body { align-content: center; }
-  .md-typeset .sm-cards--4 .sm-card--plain { grid-template-columns: 1fr; }
+  .md-typeset .sm-cards--4, .md-typeset .sm-cards--5, .md-typeset .sm-cards--7 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .md-typeset .sm-cards--5 .sm-card, .md-typeset .sm-cards--7 .sm-card { grid-column: span 2; }
+  .md-typeset .sm-cards--4 .sm-card, .md-typeset .sm-cards--5 .sm-card:nth-child(-n + 2), .md-typeset .sm-cards--7 .sm-card:nth-child(-n + 4) { grid-column: span 3; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-content: stretch; }
+  .md-typeset .sm-cards--4 .sm-card .sm-card__art, .md-typeset .sm-cards--5 .sm-card:nth-child(-n + 2) .sm-card__art, .md-typeset .sm-cards--7 .sm-card:nth-child(-n + 4) .sm-card__art { display: flex; align-items: center; padding: 0.6rem 0.7rem; }
+  .md-typeset .sm-cards--4 .sm-card .sm-card__body, .md-typeset .sm-cards--5 .sm-card:nth-child(-n + 2) .sm-card__body, .md-typeset .sm-cards--7 .sm-card:nth-child(-n + 4) .sm-card__body { align-content: center; }
+  .md-typeset .sm-cards--4 .sm-card--plain, .md-typeset .sm-cards--5 .sm-card--plain:nth-child(-n + 2) { grid-template-columns: 1fr; }
 }
 .md-typeset .sm-home-rest ol:not([hidden]) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem 1.6rem; margin: 0; padding: 0; list-style: none; counter-reset: sm; }
 .md-typeset .sm-home-rest ol > li { display: grid; grid-template-columns: 1.9rem minmax(0, 1fr); gap: 0.7rem; align-items: start; margin: 0; counter-increment: sm; }

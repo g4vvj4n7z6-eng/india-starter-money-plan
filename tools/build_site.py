@@ -107,7 +107,8 @@ def main() -> int:
             text = text.replace("\n\n", '\n\n<span data-foldable></span>\n\n', 1)
         (OUT / name).write_text(text, encoding="utf-8", newline="\n")
     if ASSETS.is_dir():
-        shutil.copytree(ASSETS, OUT / "assets")
+        shutil.copytree(ASSETS, OUT / "assets", ignore=shutil.ignore_patterns("_redirects"))
+        shutil.copy(ASSETS / "_redirects", OUT / "_redirects")
     missing = missing_from_nav([target_name(s.name) for s in sources])
     if missing:
         print("Add these pages to the nav in mkdocs.yml: " + ", ".join(missing), file=sys.stderr)

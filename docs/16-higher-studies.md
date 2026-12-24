@@ -86,7 +86,7 @@ Letting the interest build up costs about ₹1.3 lakh more and raises the instal
 - **The loan is larger and usually needs collateral.** One large bank lends up to ₹3 crore for study abroad against security.
 - **Repayment can start sooner.** That bank's study-abroad loan starts repayment six months after the course ends, not a year.
 - **The rupee adds a risk.** The loan is in rupees and the fees are in foreign currency. The dollar cost about ₹93 in early December 2026 (₹92.75 at the close on 10 December), and the Reserve Bank's reference rate moved between about ₹90 and ₹97 in the first half of the year. Fees of 40,000 dollars a year cost ₹36.0 lakh at ₹90 and ₹38.8 lakh at ₹97.
-- **Sending the money.** A resident can send up to 250,000 dollars abroad in a financial year, and studies fall within that limit. The rules and costs of foreign money are in [Travel and foreign money](16-travel-and-foreign-money.md).
+- **Sending the money.** A resident can send up to 250,000 dollars abroad in a financial year, and studies fall within that limit. The rules and costs of foreign money are in [Travel and foreign money](17-travel-and-foreign-money.md).
 - **Tax collected when money is sent abroad for education:**
   - nothing, when it is paid out of an education loan from a bank or financial institution;
   - 2% of the amount above ₹10 lakh in a year, when it is paid from your own funds. This was 5% before April 2026.

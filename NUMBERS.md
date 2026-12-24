@@ -373,6 +373,23 @@ Credit card balance of ₹50,000 at 3.5% a month:
 | Interest over a year, if nothing is paid and interest compounds | ₹25,553 |
 | Effective yearly rate | about 51% |
 
+## Renting a home
+
+Cash needed on the first day for a home at ₹30,000 a month:
+
+| Item | Amount |
+|---|---|
+| Deposit, three months | ₹90,000 |
+| First month's rent | ₹30,000 |
+| Brokerage, one month | ₹30,000 |
+| Total | ₹1,50,000 |
+
+- With a two-month deposit the total is ₹1,20,000. With six months it is ₹2,40,000.
+- At 30% of income, ₹30,000 of rent goes with ₹30,000 ÷ 0.30 = ₹1,00,000 a month.
+- A ₹2,00,000 deposit at 6.25% a year would earn ₹12,500 before tax.
+- Maharashtra stamp duty on an 11-month leave and licence at ₹30,000 a month with a ₹90,000 refundable deposit: ₹3,30,000 of rent plus ₹8,250 (10% a year on the deposit for 11 months) is ₹3,38,250, and 0.25% of that is about ₹846.
+- Tax to deduct on rent of ₹60,000 a month for 12 months: 2% of ₹7,20,000 = ₹14,400.
+
 ## Home loan
 
 Monthly instalment for each ₹1 lakh borrowed:
@@ -419,7 +436,7 @@ How a ₹48,00,000 loan at 8.5% over 20 years is repaid. The instalment is ₹41
 | 15 | ₹1,87,163 | ₹3,12,704 | ₹20,30,339 |
 | 20 | ₹22,274 | ₹4,77,593 | nil |
 
-Cash needed to buy a ₹60,00,000 ready home with an 80% loan: down payment ₹12,00,000, stamp duty and registration at 7% ₹4,20,000, processing fee at 0.5% plus GST ₹28,320, a total of ₹16,48,320. See [Buying a home](docs/13-buying-a-home.md).
+Cash needed to buy a ₹60,00,000 ready home with an 80% loan: down payment ₹12,00,000, stamp duty and registration at 7% ₹4,20,000, processing fee at 0.5% plus GST ₹28,320, a total of ₹16,48,320. See [Buying a home](docs/14-buying-a-home.md).
 
 ## Car loan and ownership
 
@@ -451,7 +468,7 @@ Five years of owning that car, with ₹2,00,000 down and ₹8,00,000 borrowed ov
 | Per month | ₹16,135 |
 | Per kilometre | ₹19 |
 
-Insurance renewals, servicing, tyres, parking and tolls are not included. See [Buying a car](docs/14-buying-a-car.md).
+Insurance renewals, servicing, tyres, parking and tolls are not included. See [Buying a car](docs/15-buying-a-car.md).
 
 ## Education loan
 
@@ -475,6 +492,6 @@ Simple interest is charged during the course and the repayment holiday, then equ
 | Monthly instalment | ₹53,730 | ₹42,984 |
 | Total paid | ₹96,71,446 | ₹87,37,157 |
 
-See [Higher studies and education loans](docs/15-higher-studies.md).
+See [Higher studies and education loans](docs/16-higher-studies.md).
 
 Sources are listed in [SOURCES.md](SOURCES.md).

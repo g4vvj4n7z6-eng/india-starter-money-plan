@@ -20,7 +20,8 @@ Buying tends to go well when these are already true:
 - Rent for a home in the large cities runs at about 3 to 4.5% of its price each year. Home loan rates are roughly twice that.
 - So in the early years, owning costs more each month than renting the same home. On a ₹60 lakh home, rent is about ₹15,000 to ₹22,500 a month, against an instalment of about ₹41,700 on a ₹48 lakh loan.
 - What buying gives in return: an instalment that does not rise with rents, no landlord, and an asset once the loan is paid.
-- What renting gives: freedom to move for work, no maintenance or property tax, and the down payment stays invested.
+- What renting gives: freedom to move for work, no property tax or major repairs in most cases, and the down payment stays invested. Some agreements make the tenant pay society maintenance.
+- The costs and rules of renting are in [Renting a home](13-renting-a-home.md).
 - Neither is right for everyone. The sums depend on how long you stay, how fast rents and prices rise, and what the down payment would otherwise earn.
 
 ## What it really costs
@@ -136,7 +137,7 @@ The real estate law, RERA, protects buyers of homes still being built:
 
 - **Term cover** large enough to clear the loan keeps the home with your family if you die.
 - Lenders often offer a loan-cover policy with a single premium added to the loan. Ask whether it is optional, and compare its cost with a plain term plan.
-- **Home insurance** covers the building and its contents against fire, flood and theft.
+- **Home insurance** covers the building and its contents against events such as fire and flood. The standard policy covers theft only if it follows such an event within seven days, so ask for burglary cover if you want it.
 
 ## When the loan ends
 

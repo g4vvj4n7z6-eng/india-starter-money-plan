@@ -21,6 +21,7 @@ What changes in your money when life changes. Each event below lists what to loo
 
 ## Moving out and renting
 
+- This has its own chapter: [Renting a home](13-renting-a-home.md).
 - Budget for a security deposit of several months' rent. The amount varies widely by city.
 - Sign a written rent agreement and pay rent by bank transfer.
 - Raise the emergency fund. It is sized on spending, and spending has just gone up.
@@ -28,7 +29,7 @@ What changes in your money when life changes. Each event below lists what to loo
 
 ## Buying a vehicle
 
-- This has its own chapter: [Buying a car](14-buying-a-car.md).
+- This has its own chapter: [Buying a car](15-buying-a-car.md).
 - Third-party motor insurance is compulsory by law.
 - Count the full cost of owning it, not just the instalment.
 
@@ -42,7 +43,7 @@ What changes in your money when life changes. Each event below lists what to loo
 
 ## Buying a home
 
-- This has its own chapter: [Buying a home](13-buying-a-home.md).
+- This has its own chapter: [Buying a home](14-buying-a-home.md).
 - Do not empty the emergency fund for the down payment.
 - A home loan usually needs term cover large enough to clear it.
 - Update nominees and the will once the home is yours.
@@ -51,7 +52,7 @@ What changes in your money when life changes. Each event below lists what to loo
 
 - Raise term and health cover before or soon after the birth, and add the child to the health policy.
 - Write or update the will and name a guardian.
-- Education costs rise every year, and fees for professional courses can jump sharply. Treat higher education as a dated goal with its own money. See [Higher studies and education loans](15-higher-studies.md).
+- Education costs rise every year, and fees for professional courses can jump sharply. Treat higher education as a dated goal with its own money. See [Higher studies and education loans](16-higher-studies.md).
 - For a daughter, the government's Sukanya Samriddhi scheme pays 8.2% (rate for October to December 2026) and can be opened until she is 10.
 
 ## Supporting parents
@@ -127,9 +128,9 @@ This section covers the money side only. It is not legal advice, and the rules d
 
 - **Gather the records early:** salary slips, tax returns, bank and card statements, investment and provident fund statements, loan papers, property documents and insurance policies. They are needed for the disclosure affidavit.
 - **Open a bank account in your own name** if you do not have one, and change passwords and PINs on your own accounts, phone and email.
-- **Joint loans stay joint.** A co-borrower remains liable for the whole loan until it is repaid or the lender agrees to release one borrower, and the loan appears on both credit reports. Deciding who keeps a jointly owned home and its loan is part of the settlement. See [Buying a home](13-buying-a-home.md).
+- **Joint loans stay joint.** A co-borrower remains liable for the whole loan until it is repaid or the lender agrees to release one borrower, and the loan appears on both credit reports. Deciding who keeps a jointly owned home and its loan is part of the settlement. See [Buying a home](14-buying-a-home.md).
 - **Joint accounts and cards.** Check what each of you can do alone on a joint bank account or demat account, and close or convert add-on cards.
-- **Change nominees, beneficiaries and the will.** They do not change on their own. See [Paperwork and safety](19-paperwork-and-safety.md).
+- **Change nominees, beneficiaries and the will.** They do not change on their own. See [Paperwork and safety](20-paperwork-and-safety.md).
 - **A life policy taken for a wife under the Married Women's Property Act** is held in trust for her and is not part of the husband's estate. The Act does not end the trust on divorce, and at least one insurer says the wife named in the policy still receives the payout after a divorce. Check with the insurer.
 - **Health cover.** If you are on a spouse's policy or a family floater, find out when that cover ends, and ask the insurer about moving to a policy of your own that keeps credit for waiting periods served.
 - **Tax.**
@@ -151,7 +152,7 @@ This section covers the money side only. It is not legal advice, and the rules d
 
 ## Moving abroad
 
-- The rules for sending money abroad, and the tax collected on it, are in [Travel and foreign money](16-travel-and-foreign-money.md).
+- The rules for sending money abroad, and the tax collected on it, are in [Travel and foreign money](17-travel-and-foreign-money.md).
 - Tell your banks, fund houses and broker. Resident accounts have to be converted once you become a non-resident.
 - An existing PPF account can run to maturity but cannot be extended, and a non-resident cannot open a new one.
 - Tax residency decides where your income is taxed. Get advice in the year you move.

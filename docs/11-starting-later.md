@@ -15,13 +15,13 @@ It is not too late. Someone who begins at 45 can still have 15 to 20 earning yea
 
 The order matters more when there is less time to repair a mistake.
 
-1. **Find what you already have.** Old provident fund accounts, forgotten deposits, lapsed policies and shares. Put them on [one master list](19-paperwork-and-safety.md#one-master-list).
+1. **Find what you already have.** Old provident fund accounts, forgotten deposits, lapsed policies and shares. Put them on [one master list](20-paperwork-and-safety.md#one-master-list).
 2. **Clear expensive debt,** and aim to have home and other loans finished before your income stops. See [Credit and loans](12-credit-and-loans.md).
 3. **Build the emergency fund.** With a family, or a job that would be hard to replace, people often hold more than the usual 3 to 6 months. See [Emergency fund](05-emergency-fund.md).
 4. **Buy health insurance early.** It costs more as you get older, and the waiting periods start only on the day you buy.
 5. **Then invest for later years,** and raise the amount whenever a loan or a school fee ends.
 
-Taking big risks to make up lost years can leave you with less time to recover from a loss. Be wary of trading, "guaranteed" schemes and big bets on one share. See [Money traps](20-money-traps.md).
+Taking big risks to make up lost years can leave you with less time to recover from a loss. Be wary of trading, "guaranteed" schemes and big bets on one share. See [Money traps](21-money-traps.md).
 
 ## If you start in your 30s or 40s
 
@@ -30,7 +30,7 @@ Taking big risks to make up lost years can leave you with less time to recover f
 - **Use your provident fund.** An employee can choose to pay in more than the compulsory 12%. The employer does not have to match the extra. Interest on your own contributions above ₹2.5 lakh a year is taxed.
 - **The Atal Pension Yojana takes new members only from 18 to 40.** You pay in until 60, and it then pays a government-backed pension of ₹1,000 to ₹5,000 a month. People who pay income tax, or have paid it before, cannot join.
 - **PPF has no upper age limit.** It runs for 15 years after the year you open it, then in blocks of 5. Partial withdrawals are possible from the seventh year.
-- **Your children's education and your retirement compete.** A course can often be paid for with an education loan. There is no similar loan for retirement, apart from borrowing against a home you own. See [Higher studies](15-higher-studies.md).
+- **Your children's education and your retirement compete.** A course can often be paid for with an education loan. There is no similar loan for retirement, apart from borrowing against a home you own. See [Higher studies](16-higher-studies.md).
 
 ## If you start in your 50s
 
@@ -81,4 +81,4 @@ Compare both regimes each year. See [Tax planning](09-tax.md).
 
 ## Starting again
 
-After a business failure, a divorce, a long illness or years of caring for someone, the first year is about safety, not growth: a bank account in your own name, health cover, the emergency fund, and a list of what you own and owe. The same steps work at any age. [Life events](18-life-events.md) covers career breaks and separation, and [Starting a business](17-starting-a-business.md) covers working for yourself.
+After a business failure, a divorce, a long illness or years of caring for someone, the first year is about safety, not growth: a bank account in your own name, health cover, the emergency fund, and a list of what you own and owe. The same steps work at any age. [Life events](19-life-events.md) covers career breaks and separation, and [Starting a business](18-starting-a-business.md) covers working for yourself.

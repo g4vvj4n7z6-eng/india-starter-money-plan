@@ -51,12 +51,13 @@ A goal without a date cannot be planned for, and money without a goal tends to g
 9. [Retirement](10-retirement.md).
 10. [Starting later](11-starting-later.md), if you begin at 35 or after.
 11. [Credit and loans](12-credit-and-loans.md).
-12. [Buying a home](13-buying-a-home.md).
-13. [Buying a car](14-buying-a-car.md).
-14. [Higher studies and education loans](15-higher-studies.md).
-15. [Travel and foreign money](16-travel-and-foreign-money.md).
-16. [Starting a business](17-starting-a-business.md).
-17. [Life events](18-life-events.md).
-18. [Paperwork and safety](19-paperwork-and-safety.md).
-19. [Money traps](20-money-traps.md).
-20. [Yearly routine](21-yearly-routine.md).
+12. [Renting a home](13-renting-a-home.md).
+13. [Buying a home](14-buying-a-home.md).
+14. [Buying a car](15-buying-a-car.md).
+15. [Higher studies and education loans](16-higher-studies.md).
+16. [Travel and foreign money](17-travel-and-foreign-money.md).
+17. [Starting a business](18-starting-a-business.md).
+18. [Life events](19-life-events.md).
+19. [Paperwork and safety](20-paperwork-and-safety.md).
+20. [Money traps](21-money-traps.md).
+21. [Yearly routine](22-yearly-routine.md).

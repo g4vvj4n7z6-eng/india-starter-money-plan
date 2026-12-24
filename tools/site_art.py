@@ -253,6 +253,16 @@ def scene_later() -> str:
     return ground() + clock + person(92, 222, "a-green", True, 1.2, True) + can + drops + pot(234, 222, 52) + plant(234, 180, 62) + coin_stack(312, 222, 4) + coin(356, 192, 13)
 
 
+def scene_renting() -> str:
+    """A flat with one lit window, a front door key and a signed agreement."""
+    flats = rect(48, 54, 124, 168, "a-green2", 8) + rect(40, 46, 140, 14, "a-green", 6)
+    flats += "".join(rect(64 + c * 34, 76 + r * 36, 24, 22, "a-gold2" if (r, c) == (1, 1) else "a-mint", 4) for r in range(3) for c in range(3))
+    flats += rect(94, 186, 32, 36, "a-coral", 5) + circle(119, 205, 3, "a-gold")
+    paper = document(214, 62, 104, 132, 5, 5) + group(214, 62, line("M16 112c8-14 14 8 22-2s12 6 20-4", "l-ink", 3), 1, 5)
+    key = group(300, 168, circle(0, 0, 20, "a-gold") + circle(0, 0, 9, "a-bg") + rect(16, -5, 52, 10, "a-gold", 4) + rect(48, 2, 9, 15, "a-gold", 3) + rect(60, 2, 8, 11, "a-gold", 3), 1, 32)
+    return ground() + cloud(196, 18, 0.9) + flats + paper + key + plant(196, 222, 40) + coin(344, 88, 14)
+
+
 def scene_business() -> str:
     """A small shop front with an awning and an open sign."""
     wall = rect(92, 92, 216, 130, "a-white", 6) + rect(92, 210, 216, 12, "a-green", 3)
@@ -276,9 +286,9 @@ def scene_glossary() -> str:
 
 SCENES = {
     1: scene_basics, 2: scene_two_paths, 3: scene_salary, 4: scene_accounts, 5: scene_umbrella,
-    6: scene_shield, 7: scene_growth, 8: scene_balance, 9: scene_tax, 10: scene_beach, 11: scene_later, 17: scene_business,
-    12: scene_card, 13: scene_home, 14: scene_car, 15: scene_studies, 16: scene_travel,
-    18: scene_life, 19: scene_paper, 20: scene_trap, 21: scene_calendar,
+    6: scene_shield, 7: scene_growth, 8: scene_balance, 9: scene_tax, 10: scene_beach, 11: scene_later, 18: scene_business,
+    12: scene_card, 13: scene_renting, 14: scene_home, 15: scene_car, 16: scene_studies, 17: scene_travel,
+    19: scene_life, 20: scene_paper, 21: scene_trap, 22: scene_calendar,
 }
 
 

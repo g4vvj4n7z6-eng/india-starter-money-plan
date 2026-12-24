@@ -1,6 +1,6 @@
 # India Starter Money Plan
 
-A money guide for anyone in India who is setting up their financial life from zero, at any age. It starts with habits and salary, moves through accounts, safety nets, investing and retirement, and goes on to loans, buying a home and a car, higher studies, travel abroad, starting a business, life events, paperwork and the traps to avoid. It is never too late to begin: [Starting later](docs/11-starting-later.md) is for people who start at 35, 45, 55 or after.
+A money guide for anyone in India who is setting up their financial life from zero, at any age. It starts with habits and salary, moves through accounts, safety nets, investing and retirement, and goes on to loans, renting, buying a home and a car, higher studies, travel abroad, starting a business, life events, paperwork and the traps to avoid. It is never too late to begin: [Starting later](docs/11-starting-later.md) is for people who start at 35, 45, 55 or after.
 
 > **Educational only.** This is not investment, tax, insurance or legal advice, and the author is not a licensed adviser. The guide explains how things work and what they cost. It does not say how much to put where, or which fund, share, insurer, bank or broker to choose. Those decisions are yours.
 
@@ -22,15 +22,16 @@ A money guide for anyone in India who is setting up their financial life from ze
 | 10 | [Retirement](docs/10-retirement.md) | How much is needed, provident fund, NPS, and why starting early matters |
 | 11 | [Starting later](docs/11-starting-later.md) | What changes at 35, 45, 55 or after retiring: the order to do things in, catch-up sums, insurance, senior schemes and tax |
 | 12 | [Credit and loans](docs/12-credit-and-loans.md) | Credit score, credit cards, loan costs and what to check before borrowing |
-| 13 | [Buying a home](docs/13-buying-a-home.md) | Rent or buy, the real cost, how a home loan works, checks before paying, tax and paying it off sooner |
-| 14 | [Buying a car](docs/14-buying-a-car.md) | The on-road price, insurance, the car loan, what a car costs to own, new or used, electric cars |
-| 15 | [Higher studies and education loans](docs/15-higher-studies.md) | Weighing a course, how education loans work, government help, tax, and studying abroad |
-| 16 | [Travel and foreign money](docs/16-travel-and-foreign-money.md) | The yearly limit on money sent abroad, tax collected at source, card markups and forex cards, cash limits, travel insurance |
-| 17 | [Starting a business](docs/17-starting-a-business.md) | Testing the idea, sole owner, LLP or company, registrations, GST and tax, funding, getting paid and closing |
-| 18 | [Life events](docs/18-life-events.md) | First job, marriage, a home, children, parents, job loss, a career break, separation, a windfall |
-| 19 | [Paperwork and safety](docs/19-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
-| 20 | [Money traps](docs/20-money-traps.md) | Trading futures and options, tip groups, crypto, insurance sold as investment, "guaranteed" schemes, risky platforms and borrowing traps |
-| 21 | [Yearly routine](docs/21-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
+| 13 | [Renting a home](docs/13-renting-a-home.md) | What it really costs, the agreement and deposit, tax on rent, your rights, moving out, scams, and letting out a home |
+| 14 | [Buying a home](docs/14-buying-a-home.md) | Rent or buy, the real cost, how a home loan works, checks before paying, tax and paying it off sooner |
+| 15 | [Buying a car](docs/15-buying-a-car.md) | The on-road price, insurance, the car loan, what a car costs to own, new or used, electric cars |
+| 16 | [Higher studies and education loans](docs/16-higher-studies.md) | Weighing a course, how education loans work, government help, tax, and studying abroad |
+| 17 | [Travel and foreign money](docs/17-travel-and-foreign-money.md) | The yearly limit on money sent abroad, tax collected at source, card markups and forex cards, cash limits, travel insurance |
+| 18 | [Starting a business](docs/18-starting-a-business.md) | Testing the idea, sole owner, LLP or company, registrations, GST and tax, funding, getting paid and closing |
+| 19 | [Life events](docs/19-life-events.md) | First job, marriage, a home, children, parents, job loss, a career break, separation, a windfall |
+| 20 | [Paperwork and safety](docs/20-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
+| 21 | [Money traps](docs/21-money-traps.md) | Trading futures and options, tip groups, crypto, insurance sold as investment, "guaranteed" schemes, risky platforms and borrowing traps |
+| 22 | [Yearly routine](docs/22-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
 
 Supporting pages:
 
@@ -57,9 +58,9 @@ Supporting pages:
 - Look up any term or short form in the [glossary](GLOSSARY.md).
 - Read chapters 1 to 6 in order and act on them first. They are the base.
 - Chapters 7 to 11 are the long-term part. If you are starting after 35, read chapter 11 early. Answer the [self-interview](SELF-INTERVIEW.md) before deciding amounts.
-- Chapters 12 to 19 are reference for when you need them.
-- Chapter 20 is worth reading before any money decision that looks like a shortcut.
-- Chapter 21 is the page to come back to each year.
+- Chapters 12 to 20 are reference for when you need them.
+- Chapter 21 is worth reading before any money decision that looks like a shortcut.
+- Chapter 22 is the page to come back to each year.
 
 ## Licence
 
