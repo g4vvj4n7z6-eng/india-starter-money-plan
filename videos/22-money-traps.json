@@ -3,7 +3,7 @@
   "title": "Money traps",
   "scenes": [
     {"kind": "open", "title": "87.7% of them lost money", "sub": "Futures and options traders, 2025-26", "say": "The market regulator, SEBI, studied people who trade futures and options. In 2025-26, 87.7% of them lost money.", "proof": ["SEBI, the market regulator, studied trading records covering about 90% of individual F&O traders", "In 2025-26, 87.7% lost money"]},
-    {"kind": "talk", "who": "arjun", "name": "Meet Arjun", "bubble": "He made it in one afternoon. Why not me?", "prop": "phone", "say": "Arjun is 26, and a friend has just sent him a screenshot of a winning trade. It looks so easy."},
+    {"kind": "talk", "who": "arjun", "name": "Meet Arjun", "bubble": "He made it in one afternoon. Why not me?", "prop": "phone", "say": "Arjun is 26, and a friend has just shown him a winning trade. It looks so easy."},
     {"kind": "bars", "title": "Who lost money", "say": "Those trades are bets on where a price will go. Among traders under 30, 89% lost. Buying and selling shares within one day went badly too. Across all ages, 71% lost in 2022-23.", "items": [
       {"label": "Futures, options: under 30", "value": "89%", "size": 89, "strong": true, "at": "Among traders under 30"},
       {"label": "Same-day trades, all ages", "value": "71%", "size": 71, "at": "71% lost"}], "proof": ["contracts that bet on where a share or an index will go", "89% of them lost", "71% of individual intraday traders lost money in 2022-23"]},

@@ -334,7 +334,7 @@ def _flow(s: Scene) -> None:
         s.pop(s.picture(item["prop"], x, 650, 400), s.shown(n, at))
         y = 676
         if item.get("value"):
-            s.rise(s.add(esc(item["value"]), "abs val mid", f"left:{x - gap / 2:.0f}px;top:{y}px;width:{gap:.0f}px;font-size:76px"), at + 0.3)
+            s.rise(s.add(esc(item["value"]), "abs val mid", f"left:{x - gap / 2:.0f}px;top:{y}px;width:{gap:.0f}px;font-size:{fitted(item['value'], gap - 60, 76)}px"), at + 0.3)
             y += 90
         s.wipe(s.add(esc(item["label"]), "abs lab mid", f"left:{x - gap / 2 + 10:.0f}px;top:{y}px;width:{gap - 20:.0f}px;font-size:48px"), at + 0.3, 0.5)
         if n:
