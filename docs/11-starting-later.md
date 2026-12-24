@@ -15,13 +15,13 @@ It is not too late. Someone who begins at 45 can still have 15 to 20 earning yea
 
 The order matters more when there is less time to repair a mistake.
 
-1. **Find what you already have.** Old provident fund accounts, forgotten deposits, lapsed policies and shares. Put them on [one master list](20-paperwork-and-safety.md#one-master-list).
+1. **Find what you already have.** Old provident fund accounts, forgotten deposits, lapsed policies and shares. Put them on [one master list](21-paperwork-and-safety.md#one-master-list).
 2. **Clear expensive debt,** and aim to have home and other loans finished before your income stops. See [Credit and loans](12-credit-and-loans.md).
 3. **Build the emergency fund.** With a family, or a job that would be hard to replace, people often hold more than the usual 3 to 6 months. See [Emergency fund](05-emergency-fund.md).
 4. **Buy health insurance early.** It costs more as you get older, and the waiting periods start only on the day you buy.
 5. **Then invest for later years,** and raise the amount whenever a loan or a school fee ends.
 
-Taking big risks to make up lost years can leave you with less time to recover from a loss. Be wary of trading, "guaranteed" schemes and big bets on one share. See [Money traps](21-money-traps.md).
+Taking big risks to make up lost years can leave you with less time to recover from a loss. Be wary of trading, "guaranteed" schemes and big bets on one share. See [Money traps](22-money-traps.md).
 
 ## If you start in your 30s or 40s
 

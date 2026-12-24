@@ -222,6 +222,17 @@ def scene_life() -> str:
     return ground() + boxes + heart + person(200, 222, "a-gold", True, 0.72) + pram
 
 
+def scene_parent() -> str:
+    """A framed photo of two people, a lamp and flowers: remembering someone."""
+    frame = rect(146, 46, 112, 132, "a-bark", 8) + rect(156, 56, 92, 112, "a-gold3", 4)
+    pair = person(186, 168, "a-green", False, 0.62, True) + person(222, 168, "a-coral", True, 0.56)
+    table = rect(64, 184, 272, 12, "a-bark", 5) + rect(82, 194, 10, 30, "a-bark", 3) + rect(308, 194, 10, 30, "a-bark", 3)
+    lamp = path("M282 184c-16 0-24-8-24-14h56c0 6-8 14-24 14z", "a-gold") + circle(286, 150, 20, "a-gold3") + path("M286 168c-9-8-6-18 0-28 6 10 9 20 0 28z", "a-coral")
+    vase = path("M94 184c-10-12-8-26 0-34h20c8 8 10 22 0 34z", "a-sky2") + line("M104 150v-34M100 152l-14-28M108 152l14-26", "l-green", 3)
+    flowers = "".join(circle(x + dx, y + dy, 6, c) for x, y, c in ((104, 108, "a-gold"), (84, 118, "a-coral"), (124, 120, "a-gold")) for dx, dy in ((0, -6), (6, 0), (0, 6), (-6, 0))) + "".join(circle(x, y, 4, "a-white") for x, y in ((104, 108), (84, 118), (124, 120)))
+    return ground() + frame + pair + table + lamp + vase + flowers
+
+
 def scene_paper() -> str:
     folder = path("M56 88a10 10 0 0 1 10-10h50l16 18h90a10 10 0 0 1 10 10v106a10 10 0 0 1-10 10H66a10 10 0 0 1-10-10z", "a-gold")
     lock = rect(258, 128, 92, 78, "a-green", 12) + line("M278 128v-22a26 26 0 0 1 52 0v22", "l-green", 11) + circle(304, 160, 10, "a-gold2") + rect(300, 164, 8, 20, "a-gold2", 3)
@@ -288,7 +299,7 @@ SCENES = {
     1: scene_basics, 2: scene_two_paths, 3: scene_salary, 4: scene_accounts, 5: scene_umbrella,
     6: scene_shield, 7: scene_growth, 8: scene_balance, 9: scene_tax, 10: scene_beach, 11: scene_later, 18: scene_business,
     12: scene_card, 13: scene_renting, 14: scene_home, 15: scene_car, 16: scene_studies, 17: scene_travel,
-    19: scene_life, 20: scene_paper, 21: scene_trap, 22: scene_calendar,
+    19: scene_life, 20: scene_parent, 21: scene_paper, 22: scene_trap, 23: scene_calendar,
 }
 
 

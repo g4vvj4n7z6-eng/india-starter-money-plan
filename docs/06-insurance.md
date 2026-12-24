@@ -14,7 +14,7 @@ Insurance moves a loss you could not absorb onto an insurer, for a yearly fee. I
 - "Return of premium" variants give the premiums back if you outlive the term, and cost more for the same cover.
 - **Fill the proposal form truthfully**: smoking, alcohol, illnesses, family history, other policies. Hidden facts are a common reason claims are rejected.
 - Compare insurers on their claim settlement record, published in the IRDAI annual report and in each insurer's public disclosures, and on premium for the same cover and term. Insurers offer a discount for buying online; one large insurer gives 6% on the first year's premium.
-- Name nominees with a percentage split, using names exactly as on Aadhaar. Parents, spouse and children are beneficial nominees, so the money is theirs outright.
+- Name nominees with a percentage split, using names exactly as on Aadhaar. Parents, spouse and children are beneficial nominees, so the law generally treats the money as theirs.
 - You get 30 days after the policy arrives to cancel for a refund.
 - Tell your nominees the insurer's name and policy number. A claim can only be made if they know the policy exists.
 

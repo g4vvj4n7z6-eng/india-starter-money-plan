@@ -143,16 +143,21 @@ FACTS: dict[int, tuple[Fact, ...]] = {
         Fact("15100", "is the free national legal aid helpline", "legal aid helpline on 15100"),
     ),
     20: (
+        Fact("21 days", "to register a death. It is free, and the first certificate is free", "A death has to be registered within 21 days"),
+        Fact("15 days", "is how long a bank has to settle a claim once it has all the papers", "A bank has 15 days from receiving all the papers"),
+        Fact("14416", "is free, day and night, if you would like to talk to someone", "open day and night on **14416**"),
+    ),
+    21: (
         Fact("1930", "is the cybercrime helpline. Call it straight away", "national cybercrime helpline, **1930**"),
         Fact("5 days", "to report bank fraud, for transactions from 1 January 2027", "five calendar days from the transaction"),
         Fact("4", "nominees at most on a bank account", "up to four nominees"),
     ),
-    21: (
+    22: (
         Fact("₹1.17 lakh", "lost per futures and options trader studied, in 2025-26", "about ₹1.17 lakh per trader"),
         Fact("43%", "of those traders were under 30", "People under 30 were 43% of all traders"),
         Fact("30%", "flat tax on crypto gains, plus surcharge and cess", "taxed at a flat 30%"),
     ),
-    22: (
+    23: (
         Fact("5 April", "is the date to have the PPF deposit in by", "PPF deposit by 5 April"),
         Fact("31 July", "is the return date for most salaried people", "| 31 July | Income tax return"),
         Fact("Once a year", "credit reports, provident fund passbook and nominees", "Check the provident fund passbook. Check nominees"),
@@ -331,7 +336,7 @@ CHARTS: dict[int, Chart | Stack] = {
         ),
         "starting-a-business",
     ),
-    21: Chart(
+    22: Chart(
         "How many individual traders lost money",
         "SEBI's studies: futures and options in 2025-26, intraday in 2022-23.",
         (
@@ -343,7 +348,7 @@ CHARTS: dict[int, Chart | Stack] = {
     ),
 }
 
-PERCENT_CHARTS = {21}
+PERCENT_CHARTS = {22}
 
 
 def missing_proofs(number: int, chapter: str, numbers: str) -> list[str]:

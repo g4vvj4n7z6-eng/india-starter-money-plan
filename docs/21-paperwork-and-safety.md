@@ -34,7 +34,7 @@ Do not write passwords or PINs in it. The list is for finding things, not for lo
 - A bank account or deposit can have up to four nominees, either with a share each or in order of preference. A locker takes nominees in order only.
 - Any adult of sound mind can write a will. No special form or paper is prescribed. It should be signed by you in front of two witnesses, who also sign. Registration is optional but makes it harder to challenge.
 - Name an executor, and a guardian if you have children.
-- Without a will, families often spend months getting court papers before a bank will release anything.
+- Without a will or a nominee, families can spend months collecting papers before everything is released. [When a parent dies](20-when-a-parent-dies.md) shows what they will need.
 
 ## Records to keep
 

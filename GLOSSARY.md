@@ -13,7 +13,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 ## B
 
 - **Basic pay.** The core part of a salary, before allowances. It is usually the main part of the wages on which the provident fund and gratuity are worked out.
-- **Beneficial nominee.** A parent, spouse or child named as nominee in a life policy. The payout belongs to them outright.
+- **Beneficial nominee.** A parent, spouse or child named as nominee in a life policy. The law generally treats the payout as theirs.
 - **BIS (Bureau of Indian Standards).** The body behind the hallmark that certifies the purity of gold and silver.
 - **Bond (employment).** A clause that asks you to stay for a set time or pay an amount if you leave. See [Your first salary](docs/03-first-salary.md).
 - **Break-even.** The level of sales at which a business covers its costs and has made neither a profit nor a loss.
@@ -62,9 +62,10 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 ## F
 
 - **Family floater.** One health policy whose cover is shared by the whole family.
+- **Family pension.** A pension paid to the husband, wife or children after an employee or pensioner dies.
 - **FD (fixed deposit).** Money left with a bank for a set time at a set rate.
 - **Floating rate.** A loan rate that moves with an outside benchmark, such as the repo rate.
-- **F&O (futures and options).** Contracts that bet on where a share or index will go, with borrowed exposure. Most individuals who trade them lose money. See [Money traps](docs/21-money-traps.md).
+- **F&O (futures and options).** Contracts that bet on where a share or index will go, with borrowed exposure. Most individuals who trade them lose money. See [Money traps](docs/22-money-traps.md).
 - **Form 130.** The yearly certificate from an employer showing salary paid and tax deducted. It was called Form 16.
 - **Free-look period.** The 30 days after a new life or health policy arrives, in which you can return it for a refund, less small charges.
 - **FSSAI (Food Safety and Standards Authority of India).** The regulator that registers and licenses food businesses.
@@ -104,6 +105,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **Leave and licence.** An agreement, common in Maharashtra, that gives permission to live in a home without creating a right in the property.
 - **Leave encashment.** Pay for leave you did not take.
 - **Legal heir.** A person entitled by law to a share of what someone leaves when there is no will.
+- **Legal heir certificate.** A paper from the local revenue office, in many states, that lists a person's heirs.
 - **Letter of undertaking.** A yearly declaration that lets a business registered for GST export without charging it.
 - **Liquid fund.** A mutual fund that lends for very short periods and aims to stay steady. See [Emergency fund](docs/05-emergency-fund.md).
 - **LLP (limited liability partnership).** A business form that joins a partnership with limited liability for its partners.
@@ -120,13 +122,14 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **Minimum due.** The least you can pay on a card bill to stay in good standing. The unpaid part is charged interest, and new purchases are charged from the day you make them until the bill is cleared.
 - **Moratorium.** A period in which loan payments are paused. Interest usually keeps adding up.
 - **Mortality charge.** The cost of the life cover inside a ULIP.
+- **Mutation.** Changing the name in municipal or land records after a sale or a death. It does not by itself prove who owns the property.
 - **Mutual fund.** A pool of many people's money, invested by a fund house in shares, bonds or other assets.
 
 ## N
 
 - **NAV (net asset value).** The price of one unit of a mutual fund or ULIP, usually worked out each business day.
 - **No-claim bonus.** A reward for a year without a claim: a discount on the own-damage part of a motor premium or, in many health policies, more cover.
-- **Nominee.** The person an institution hands your money to if you die. Often they receive it on behalf of your legal heirs. See [Paperwork and safety](docs/20-paperwork-and-safety.md).
+- **Nominee.** The person an institution hands your money to if you die. Often they receive it on behalf of your legal heirs. See [Paperwork and safety](docs/21-paperwork-and-safety.md).
 - **NPS (National Pension System).** A retirement account that invests in shares and bonds, open from age 18 to 85.
 
 ## O
@@ -147,6 +150,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **Premium.** The price paid for an insurance policy.
 - **Prepayment.** Paying back a loan, or part of it, before it is due.
 - **Presumptive scheme.** A way for small businesses and listed professions to declare a set share of receipts as profit without keeping detailed books.
+- **Probate.** A court's confirmation that a will is genuine.
 - **Professional tax.** A small state tax on earning a living, at most ₹2,500 a year. Some states do not have it.
 
 ## R
@@ -154,6 +158,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **RBI (Reserve Bank of India).** The central bank. It regulates banks and most lenders and sets the repo rate.
 - **Rebate.** An amount taken off the tax itself. In the new regime it brings a resident's tax to nil on taxable income up to ₹12 lakh, but it does not cover income with its own rate, such as gains on shares.
 - **Regime, old and new.** The two sets of income tax rules you can choose between. The new one has lower rates and few deductions, and applies unless you choose the old one.
+- **Release deed.** A registered paper by which one co-owner, often an heir, gives up a share in a property to another.
 - **Rent Authority.** The office where rent agreements are reported, and which decides some rent disputes, in states with a law based on the Model Tenancy Act. Some states have a separate rent court for eviction.
 - **Repo rate.** The rate at which the Reserve Bank lends to banks for short periods. Many home loan rates follow it.
 - **RERA (Real Estate Regulatory Authority).** The state authority that registers housing projects and hears buyers' complaints. The name also refers to the law behind it.
@@ -175,6 +180,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **Standard deduction.** A fixed amount taken off salary before tax: ₹75,000 in the new regime and ₹50,000 in the old.
 - **Stridhan.** Property that belongs to a woman herself, such as gifts and jewellery given to her around her marriage.
 - **Sublet.** To rent out all or part of a home that you yourself rent.
+- **Succession certificate.** A court paper that lets heirs collect money, deposits and shares when there is no will. It does not cover land or a house. See [When a parent dies](docs/20-when-a-parent-dies.md).
 - **Sum assured.** The amount a life policy promises to pay on death. Health policies call their limit the sum insured.
 - **Super top-up.** A health policy that starts paying once the year's bills pass a set amount.
 - **Surcharge.** An extra tax on the income tax of people and firms with high incomes.
@@ -187,6 +193,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **TDS (tax deducted at source).** Tax taken off a payment, such as salary or deposit interest, before it reaches you.
 - **Term insurance.** Life cover that pays only if you die during the term. It has no savings part, which is why it costs little.
 - **Third-party cover.** Motor insurance, compulsory by law, that pays for injury or damage you cause to other people. See [Buying a car](docs/15-buying-a-car.md).
+- **Transmission.** Moving shares or fund units to a nominee or heir after the holder dies.
 
 ## U
 

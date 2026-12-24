@@ -29,9 +29,10 @@ A money guide for anyone in India who is setting up their financial life from ze
 | 17 | [Travel and foreign money](docs/17-travel-and-foreign-money.md) | The yearly limit on money sent abroad, tax collected at source, card markups and forex cards, cash limits, travel insurance |
 | 18 | [Starting a business](docs/18-starting-a-business.md) | Testing the idea, sole owner, LLP or company, registrations, GST and tax, funding, getting paid and closing |
 | 19 | [Life events](docs/19-life-events.md) | First job, marriage, a home, children, parents, job loss, a career break, separation, a windfall |
-| 20 | [Paperwork and safety](docs/20-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
-| 21 | [Money traps](docs/21-money-traps.md) | Trading futures and options, tip groups, crypto, insurance sold as investment, "guaranteed" schemes, risky platforms and borrowing traps |
-| 22 | [Yearly routine](docs/22-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
+| 20 | [When a parent dies](docs/20-when-a-parent-dies.md) | What to do first, claiming accounts, insurance and pensions, who inherits, the house, debts, tax and finding forgotten money |
+| 21 | [Paperwork and safety](docs/21-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
+| 22 | [Money traps](docs/22-money-traps.md) | Trading futures and options, tip groups, crypto, insurance sold as investment, "guaranteed" schemes, risky platforms and borrowing traps |
+| 23 | [Yearly routine](docs/23-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
 
 Supporting pages:
 
@@ -58,9 +59,9 @@ Supporting pages:
 - Look up any term or short form in the [glossary](GLOSSARY.md).
 - Read chapters 1 to 6 in order and act on them first. They are the base.
 - Chapters 7 to 11 are the long-term part. If you are starting after 35, read chapter 11 early. Answer the [self-interview](SELF-INTERVIEW.md) before deciding amounts.
-- Chapters 12 to 20 are reference for when you need them.
-- Chapter 21 is worth reading before any money decision that looks like a shortcut.
-- Chapter 22 is the page to come back to each year.
+- Chapters 12 to 21 are reference for when you need them.
+- Chapter 22 is worth reading before any money decision that looks like a shortcut.
+- Chapter 23 is the page to come back to each year.
 
 ## Licence
 

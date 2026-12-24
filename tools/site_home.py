@@ -19,8 +19,8 @@ STAGES: tuple[tuple[str, str, range], ...] = (
     ("Start here", "The base: habits, your salary, accounts and safety nets.", range(1, 7)),
     ("Grow it", "Investing for the long run, and the tax and retirement rules around it.", range(7, 12)),
     ("Big decisions", "Borrowing, renting, a home, a car, a degree, money abroad and a business.", range(12, 19)),
-    ("When life changes", "Events, paperwork and the traps worth knowing early.", range(19, 22)),
-    ("Every year", "The routine to come back to, and the workings behind the guide.", range(22, 23)),
+    ("When life changes", "Events, loss, paperwork and the traps worth knowing early.", range(19, 23)),
+    ("Every year", "The routine to come back to, and the workings behind the guide.", range(23, 24)),
 )
 
 EXTRA_CARDS: tuple[tuple[str, str, str, str], ...] = (

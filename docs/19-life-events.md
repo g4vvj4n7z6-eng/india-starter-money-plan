@@ -61,6 +61,7 @@ What changes in your money when life changes. Each event below lists what to loo
 - Find out what they have: savings, pension, insurance, property papers, nominees and a will.
 - The Senior Citizens' Savings Scheme pays 8.2% on their own savings (rate for October to December 2026), with interest paid out every quarter.
 - Under the old tax regime, the health premium you pay for parents has its own deduction.
+- When a parent dies, [this chapter](20-when-a-parent-dies.md) sets out what to do and in what order.
 - Money you give regularly to parents is part of your monthly spending. Size the emergency fund and term cover with it included.
 
 ## Losing a job or a slow period in business
@@ -130,7 +131,7 @@ This section covers the money side only. It is not legal advice, and the rules d
 - **Open a bank account in your own name** if you do not have one, and change passwords and PINs on your own accounts, phone and email.
 - **Joint loans stay joint.** A co-borrower remains liable for the whole loan until it is repaid or the lender agrees to release one borrower, and the loan appears on both credit reports. Deciding who keeps a jointly owned home and its loan is part of the settlement. See [Buying a home](14-buying-a-home.md).
 - **Joint accounts and cards.** Check what each of you can do alone on a joint bank account or demat account, and close or convert add-on cards.
-- **Change nominees, beneficiaries and the will.** They do not change on their own. See [Paperwork and safety](20-paperwork-and-safety.md).
+- **Change nominees, beneficiaries and the will.** They do not change on their own. See [Paperwork and safety](21-paperwork-and-safety.md).
 - **A life policy taken for a wife under the Married Women's Property Act** is held in trust for her and is not part of the husband's estate. The Act does not end the trust on divorce, and at least one insurer says the wife named in the policy still receives the payout after a divorce. Check with the insurer.
 - **Health cover.** If you are on a spouse's policy or a family floater, find out when that cover ends, and ask the insurer about moving to a policy of your own that keeps credit for waiting periods served.
 - **Tax.**
