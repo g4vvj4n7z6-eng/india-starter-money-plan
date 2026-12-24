@@ -263,6 +263,17 @@ def scene_business() -> str:
     return ground() + wall + door + window + awning + sign + plant(62, 222, 58) + coin_stack(346, 222, 6)
 
 
+def scene_glossary() -> str:
+    """An open book with a magnifying glass over one word."""
+    left = path("M200 92c-28-18-72-22-118-12v118c46-10 90-6 118 12z", "a-white")
+    right = path("M200 92c28-18 72-22 118-12v118c-46-10-90-6-118 12z", "a-white")
+    cover = path("M70 92h260v122H70z", "a-green") + path("M200 214c-12-8-26-12-40-14h80c-14 2-28 6-40 14z", "a-green2")
+    words = "".join(rect(100, 104 + i * 18, 78 if i % 2 else 60, 7, "a-soft2", 3) for i in range(5)) + "".join(rect(222, 104 + i * 18, 60 if i % 2 else 76, 7, "a-soft2", 3) for i in range(5))
+    lens = line("M286 180l34 34", "l-ink", 12) + circle(264, 156, 34, "a-sky") + circle(264, 156, 34, "a-ring") + rect(244, 150, 40, 11, "a-coral", 4)
+    bubbles = coin(108, 48, 15) + rect(150, 28, 62, 28, "a-coral", 10) + rect(162, 39, 38, 6, "a-white", 3) + rect(232, 40, 48, 24, "a-gold2", 9) + rect(242, 49, 28, 6, "a-white", 3)
+    return ground() + cover + left + right + words + lens + bubbles
+
+
 SCENES = {
     1: scene_basics, 2: scene_two_paths, 3: scene_salary, 4: scene_accounts, 5: scene_umbrella,
     6: scene_shield, 7: scene_growth, 8: scene_balance, 9: scene_tax, 10: scene_beach, 11: scene_later, 17: scene_business,
@@ -277,6 +288,11 @@ def scene(number: int) -> str:
     if draw is None:
         return ""
     return f'<svg class="sm-art" viewBox="0 0 {W} {H}" aria-hidden="true" focusable="false">{draw()}</svg>'
+
+
+def glossary_scene() -> str:
+    """Illustration for the glossary page."""
+    return f'<svg class="sm-art" viewBox="0 0 {W} {H}" aria-hidden="true" focusable="false">{scene_glossary()}</svg>'
 
 
 def hero_scene() -> str:

@@ -33,6 +33,7 @@ theme:
     - navigation.indexes
     - search.suggest
     - search.highlight
+    - content.tooltips
     - toc.follow
 
 extra:
@@ -44,6 +45,7 @@ extra_css:
 
 extra_javascript:
   - assets/folds.js
+  - assets/glossary.js
 
 markdown_extensions:
   - tables
@@ -80,6 +82,7 @@ nav:
     - 20-money-traps.md
     - 21-yearly-routine.md
   - Supporting pages:
+    - GLOSSARY.md
     - NUMBERS.md
     - SELF-INTERVIEW.md
     - SOURCES.md

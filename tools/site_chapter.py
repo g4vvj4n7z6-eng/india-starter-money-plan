@@ -11,6 +11,7 @@ import re
 
 import site_art
 import site_figures
+import site_glossary
 
 CHAPTER_FILE = re.compile(r"^(\d\d)-")
 BACK_LINK = "[Back to the guide](index.md)\n\n"
@@ -51,7 +52,20 @@ def timeline(text: str) -> str:
     return CALENDAR.sub(build, text, count=1)
 
 
-def chapter_page(name: str, text: str, total: int, numbers: str = "") -> str:
+def glossary_page(text: str) -> str:
+    """Add a row of letters to jump to, and room for the filter box."""
+    letters = re.findall(r"^## ([A-Z])$", text, re.M)
+    links = "".join(f'<a href="#{letter.lower()}">{letter}</a>' for letter in letters)
+    jump = f'<nav class="sm-letters" data-glossary aria-label="Jump to a letter">{links}</nav>\n\n'
+    banner = (
+        '---\ntitle: "Glossary"\n---\n\n<div class="sm-banner sm-tint-3" markdown>\n\n<div class="sm-banner__text" markdown>\n\n'
+        f'<p class="sm-eyebrow">{len(re.findall(r"^- [*][*]", text, re.M))} terms</p>\n\n# Glossary\n\n</div>\n\n'
+        f"{site_art.glossary_scene()}\n\n</div>"
+    )
+    return lift_leads(text).replace("## ", jump + "## ", 1).replace("# Glossary", banner, 1)
+
+
+def chapter_page(name: str, text: str, total: int, numbers: str = "", hints: dict[str, str] | None = None) -> str:
     """Lay out one chapter. Pages that are not chapters come back unchanged."""
     match = CHAPTER_FILE.match(name)
     if not match:
@@ -71,5 +85,6 @@ def chapter_page(name: str, text: str, total: int, numbers: str = "") -> str:
         f"# {title}\n\n</div>\n\n{site_art.scene(number)}\n\n</div>\n\n"
     )
     extras = "\n\n".join(p for p in (site_figures.facts_html(number), site_figures.chart_html(number)) if p)
+    body = site_glossary.add_hints(body, hints or {})
     intro, marker, rest = body.partition("\n## ")
     return front + banner + intro.strip() + "\n\n" + extras + "\n" + (f"\n## {rest}" if marker else "") + "\n"

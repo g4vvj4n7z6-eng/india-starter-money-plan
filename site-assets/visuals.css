@@ -153,3 +153,19 @@
 
 /* The search icon is white by default, for a coloured header. */
 .md-header .md-search__form .md-search__icon[for="__search"], .md-header .md-search__form .md-search__icon svg { color: var(--md-default-fg-color--light); fill: currentColor; }
+
+/* Glossary: hints on short forms, letters and the filter box. */
+.md-typeset abbr[title] { border-bottom: 1.5px dotted var(--md-primary-fg-color); text-decoration: none; cursor: help; }
+.md-typeset abbr:focus-visible { outline: 2px solid var(--sm-marigold); outline-offset: 2px; border-radius: 3px; }
+.md-typeset .sm-letters { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.9rem 0 0.4rem; }
+.md-typeset .sm-letters[hidden] { display: none; }
+.md-typeset .sm-letters a { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 10px; font-weight: 800; font-size: 0.78rem; background: var(--sm-soft); color: var(--md-primary-fg-color); text-decoration: none; }
+@media (hover: hover) and (pointer: fine) { .md-typeset .sm-letters a:hover { background: var(--sm-marigold); color: #24363b; } }
+.md-typeset .sm-filter { display: block; margin-top: 1.2rem; }
+.md-typeset .sm-filter input { width: 100%; padding: 0.75rem 1.1rem; border-radius: 999px; border: 1px solid var(--sm-border); background: var(--sm-surface); color: var(--md-default-fg-color); font: 400 0.82rem/1.3 var(--md-text-font-family); }
+.md-typeset .sm-filter input:focus { outline: 2px solid var(--sm-marigold); outline-offset: 1px; }
+.md-typeset .sm-filter__empty:empty { display: none; }
+.md-typeset h2[hidden], .md-typeset li[hidden] { display: none; }
+/* The hint bubble itself: dark, readable and a little larger than the default. */
+.md-tooltip2__inner.md-typeset { max-width: 19rem; padding: 0.6rem 0.8rem; border-radius: 12px; font: 400 0.76rem/1.5 var(--md-text-font-family); font-weight: 400; color: #f4f8f6; background: #24363b; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22); }
+[data-md-color-scheme="slate"] .md-tooltip2__inner.md-typeset { color: #16211d; background: #e6eeea; }

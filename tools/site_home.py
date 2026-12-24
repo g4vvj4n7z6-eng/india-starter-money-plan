@@ -24,6 +24,7 @@ STAGES: tuple[tuple[str, str, range], ...] = (
 )
 
 EXTRA_CARDS: tuple[tuple[str, str, str, str], ...] = (
+    ("GLOSSARY", "Glossary", "Every term and short form in plain English.", "book-alphabet"),
     ("NUMBERS", "The numbers", "Every worked figure, with the formulas.", "calculator-variant-outline"),
     ("SELF-INTERVIEW", "Self-interview", "The questions a wealth manager would ask you.", "account-question-outline"),
     ("SOURCES", "Sources", "Where every figure comes from.", "bookshelf"),

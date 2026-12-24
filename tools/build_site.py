@@ -19,11 +19,12 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import site_chapter  # noqa: E402
+import site_glossary  # noqa: E402
 import site_home  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "site_src"
-ROOT_PAGES = ["README.md", "NUMBERS.md", "SELF-INTERVIEW.md", "SOURCES.md"]
+ROOT_PAGES = ["README.md", "GLOSSARY.md", "NUMBERS.md", "SELF-INTERVIEW.md", "SOURCES.md"]
 ASSETS = ROOT / "site-assets"
 LICENCE_URL = "https://creativecommons.org/licenses/by/4.0/"
 LINK = re.compile(r"\]\(([^)\s#]*)(#[^)\s]*)?\)")
@@ -49,6 +50,7 @@ def rewrite_links(text: str) -> str:
 
 FILE_LABELS = {
     "[NUMBERS.md]": "[The numbers]",
+    "[GLOSSARY.md]": "[Glossary]",
     "[SOURCES.md]": "[Sources]",
     "[SELF-INTERVIEW.md]": "[Self-interview]",
 }
@@ -88,6 +90,7 @@ def main() -> int:
     OUT.mkdir()
     sources = [ROOT / p for p in ROOT_PAGES] + chapters
     numbers = (ROOT / "NUMBERS.md").read_text(encoding="utf-8")
+    hints = site_glossary.short_forms((ROOT / "GLOSSARY.md").read_text(encoding="utf-8"))
     for src in sources:
         if not src.is_file():
             print(f"Missing page: {src.name}", file=sys.stderr)
@@ -97,7 +100,9 @@ def main() -> int:
         if name == "index.md":
             text = site_home.build_home(text, material_icons())
         text = site_only_edits(name, rewrite_links(text))
-        text = site_chapter.chapter_page(name, text, len(chapters), numbers)
+        text = site_chapter.chapter_page(name, text, len(chapters), numbers, hints)
+        if name == "GLOSSARY.md":
+            text = site_chapter.glossary_page(text)
         if name == "NUMBERS.md":
             text = text.replace("\n\n", '\n\n<span data-foldable></span>\n\n', 1)
         (OUT / name).write_text(text, encoding="utf-8", newline="\n")

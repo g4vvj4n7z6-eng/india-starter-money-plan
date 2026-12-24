@@ -73,3 +73,19 @@ def test_calendar_table_becomes_timeline():
     table = "| When | What |\n|---|---|\n| 31 July | File the return |\n\nAfter."
     out = build_site.site_chapter.timeline(table)
     assert "sm-step__when\">31 July<" in out and "File the return" in out and "| When |" not in out
+
+
+def test_glossary_hints_mark_first_use_per_section_only():
+    glossary = build_site.site_glossary
+    hints = glossary.short_forms("- **CTC (cost to company).** All an employer spends. See [Pay](docs/03-first-salary.md).")
+    assert hints == {"CTC": "Cost to company. All an employer spends."}
+    out = glossary.add_hints("## CTC here\nCTC and CTC, [CTC](x.md).\n## Next\nCTC again", hints)
+    assert out.count("<abbr") == 2 and "## CTC here" in out and "[CTC](x.md)" in out
+
+
+def test_glossary_covers_short_forms_used_in_chapters():
+    root = build_site.ROOT
+    hints = build_site.site_glossary.short_forms((root / "GLOSSARY.md").read_text(encoding="utf-8"))
+    used = {"AIS", "CTC", "EMI", "EPF", "EPFO", "ESI", "FSSAI", "GST", "HRA", "HUID", "IPO", "IRDAI", "KYC", "LLP", "LRS",
+            "NPS", "PAN", "PMEGP", "PPF", "RERA", "SEBI", "TCS", "TDS", "UAN", "ULIP", "UPI", "F&O", "EDLI", "RBI", "OTP", "BIS"}
+    assert used - set(hints) == set()

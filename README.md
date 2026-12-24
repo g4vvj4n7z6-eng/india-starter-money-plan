@@ -34,6 +34,7 @@ A money guide for anyone in India who is setting up their financial life from ze
 
 Supporting pages:
 
+- [GLOSSARY.md](GLOSSARY.md): every term and short form in plain English.
 - [NUMBERS.md](NUMBERS.md): every worked figure, with the formulas.
 - [SELF-INTERVIEW.md](SELF-INTERVIEW.md): the questions a wealth manager asks a new client, for you to answer yourself.
 - [SOURCES.md](SOURCES.md): where the figures come from, and the official bodies to check.
@@ -53,6 +54,7 @@ Supporting pages:
 
 ## How to use it
 
+- Look up any term or short form in the [glossary](GLOSSARY.md).
 - Read chapters 1 to 6 in order and act on them first. They are the base.
 - Chapters 7 to 11 are the long-term part. If you are starting after 35, read chapter 11 early. Answer the [self-interview](SELF-INTERVIEW.md) before deciding amounts.
 - Chapters 12 to 19 are reference for when you need them.

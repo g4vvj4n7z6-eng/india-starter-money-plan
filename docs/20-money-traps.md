@@ -57,13 +57,13 @@ ULIPs, endowment, money-back and "guaranteed" plans are the most commonly sold t
 
 ## Borrowing traps
 
-- **Paying only the minimum due on a credit card.** One large bank charges 3.75% a month (45% a year) plus GST on most of its cards. Pay less than the total and interest runs on the whole balance from the date of each purchase, and new purchases carry interest too until the old balance is cleared. See [Credit and loans](12-credit-and-loans.md#credit-cards).
+- **Paying only the minimum due on a credit card.** One large bank charges 3.75% a month (45% a year) plus GST on most of its cards. Pay less than the total and the unpaid amount carries interest from the date of each purchase, and new purchases carry interest too until the old balance is cleared. See [Credit and loans](12-credit-and-loans.md#credit-cards).
 - **"No-cost" EMIs.** In 2013 the Reserve Bank warned that on zero-percent EMI offers, the interest is often hidden in a processing fee. In one large bank's current terms, the bank still charges interest and the seller gives a discount of the same amount. You still pay:
   - a processing fee of ₹99 to ₹699 plus GST, and
   - 18% GST on the interest part.
   - If you cancel, the fee is not refunded and the discount is taken back.
 - **Pay-later and instant loan apps.** The Reserve Bank's digital lending rules give you protections; use only apps that follow them:
-  - a Key Fact Statement before you sign, showing the yearly cost of the loan;
+  - a key facts statement before you sign, showing the yearly cost of the loan;
   - a cooling-off period of at least one day, in which you can exit by repaying the amount and interest for the days used, without penalty (a one-time processing fee shown upfront can be kept);
   - money paid into your own bank account, or straight to the seller for a purchase, never into the app's or an agent's account;
   - no automatic increase in your credit limit.
