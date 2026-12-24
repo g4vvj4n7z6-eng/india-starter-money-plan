@@ -46,6 +46,7 @@ extra_css:
 extra_javascript:
   - assets/folds.js
   - assets/glossary.js
+  - assets/hints.js
 
 markdown_extensions:
   - tables

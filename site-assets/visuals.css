@@ -169,3 +169,6 @@
 /* The hint bubble itself: dark, readable and a little larger than the default. */
 .md-tooltip2__inner.md-typeset { max-width: 19rem; padding: 0.6rem 0.8rem; border-radius: 12px; font: 400 0.76rem/1.5 var(--md-text-font-family); font-weight: 400; color: #f4f8f6; background: #24363b; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22); }
 [data-md-color-scheme="slate"] .md-tooltip2__inner.md-typeset { color: #16211d; background: #e6eeea; }
+.sm-hint { position: fixed; top: 0; left: 0; z-index: 10; box-sizing: border-box; padding: 0.6rem 0.8rem; border-radius: 12px; font: 400 0.76rem/1.5 var(--md-text-font-family); color: #f4f8f6; background: #24363b; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28); }
+.sm-hint[hidden] { display: none; }
+[data-md-color-scheme="slate"] .sm-hint { color: #16211d; background: #e6eeea; }
