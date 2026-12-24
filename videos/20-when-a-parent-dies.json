@@ -1,0 +1,29 @@
+{
+  "chapter": 20,
+  "title": "When a parent dies",
+  "scenes": [
+    {"kind": "open", "title": "There is no rush", "sub": "We are sorry for your loss", "say": "We are sorry for your loss. There is no rush. Only a few things need doing now, and the rest can wait.", "proof": ["We are sorry for your loss.", "only a few things need doing now", "The rest can wait."]},
+    {"kind": "talk", "who": "kabir", "name": "This is Kabir", "bubble": "I don't know where to begin.", "prop": "lamp", "say": "This is Kabir. His father has died. He and his mother, Meena, don't have to do this alone.", "proof": ["You do not have to do this alone."]},
+    {"kind": "big", "value": "14416", "label": "Tele-MANAS, free, day and night", "prop": "phone", "say": "If you need to talk to a person, you can call 14416. This government helpline is free, day and night.", "proof": ["Tele-MANAS, the government's mental health line, is free and open day and night on 14416"]},
+    {"kind": "steps", "title": "The first days", "say": "In the first days, the hospital or doctor gives a medical certificate of the cause of death. Then the death is registered, within 21 days.", "items": [
+      {"prop": "paper", "label": "Medical certificate", "at": "the hospital or doctor"},
+      {"prop": "calendar", "value": "Within 21 days", "label": "Register the death", "at": "the death is registered"}], "proof": ["Get the medical certificate of the cause of death from the hospital or doctor. Register the death, within 21 days."]},
+    {"kind": "list", "title": "The first few weeks", "prop": "flowers", "say": "Over the next few weeks, Kabir collects the death certificate and a few extra copies. He keeps the house, papers and phone safe. They look for a will when they feel ready.", "items": [
+      {"label": "Death certificate, copies", "at": "collects the death certificate"},
+      {"label": "House, papers, phone safe", "at": "keeps the house"},
+      {"label": "A will, when ready", "at": "look for a will"}], "proof": ["Collect the death certificate and a few extra copies. Keep the house, papers and phone safe. Look for a will when you feel ready"]},
+    {"kind": "guard", "title": "The parent who is left", "prop": "meena", "label": "Meena comes first", "say": "Before anyone divides anything, Kabir thinks of Meena. He adds up her pension, interest and rent against her costs. He also asks the insurer how her health cover can carry on.", "items": [
+      {"prop": "envelope", "label": "Family pension", "at": "her pension"},
+      {"prop": "house", "label": "Interest and rent", "at": "interest and rent"},
+      {"prop": "hospital", "label": "Her health cover", "at": "her health cover"}], "proof": ["Add up the family pension, interest and rent against monthly costs, before anyone divides anything.", "If they were on the other's policy, ask the insurer at once how to carry it on."]},
+    {"kind": "flow", "title": "If money is needed at home", "say": "If money is needed at home, they start with life insurance and bank accounts that have a nominee. A nominee is the person the bank or insurer pays, often on behalf of the heirs.", "items": [
+      {"prop": "paper", "label": "Life insurance", "at": "life insurance"},
+      {"prop": "bank", "label": "Accounts with a nominee", "at": "bank accounts"},
+      {"prop": "envelope", "label": "Paid to the nominee", "at": "the person the bank"}], "proof": ["If money is needed at home, start with life insurance and with bank accounts that have a nominee", "A nominee is the person the institution pays. A nominee is often only holding the money for the heirs"]},
+    {"kind": "versus", "say": "It is safer not to use his bank card or UPI, even for household costs. Kabir tells the bank and claims the money instead.", "items": [
+      {"prop": "card", "label": "Leave his card and UPI", "sub": "Even for household costs", "at": "not to use his bank card"},
+      {"prop": "bank", "label": "Tell the bank", "sub": "And claim the money instead", "at": "Kabir tells the bank"}], "proof": ["It is safer not to use their ATM card or UPI, even for household costs. Tell the bank and claim the money instead, so nobody questions it later."]},
+    {"kind": "talk", "who": "meena", "bubble": "We will decide later.", "prop": "house", "say": "And the house? There is no hurry to sell, sign or invest. It is fine to say, we will decide later.", "at": "we will decide later", "proof": ["There is no hurry to sell, sign or invest.", "It is fine to say, \"We will decide later.\""]},
+    {"kind": "close", "title": "That is enough for now", "sub": "The full chapter is on this page", "cast": ["meena", "kabir", "asha"], "say": "That is all you need for now. This page will still be here when you are ready. Be gentle with yourself, and let someone share the load.", "proof": ["That is all you need for now.", "Share the list with someone."]}
+  ]
+}

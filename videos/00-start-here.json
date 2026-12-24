@@ -1,0 +1,31 @@
+{
+  "chapter": 0,
+  "title": "Start here",
+  "scenes": [
+    {"kind": "open", "title": "Is it too late to start?", "sub": "A money guide for India, for any age", "say": "Is it ever too late to get your money in order? It isn't, and this guide is for any age.", "proof": ["It is not too late."]},
+    {"kind": "talk", "who": "joseph", "name": "Meet Joseph", "bubble": "I'm 52. Where do I even begin?", "say": "This is Joseph. He is 52, and he has never had a money plan. He feels he has missed the bus.", "prop": "bus"},
+    {"kind": "versus", "say": "His niece Asha has just had her first salary. The rules are the same for both of them. What changes with age is the order, the sums and a few schemes.", "items": [
+      {"prop": "asha", "label": "Asha, just starting", "sub": "Time is on her side", "at": "His niece Asha"},
+      {"prop": "joseph", "label": "Joseph, starting later", "sub": "Has his own chapter, number 11", "at": "What changes with age"}], "proof": ["The rules in this guide are the same at every age. What changes is the order, the sums and a few schemes that only open up later."]},
+    {"kind": "steps", "title": "Begin with the base", "say": "But the base comes first for both. They track one month of spending. They save first, on the day income arrives. And they clear card debt, which can cost 45% a year or more.", "items": [
+      {"prop": "magnifier", "label": "Track one month", "at": "track one month"},
+      {"prop": "jar", "label": "Save first", "at": "save first"},
+      {"prop": "card", "label": "Clear card debt", "at": "clear card debt"}], "proof": ["Track one full month of spending before changing anything", "Move the saving out of the spending account on the day income arrives", "A credit card balance at a large issuer costs up to 45% a year"]},
+    {"kind": "guard", "title": "Then a safety net", "prop": "umbrella", "label": "Ready before any investing", "say": "Next comes a safety net. An emergency fund, usually 3 to 6 months of spending. Then health insurance, and term insurance if anyone depends on their income.", "items": [
+      {"prop": "jar", "label": "Emergency fund", "at": "An emergency fund"},
+      {"prop": "hospital", "label": "Health insurance", "at": "health insurance"},
+      {"prop": "heart", "label": "Term insurance, if needed", "at": "term insurance"}], "proof": ["The usual size is 3 to 6 months of spending", "It is built before any investing", "Apply for health insurance, and term insurance if anyone depends on your income"]},
+    {"kind": "flow", "title": "Only then, invest", "say": "Only then comes investing. Each one first works out how much risk they can take. This is money for later years, and what to buy stays their own choice.", "items": [
+      {"prop": "umbrella", "label": "Safety net ready", "at": "Only then"},
+      {"prop": "scales", "label": "Know your risk", "at": "how much risk"},
+      {"prop": "tree", "label": "Invest for later years", "at": "money for later years"}], "proof": ["Your risk profile decides the part of this guide that is left open", "Open, and yours to decide:", "Then invest for later years,"]},
+    {"kind": "list", "title": "Open these when you need them", "prop": "joseph", "say": "Many other chapters can wait until life asks for them. Renting or buying a home, a car, a course, a business, or a trip abroad.", "items": [
+      {"label": "Renting or buying a home", "at": "Renting or buying"},
+      {"label": "Buying a car", "at": "a car"},
+      {"label": "Higher studies", "at": "a course"},
+      {"label": "Starting a business", "at": "a business"},
+      {"label": "Travel abroad", "at": "a trip abroad"}]},
+    {"kind": "talk", "who": "asha", "bubble": "It looks like a shortcut. Is it?", "prop": "trap", "say": "And if someone offers either of them a shortcut? They read the money traps chapter first. A lot of lost money goes to things that look like shortcuts.", "proof": ["A lot of the money people lose is not lost to bad luck. It goes to a handful of products and pitches that look like shortcuts."]},
+    {"kind": "close", "title": "Open chapter 1 today", "sub": "All 23 chapters are on this page", "cast": ["meena", "joseph", "asha"], "say": "Joseph hasn't missed the bus after all. He opens chapter 1 and writes down what he spent today. You can do the same."}
+  ]
+}

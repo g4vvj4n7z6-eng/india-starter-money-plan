@@ -1,0 +1,26 @@
+{
+  "chapter": 14,
+  "title": "Buying a home",
+  "scenes": [
+    {"kind": "open", "title": "A year of instalments. Where did they go?", "say": "Farah has paid her home loan for a year. The loan is only about ₹96,000 smaller. So where did her money go?", "proof": ["only about ₹96,000 of the loan itself"]},
+    {"kind": "talk", "who": "farah", "name": "Meet Farah", "bubble": "I've saved the 20% down payment. I'm ready!", "prop": "key", "say": "Let's go back to the day she found the flat. It's ready to move into, and costs ₹60 lakh.", "proof": ["For a ₹60 lakh home with an 80% loan", "20% of the price"]},
+    {"kind": "big", "title": "Her own money, not the loan", "value": "₹16.5 lakh", "label": "is needed, not only ₹12,00,000", "sub": "Stamp duty and registration taken at 7%", "prop": "piggy", "say": "She needs about ₹16.5 lakh of her own, not just the down payment. Stamp duty, registration and the loan fee make up the rest.", "proof": ["| Down payment | ₹12,00,000 |", "Taken at 7%", "| Your own money, ready home | about ₹16.5 lakh |"]},
+    {"kind": "versus", "say": "Renting a home like this costs about ₹15,000 to ₹22,500 a month. Her instalment would be about ₹41,700. Buying isn't right for everyone, but Farah plans to stay for years.", "items": [
+      {"prop": "key", "label": "Rent it", "value": "₹15,000–₹22,500", "sub": "A month, in a large city", "at": "Renting a home"},
+      {"prop": "house", "label": "Buy it", "value": "₹41,700", "sub": "A month, on a ₹48 lakh loan", "at": "Her instalment"}], "proof": ["On a ₹60 lakh home, rent is about ₹15,000 to ₹22,500 a month, against an instalment of about ₹41,700 on a ₹48 lakh loan", "Neither is right for everyone", "You expect to stay in the city for several years"]},
+    {"kind": "guard", "title": "Before she pays", "prop": "scales", "label": "Her own lawyer", "say": "Before paying, she asks her own lawyer. Who owned it before? Is there an old loan on it? Is the completion certificate there? The bank's check protects the bank, not her.", "items": [
+      {"prop": "paper", "label": "Unclear ownership", "at": "Who owned it"},
+      {"prop": "bank", "label": "An old loan", "at": "an old loan"},
+      {"prop": "warning", "label": "A missing certificate", "at": "completion certificate"}], "proof": ["A lawyer traces ownership back through earlier sale deeds", "showing there is no existing loan or claim on the property", "the occupancy or completion certificate", "is done to protect the lender. It does not replace yours"]},
+    {"kind": "myth", "wrong": "I signed the agreement for sale, so it's mine", "right": "Only a registered sale deed makes you the owner", "prop": "signed", "at": "Only a registered", "say": "Signing the agreement for sale doesn't make her the owner. Only a registered sale deed does that.", "proof": ["A sale of a home is valid only through a registered sale deed. An agreement for sale alone does not make you the owner"]},
+    {"kind": "big", "title": "Back to that first year", "value": "₹4.04 lakh", "label": "went on interest in the first year", "sub": "₹48 lakh at 8.5% over 20 years", "prop": "calculator", "say": "About ₹4.04 lakh went on interest in that first year. In the early years, most of each instalment is interest.", "proof": ["the first year's instalments pay about ₹4.04 lakh of interest", "A ₹48 lakh loan at 8.5% over 20 years", "In the early years most of each instalment is interest"]},
+    {"kind": "bars", "title": "Interest on ₹50 lakh at 8.5%", "say": "A longer loan has a smaller instalment, but costs far more. Take ₹50 lakh at 8.5%. Over 20 years, the interest is ₹54.1 lakh. Over 30 years, it's ₹88.4 lakh.", "items": [
+      {"label": "Over 20 years", "value": "₹54.1 lakh", "size": 54.1, "at": "Over 20 years"},
+      {"label": "Over 30 years", "value": "₹88.4 lakh", "size": 88.4, "strong": true, "at": "Over 30 years"}], "proof": ["For ₹50 lakh at 8.5%", "| 20 years | ₹43,391 | ₹54.1 lakh |", "| 30 years | ₹38,446 | ₹88.4 lakh |"]},
+    {"kind": "flow", "title": "One extra instalment a year, on ₹50 lakh at 8.5%", "say": "Farah's rate is floating, so she can pay extra with no charge. On ₹50 lakh over 20 years, one extra instalment a year ends the loan in under 17 years. That saves about ₹10 lakh of interest.", "items": [
+      {"prop": "coins_small", "label": "One extra a year", "at": "one extra instalment"},
+      {"prop": "calendar", "label": "Ends sooner", "value": "Under 17 years", "at": "in under 17"},
+      {"prop": "jar", "label": "Interest saved", "value": "About ₹10 lakh", "at": "That saves"}], "proof": ["A floating-rate home loan taken by an individual can be prepaid in part or in full at any time, with no charge", "On ₹50 lakh at 8.5% over 20 years", "one extra instalment a year ends the loan in under 17 years and saves about ₹10 lakh of interest"]},
+    {"kind": "close", "title": "List every cost, not just the price", "sub": "The full chapter is on this page", "say": "Dreaming of a home? Today, list every cost, not just the price. Then check that your emergency fund stays full."}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "chapter": 17,
+  "title": "Travel and foreign money",
+  "scenes": [
+    {"kind": "open", "title": "“Shall I charge you in rupees?”", "say": "You're in a shop, far from home. The assistant offers to charge your card in rupees. Should you say yes?"},
+    {"kind": "talk", "who": "joseph", "name": "Meet Joseph", "bubble": "My first trip abroad, at last!", "prop": "suitcase", "say": "Joseph will face that question soon. He has just retired, and is planning his first trip abroad."},
+    {"kind": "big", "title": "Tax on a tour package", "value": "₹6,000", "label": "collected on a ₹3,00,000 package", "prop": "plane", "say": "He buys a tour package for ₹3,00,000 from a seller in India. The seller also collects 2% as tax, or ₹6,000.", "proof": ["| A ₹3,00,000 overseas tour package bought in India, at 2% from the first rupee | ₹6,000 |"]},
+    {"kind": "myth", "prop": "bill", "wrong": "So that money is gone", "right": "It counts as tax already paid", "at": "It counts as tax", "say": "Joseph thinks that money is gone. It counts as tax he has already paid, though. It's set against his tax, or refunded, when he files his return.", "proof": ["It is not an extra tax. It counts as tax you have already paid", "is set against your tax, or refunded, when you file your return"]},
+    {"kind": "flow", "title": "Wake the card up, then rest it", "say": "Bank cards are issued for use in India only. So he switches on international use before he flies, and off once he's home.", "items": [
+      {"prop": "phone", "label": "Switch it on", "at": "switches on"},
+      {"prop": "plane", "label": "Take the trip", "at": "before he flies"},
+      {"prop": "lock", "label": "Switch it off", "at": "off once"}], "proof": ["Switch on international use only when you need it.", "cards are issued for use in India only", "the bank must let you switch each one off or set a limit at any time"]},
+    {"kind": "bars", "title": "Extra cost on ₹1,00,000 spent abroad", "say": "On ₹1,00,000 spent abroad, a standard credit card at a large bank adds ₹4,130. A card with a 2% markup adds ₹2,360, and some add nothing.", "items": [
+      {"label": "Standard card, 3.5% + GST", "value": "₹4,130", "size": 4130, "strong": true, "at": "a standard credit card"},
+      {"label": "A card with 2% + GST", "value": "₹2,360", "size": 2360, "at": "A card with a 2%"},
+      {"label": "A card with no markup", "value": "Nothing", "size": 0, "at": "some add nothing"}], "proof": ["Card markup on ₹1,00,000 spent abroad.", "| 3.5% (standard cards) | ₹3,500 | ₹630 | ₹4,130, or 4.13% |", "| 2% | ₹2,000 | ₹360 | ₹2,360, or 2.36% |", "some travel and premium cards charge 2%, 1.99% or nothing"]},
+    {"kind": "versus", "say": "He carries two ways to pay, in case one card is lost. One is his credit card. The other is a forex card, its rate fixed when he loads it.", "items": [
+      {"prop": "card", "label": "Credit card", "sub": "International use switched on", "at": "his credit card"},
+      {"prop": "globe", "label": "Forex card", "sub": "Rate fixed on loading day", "at": "a forex card"}], "proof": ["Carry two ways to pay,", "The rate is fixed when you load it"]},
+    {"kind": "guard", "prop": "umbrella", "label": "Travel insurance", "at": "travel insurance", "say": "Travel insurance can cover treatment abroad, lost baggage and a cancelled trip. It usually leaves out illnesses he already has, so he reads the exclusions first.", "items": [
+      {"prop": "hospital", "label": "Treatment abroad", "at": "treatment abroad"},
+      {"prop": "suitcase", "label": "Lost baggage", "at": "lost baggage"},
+      {"prop": "calendar", "label": "A cancelled trip", "at": "a cancelled trip"}], "proof": ["medical treatment abroad, bringing a body home after a death, lost baggage and passport, trip cancellation and personal liability", "What it usually leaves out: existing illnesses", "Read the exclusions before you buy."]},
+    {"kind": "talk", "who": "joseph", "bubble": "Local currency, please.", "prop": "shop", "at": "asks for local currency", "say": "Now, in that shop, he asks for local currency. In rupees, the merchant would pick the exchange rate and add its own fees.", "proof": ["Always pay in the local currency.", "the merchant picks the exchange rate and adds its own fees"]},
+    {"kind": "big", "title": "Home again? Clear the card", "value": "3.75%", "label": "a month, about, at one large bank", "prop": "card", "say": "Back home, he pays the card bill in full. At one large bank, an unpaid bill costs about 3.75% a month.", "proof": ["interest of about 3.75% a month at one large bank soon costs more than any markup"]},
+    {"kind": "close", "title": "Find out what your card charges abroad", "sub": "The full chapter is on this page", "cast": ["farah", "joseph", "arjun"], "say": "Is there a trip in your future? Today, find out what your own card charges abroad."}
+  ]
+}

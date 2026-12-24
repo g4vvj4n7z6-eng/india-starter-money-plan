@@ -1,0 +1,33 @@
+{
+  "chapter": 15,
+  "title": "Buying a car",
+  "scenes": [
+    {"kind": "open", "title": "What does one kilometre really cost?", "say": "Every kilometre in Joseph's new car will cost him about ₹19 even before servicing. And most of that isn't fuel.", "proof": ["or ₹19 for every kilometre driven", "Insurance renewals, servicing, tyres, parking and tolls come on top"]},
+    {"kind": "talk", "who": "joseph", "name": "Meet Joseph", "bubble": "I can manage the instalment. So I can afford it?", "prop": "car", "say": "This is Joseph. He's looking only at the monthly instalment."},
+    {"kind": "flow", "title": "From showroom to road", "say": "The price on the board isn't what he'll pay. Road tax, registration and insurance are added. That makes the on-road price, and his is ₹10 lakh.", "items": [
+      {"prop": "shop", "label": "Showroom price", "at": "price on the board"},
+      {"prop": "bill", "label": "Tax, fees, insurance", "at": "Road tax"},
+      {"prop": "car", "label": "On-road price", "value": "₹10 lakh", "at": "the on-road price"}], "proof": ["The showroom quotes an ex-showroom price. What you pay is the on-road price", "Take a car with an on-road price of ₹10 lakh"]},
+    {"kind": "bars", "title": "One year later, borrowing at 9.5%", "say": "He could borrow the full price over seven years. After a year he'd owe ₹8.94 lakh, on a car worth about ₹7.90 lakh. With 20% down and a five-year loan, he'd owe ₹6.69 lakh.", "items": [
+      {"label": "Owed, nothing down", "value": "₹8.94 lakh", "size": 8.94, "strong": true, "at": "he'd owe ₹8.94 lakh"},
+      {"label": "What the car is worth", "value": "₹7.90 lakh", "size": 7.9, "at": "on a car worth"},
+      {"label": "Owed, with 20% down", "value": "₹6.69 lakh", "size": 6.69, "at": "he'd owe ₹6.69 lakh"}], "proof": ["| 1 year | ₹7.90 lakh | ₹8.94 lakh | ₹6.69 lakh |", "Balance, full price borrowed over 7 years", "Balance, 20% down and 5 years", "Loans at 9.5%"]},
+    {"kind": "steps", "title": "A common yardstick", "say": "Here's a common yardstick. Put down at least 20%. Borrow for no more than four years. Keep car costs within 10% of monthly income. It's only a guide.", "items": [
+      {"prop": "coins", "value": "20% or more", "label": "Paid up front", "at": "at least 20%"},
+      {"prop": "calendar", "value": "4 years or less", "label": "Length of the loan", "at": "no more than four"},
+      {"prop": "scales", "value": "Within 10%", "label": "Of monthly income", "at": "within 10%"}], "proof": ["put down at least 20%, borrow for no more than four years, and keep car costs within 10% of monthly income", "It is a guide, not a rule"]},
+    {"kind": "versus", "say": "Third-party insurance is compulsory, and pays for harm he causes to others. Cover for damage to his own car is optional. He can buy from any insurer, not just the dealer.", "items": [
+      {"prop": "shield", "label": "Third-party cover", "value": "Compulsory", "sub": "For harm to other people", "at": "Third-party insurance"},
+      {"prop": "car", "label": "Own-damage cover", "value": "Optional", "sub": "For damage to his own car", "at": "Cover for damage"}], "proof": ["Third-party cover is compulsory. It pays for injury or damage you cause to other people", "Own-damage cover is optional", "You do not have to buy insurance from the dealer"]},
+    {"kind": "big", "title": "The cost that sends no bill", "value": "41%", "label": "average loss in value after five years", "sub": "From a 2026 study of resale deals", "prop": "chart_down", "say": "A new car loses 41% of its on-road price in five years, on average. That's the largest cost of owning it, and no bill ever comes for it.", "proof": ["a new car loses on average 21% of its on-road price after one year, 33% after three and 41% after five", "Loss in value is the largest cost"]},
+    {"kind": "split", "title": "Five years with the car: ₹9.68 lakh", "say": "So Joseph adds up five years, driving 10,000 kilometres a year. Lost value, loan interest and fuel come to ₹9.68 lakh. Servicing and insurance renewals are extra.", "items": [
+      {"prop": "chart_down", "size": 4.1, "value": "₹4.10 lakh", "label": "Lost value", "strong": true, "at": "Lost value"},
+      {"prop": "bank", "size": 2.08, "value": "₹2.08 lakh", "label": "Loan interest", "at": "loan interest"},
+      {"prop": "car", "size": 3.5, "value": "₹3.50 lakh", "label": "Fuel", "at": "fuel come"}], "proof": ["| Loss in value, after selling at the study's average | ₹4.10 lakh |", "| Loan interest | ₹2.08 lakh |", "| Fuel | ₹3.50 lakh |", "| Total | ₹9.68 lakh |", "driven 10,000 km a year", "Insurance renewals, servicing, tyres, parking and tolls come on top"]},
+    {"kind": "guard", "title": "Thinking of a used car?", "prop": "magnifier", "label": "The government's record", "say": "He looks at used cars too. Their steepest fall is over, but their loans cost more. He checks the government's record for the owner, old loans and unpaid fines.", "items": [
+      {"prop": "paper", "label": "A different owner", "at": "for the owner"},
+      {"prop": "bank", "label": "A loan still on it", "at": "old loans"},
+      {"prop": "bill", "label": "Unpaid traffic fines", "at": "unpaid fines"}], "proof": ["A used car has already taken the steepest fall", "Used car loans cost more", "the registered owner, any loan still recorded against it, and unpaid traffic fines"]},
+    {"kind": "close", "title": "Add up the real cost of your car", "sub": "The full chapter is on this page", "say": "Add up your car's real cost today. Count lost value, interest and fuel, not only the instalment."}
+  ]
+}

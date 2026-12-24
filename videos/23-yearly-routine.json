@@ -1,0 +1,29 @@
+{
+  "chapter": 23,
+  "title": "Yearly routine",
+  "scenes": [
+    {"kind": "open", "title": "Just a few dates a year", "say": "What if looking after your money took only a few dates a year? Once everything is set up, that's really all it needs.", "proof": ["Once everything is set up, the whole system needs a few fixed dates a year."]},
+    {"kind": "talk", "who": "asha", "name": "Asha, one year on", "bubble": "Just tell me which days matter.", "prop": "calendar", "say": "Asha did the hard part last year. Her accounts are open, and her insurance is in place. Now she has a life to live."},
+    {"kind": "date", "month": "April", "day": "5", "label": "PPF money in", "prop": "jar", "sub": "Tell your employer your tax regime too", "sub_at": "tells her employer", "say": "Her PPF money goes in by 5 April, so it earns interest for April too. Early in April, she also tells her employer which tax regime to use.", "at": "by 5 April", "proof": ["Tell your employer which tax regime to use for the year.", "PPF deposit. Money in by the 5th earns interest for April."]},
+    {"kind": "flow", "title": "June and July: compare", "say": "In June, her employer's tax certificate is due, called Form 130. She compares it with her Annual Information Statement. That's the tax department's own list of her income. Do the two agree?", "items": [
+      {"prop": "paper", "label": "Form 130", "at": "tax certificate"},
+      {"prop": "magnifier", "label": "Annual statement", "at": "She compares it"},
+      {"prop": "scales", "label": "Do they agree?", "at": "Do the two agree"}], "proof": ["Form 130, the tax certificate, is due from each employer that deducted tax.", "Check the Annual Information Statement (Form 168) against Form 130"]},
+    {"kind": "date", "month": "July", "day": "31", "label": "Tax return filed", "prop": "laptop", "sub": "For most salaried people", "sub_at": "most salaried people", "say": "Then she files her return by 31 July. That's the date for most salaried people.", "at": "by 31 July", "proof": ["Income tax return for most salaried people (31 August for a business or professional return without audit)"]},
+    {"kind": "guard", "title": "Once a year, a check-up", "prop": "magnifier", "label": "One quiet afternoon", "say": "One quiet afternoon, she looks at her free credit reports and her provident fund passbook. She checks her nominees too. If her spending has gone up, she tops up the emergency fund.", "items": [
+      {"prop": "paper", "label": "Credit reports", "at": "credit reports"},
+      {"prop": "books", "label": "Provident fund passbook", "at": "provident fund passbook"},
+      {"prop": "heart", "label": "Nominees", "at": "her nominees"},
+      {"prop": "jar", "label": "Emergency fund", "at": "tops up"}], "proof": ["Download the free credit report from each of the four bureaus. Check the provident fund passbook. Check nominees", "top up the emergency fund if spending has gone up"]},
+    {"kind": "big", "title": "By 31 March", "value": "₹1.25 lakh", "label": "of long-term share gains, tax-free each year", "prop": "chart_up", "sub": "Unused, it doesn't carry forward", "sub_at": "doesn't carry forward", "say": "By 31 March, she looks at the year's gains and losses. Up to ₹1.25 lakh of long-term gains on shares and equity funds is tax-free. What she doesn't use doesn't carry forward.", "proof": ["Review the year's gains and losses (the ₹1.25 lakh of tax-free long-term equity gains does not carry forward)"]},
+    {"kind": "grow", "title": "When pay rises, saving rises", "say": "And each time her pay goes up, her saving goes up with it. The plan grows as she does.", "items": [
+      {"label": "Last year", "value": "A start", "size": 35, "at": "each time her pay"},
+      {"label": "This year", "value": "A bit more", "size": 65, "at": "her saving goes up"},
+      {"label": "Next year", "value": "More again", "size": 100, "at": "grows as she does"}], "proof": ["Saving amount raised in line with income"]},
+    {"kind": "steps", "title": "When life changes, look again", "say": "Some things don't wait for a date. A new job, a marriage or a child means it's time to look again.", "items": [
+      {"prop": "suitcase", "label": "A new job", "at": "A new job"},
+      {"prop": "flowers", "label": "A marriage", "at": "a marriage"},
+      {"prop": "pram", "label": "A child", "at": "a child"}], "proof": ["Job, marriage, a child, a move abroad"]},
+    {"kind": "close", "title": "Put one date in your phone", "sub": "The full chapter is on this page", "cast": ["kabir", "asha", "joseph"], "say": "Asha puts her phone away and goes to meet her friends. Pick the next date that matters to you, and set a reminder today."}
+  ]
+}

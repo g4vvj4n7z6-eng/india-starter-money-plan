@@ -1,0 +1,29 @@
+{
+  "chapter": 1,
+  "title": "Money basics",
+  "scenes": [
+    {"kind": "open", "title": "Where does your money go?", "say": "Payday feels great. So why is there nothing left by the twenty-fifth?"},
+    {"kind": "talk", "who": "asha", "name": "Meet Asha", "bubble": "I earn ₹50,000. Where did it go?", "say": "This is Asha. She brings home ₹50,000 a month. She has no idea where it goes.", "proof": ["| ₹50,000 | ₹25,000 | ₹15,000 | ₹10,000 |"]},
+    {"kind": "steps", "title": "Track one month first", "say": "So she tracks one full month. She lists what she must pay. She lists what she chooses to pay. Then she sees what is left.", "items": [
+      {"prop": "bill", "label": "Must pay", "at": "what she must pay"},
+      {"prop": "food", "label": "Choose to pay", "at": "what she chooses"},
+      {"prop": "coins_small", "label": "What is left", "at": "what is left"}], "proof": ["Track one full month of spending", "things you must pay, things you choose to pay, and what is left"]},
+    {"kind": "split", "title": "A common place to start", "say": "A common split is 50% for needs, 30% for wants, and 20% saved. It is a starting point, not a law.", "items": [
+      {"prop": "house", "size": 50, "value": "₹25,000", "label": "Needs", "at": "50%"},
+      {"prop": "beach", "size": 30, "value": "₹15,000", "label": "Wants", "at": "30%"},
+      {"prop": "jar", "size": 20, "value": "₹10,000", "label": "Saving", "at": "20%", "strong": true}], "proof": ["50% needs, 30% wants and 20% saving", "| ₹50,000 | ₹25,000 | ₹15,000 | ₹10,000 |"]},
+    {"kind": "flow", "title": "Save first, then spend", "say": "The trick is the order. On the day her pay arrives, the saving moves out. What stays behind is hers to spend.", "items": [
+      {"prop": "envelope", "label": "Pay arrives", "at": "her pay arrives"},
+      {"prop": "jar", "label": "Saving moves out", "at": "the saving moves"},
+      {"prop": "food", "label": "Spend the rest", "at": "hers to spend"}], "proof": ["Move the saving out of the spending account on the day income arrives"]},
+    {"kind": "big", "title": "Clear the card first", "value": "45%", "label": "a year or more, on an unpaid card balance", "prop": "card", "say": "Now her credit card. An unpaid balance can cost 45% a year, and some cards charge more. So she clears it before she invests. No investment in this guide earns that.", "proof": ["costs up to 45% a year, and some cards charge more", "No investment in this guide earns that"]},
+    {"kind": "steps", "title": "Give every goal a date", "say": "Then every goal gets a date. Within three years, keep it safe in the bank. Three to seven years, use a mix. Longer than that, shares can be part of it.", "items": [
+      {"prop": "bank", "value": "Under 3 years", "label": "Bank deposits", "at": "Within three years"},
+      {"prop": "scales", "value": "3 to 7 years", "label": "A mix", "at": "Three to seven"},
+      {"prop": "tree", "value": "Over 7 years", "label": "Includes shares", "at": "Longer than"}], "proof": ["Bank deposits and liquid funds", "Long-term investments, including equity"]},
+    {"kind": "versus", "say": "And one more thing. Early on, your savings are small. A new skill or a better job can add more than small savings can earn.", "items": [
+      {"prop": "coins_small", "label": "A small portfolio", "at": "your savings are small"},
+      {"prop": "cap", "label": "A skill that raises pay", "at": "A new skill", "mark": "tick"}], "proof": ["A skill, a qualification or a better job can raise income a good deal, and a small portfolio cannot match that"]},
+    {"kind": "close", "title": "This month, just track it", "sub": "The full chapter is on this page", "say": "So start small. This month, just write down where it goes. Everything else in this guide builds on that."}
+  ]
+}

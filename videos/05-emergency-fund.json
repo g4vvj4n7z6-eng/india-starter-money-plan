@@ -1,0 +1,31 @@
+{
+  "chapter": 5,
+  "title": "Emergency fund",
+  "scenes": [
+    {"kind": "open", "title": "2 am. Water through the roof.", "say": "It's 2 in the morning, and rain is coming through the ceiling. Who pays for this one?"},
+    {"kind": "talk", "who": "joseph", "name": "Meet Joseph", "bubble": "The roof can't wait. But my savings can't move.", "prop": "house", "say": "Joseph is 61 and runs a small shop. He has saved for years, but almost none of it can be used tonight."},
+    {"kind": "guard", "title": "Good savings, wrong job", "prop": "lock", "label": "Hard to use today", "say": "His PPF is locked. His shares could be down today. His gold would sell at a discount. So he borrows for the roof.", "at": "So he borrows", "items": [
+      {"prop": "jar", "label": "PPF is locked", "at": "PPF is locked"},
+      {"prop": "chart_down", "label": "Shares may be down", "at": "shares could be down"},
+      {"prop": "gold", "label": "Gold sells for less", "at": "gold would sell"}], "proof": ["PPF is locked, shares and equity funds can be down on the day you need them, and metal sells at a discount"]},
+    {"kind": "grow", "title": "How big should it be?", "say": "The usual size of an emergency fund is 3 to 6 months of spending. Joseph spends ₹30,000 a month, so that's ₹90,000 to ₹1,80,000. With an uneven income, people often hold more.", "items": [
+      {"label": "3 months", "value": "₹90,000", "size": 90000, "at": "₹90,000"},
+      {"label": "6 months", "value": "₹1,80,000", "size": 180000, "at": "₹1,80,000"}], "proof": ["The usual size is 3 to 6 months of spending. People with irregular income or dependants often hold more.", "| ₹30,000 | ₹90,000 | ₹1,80,000 |"]},
+    {"kind": "steps", "title": "How fast can he reach it?", "say": "A savings account is instant. A fixed deposit can be broken the same day, for a small penalty. A liquid fund, which makes very short loans, normally pays on the next working day.", "items": [
+      {"prop": "phone_pay", "label": "Savings account", "value": "Instantly", "at": "A savings account"},
+      {"prop": "bank", "label": "Fixed deposit", "value": "Same day", "at": "A fixed deposit"},
+      {"prop": "clock", "label": "Liquid fund", "value": "1 working day", "at": "A liquid fund"}], "proof": ["Same day; a small penalty for breaking it early", "A liquid fund lends for very short periods", "Next working day"]},
+    {"kind": "big", "value": "₹5 lakh", "label": "insured, per person, per bank", "prop": "shield", "sub": "Liquid funds are not insured", "say": "Bank deposits are insured up to ₹5 lakh per person, per bank. A liquid fund has no such cover. The risk is small, but its value can dip.", "proof": ["Deposit insurance covers ₹5 lakh per person per bank", "Not guaranteed and not covered by deposit insurance", "The risk is small but real: if a borrower defaults, the fund's value can dip."]},
+    {"kind": "bars", "title": "₹2,00,000 kept for one year", "say": "Should he chase the best rate? At 3%, ₹2,00,000 earns ₹6,000 a year before tax. At 6.5%, it earns ₹13,000. Reaching the money quickly matters more.", "items": [
+      {"label": "At 3%", "value": "₹6,000", "size": 6000, "at": "₹6,000"},
+      {"label": "At 6.5%", "value": "₹13,000", "size": 13000, "at": "₹13,000"}], "proof": ["What ₹2,00,000 earns in a year, before tax", "| 3% | ₹6,000 |", "| 6.5% | ₹13,000 |", "The return matters least."]},
+    {"kind": "versus", "say": "There's a better reason to move the money. Money he can see gets spent. So about a month's spending stays in the bank, and the rest stays out of sight.", "items": [
+      {"prop": "phone_pay", "label": "About a month", "sub": "Stays in the bank", "at": "about a month"},
+      {"prop": "safe", "label": "The rest", "sub": "Not in his everyday balance", "at": "the rest stays", "mark": "tick"}], "proof": ["many people keep about a month of spending in the bank and the rest in the liquid fund", "does not show in your bank or UPI balance", "keep it out of the spending account"]},
+    {"kind": "flow", "title": "The next bad night", "say": "Two years later, the shop's shutter breaks. This time, the fund pays for it. Then he fills it again.", "items": [
+      {"prop": "shop", "label": "The shutter breaks", "at": "shutter breaks"},
+      {"prop": "jar", "label": "The fund pays", "at": "the fund pays"},
+      {"prop": "coins", "label": "He fills it again", "at": "he fills it again"}], "proof": ["It is built before any investing and refilled after it is used."]},
+    {"kind": "close", "title": "What does one month cost you?", "sub": "The full chapter is on this page", "cast": ["asha", "joseph", "farah"], "say": "Tonight, add up what one month costs you. Three times that is your first target. Then put the first bit aside."}
+  ]
+}

@@ -14,7 +14,7 @@ Tax planning here means knowing how each part of the plan is taxed and using the
 | Deductions | Almost none; an employer's NPS contribution is one of the few | The ₹1.5 lakh basket (PPF, life premium, provident fund), health premium, house rent allowance, home loan interest |
 
 - A salaried person can pick either regime each year. Someone with business or professional income can switch back to the new regime only once.
-- For a salaried person, the new regime means no tax up to ₹12.75 lakh of salary. At that level the old-regime deductions for PPF and insurance save nothing extra; those products still do their own jobs.
+- For a salaried resident with no other income, the new regime means no tax up to ₹12.75 lakh of salary. At that level the old-regime deductions for PPF and insurance save nothing extra; those products still do their own jobs.
 - The old regime tends to win only when deductions are large, typically with house rent allowance or a home loan. The Income Tax Department's online calculator compares the two.
 
 ## How each part of the plan is taxed

@@ -1,0 +1,29 @@
+{
+  "chapter": 3,
+  "title": "Your first salary",
+  "scenes": [
+    {"kind": "open", "title": "₹9 lakh a year. Really?", "say": "The offer letter says ₹9 lakh a year. The first payday says something else.", "proof": ["a CTC of ₹9 lakh suggests ₹75,000 a month"]},
+    {"kind": "versus", "say": "Farah is 22, in her first job. She divided by 12 and expected ₹75,000. About ₹59,100 reached her bank. So who took the rest?", "items": [
+      {"prop": "calculator", "label": "What Farah expected", "value": "₹75,000", "at": "expected ₹75,000"},
+      {"prop": "phone", "label": "What arrived", "value": "₹59,100", "sub": "About", "at": "About ₹59,100"}], "proof": ["a CTC of ₹9 lakh suggests ₹75,000 a month. About ₹59,100 reaches the bank"]},
+    {"kind": "bars", "title": "Inside the ₹9 lakh", "say": "The ₹9 lakh is everything the company expects to spend on her. Most of it is fixed pay. ₹90,000 is variable pay, which comes later, if at all. ₹36,000 is the company's share of her provident fund.", "items": [
+      {"label": "Fixed pay", "value": "₹7,47,808", "size": 747808, "at": "Most of it", "strong": true},
+      {"label": "Variable pay", "value": "₹90,000", "size": 90000, "at": "₹90,000"},
+      {"label": "Company's provident fund", "value": "₹36,000", "size": 36000, "at": "₹36,000"}], "proof": ["a CTC of ₹9 lakh", "everything the employer expects to spend on you in a year", "| ₹7,47,808 |", "Variable pay, if paid in full | ₹90,000", "Employer's provident fund, 12% of ₹25,000 | ₹36,000", "Later, if at all"]},
+    {"kind": "flow", "title": "One month on her payslip", "say": "Her payslip starts with ₹62,317 a month. ₹3,000 goes into her provident fund, and ₹200 is a state tax in most months. That leaves ₹59,117.", "items": [
+      {"prop": "bill", "label": "Fixed pay", "value": "₹62,317", "at": "₹62,317"},
+      {"prop": "jar", "label": "Her provident fund", "value": "₹3,000", "at": "₹3,000"},
+      {"prop": "bank", "label": "In her bank", "value": "₹59,117", "at": "₹59,117"}], "proof": ["From the ₹62,317 monthly gross", "Employee's provident fund, 12% of ₹25,000 | ₹3,000", "Professional tax (Maharashtra; ₹300 in February) | ₹200", "| ₹59,117 |"]},
+    {"kind": "myth", "wrong": "The provident fund is money I've lost.", "right": "It's yours. It's being saved for retirement.", "prop": "piggy", "say": "The provident fund feels like money lost. But it's still hers. With the company's share, ₹72,000 a year is saved for her retirement.", "at": "But it's still hers", "proof": ["₹72,000 a year goes into the provident fund, ₹36,000 from each side. It is the employee's money, saved for retirement."]},
+    {"kind": "big", "value": "₹12.75 lakh", "label": "of salary with no income tax", "sub": "New system, 2026-27, resident, no other income", "prop": "gift", "say": "On salary up to ₹12.75 lakh, she pays no income tax. That's in the new tax system, for a resident with no other income.", "proof": ["With no other income, that means no tax on salary up to ₹12.75 lakh", "a resident pays no tax on taxable income up to ₹12 lakh"]},
+    {"kind": "talk", "who": "arjun", "name": "Her cousin", "bubble": "I got the job! They just need a deposit first.", "prop": "warning", "say": "Then her cousin's job offer asks for a deposit first. Farah tells him to stop. A private employer doesn't charge you to apply. Report a fake offer on the helpline, 1930.", "proof": ["A private employer does not charge you to apply, for training or for a \"security deposit\"", "on the helpline 1930"]},
+    {"kind": "versus", "say": "Later, he has two real offers. Don't compare the big yearly figure, she says. Compare the fixed monthly pay, after deductions.", "items": [
+      {"prop": "envelope", "label": "The big yearly figure", "at": "the big yearly figure", "mark": "cross"},
+      {"prop": "coins", "label": "Fixed pay each month", "sub": "After deductions", "at": "the fixed monthly pay", "mark": "tick"}], "proof": ["Compare offers on fixed monthly pay after deductions,"]},
+    {"kind": "list", "title": "Farah's first month", "prop": "farah", "say": "Farah adds a nominee to her provident fund. She notes that office health cover ends with the job. On payday, she moves money out before she spends it.", "items": [
+      {"label": "Add a nominee", "at": "adds a nominee"},
+      {"label": "Know when cover ends", "at": "health cover ends"},
+      {"label": "Save on payday, then spend", "at": "on payday"}], "proof": ["Activate the UAN, complete KYC and add a nominee.", "Group cover ends with the job", "On payday, move money out before you spend it."]},
+    {"kind": "close", "title": "Read one payslip, line by line", "sub": "The full chapter is on this page", "cast": ["arjun", "farah", "meena"], "say": "So today, read every line of your latest payslip. Still waiting for an offer? Ask for the full salary breakdown before you say yes."}
+  ]
+}

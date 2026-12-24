@@ -1,0 +1,26 @@
+{
+  "chapter": 9,
+  "title": "Tax planning",
+  "scenes": [
+    {"kind": "open", "title": "Buy this today and save tax?", "say": "A message lands on Farah's phone. Buy this plan today, and save tax! Her thumb is on the button."},
+    {"kind": "talk", "who": "farah", "name": "Meet Farah", "bubble": "Wait. How much tax do I pay?", "prop": "phone_alert", "say": "Then she stops. Her salary is ₹12.75 lakh a year. How much tax does she even owe?", "proof": ["no tax up to ₹12.75 lakh of salary"]},
+    {"kind": "big", "title": "The new system is the default", "value": "No tax", "label": "on a salary of up to ₹12.75 lakh", "sub": "New system, tax year 2026-27, no other income", "prop": "gift", "say": "The answer surprises her. In the new system, a salary of up to ₹12.75 lakh means no tax, if there's no other income. That's for tax year 2026-27.", "proof": ["For a salaried resident with no other income, the new regime means no tax up to ₹12.75 lakh of salary", "Rules below are for tax year 2026-27", "New regime (the default)"]},
+    {"kind": "flow", "title": "How it gets to nil", "say": "From her ₹12.75 lakh, ₹75,000 comes off as a standard deduction. That leaves ₹12 lakh, and at that level a rebate removes the tax.", "items": [
+      {"prop": "envelope", "label": "Her salary", "value": "₹12.75 lakh", "at": "her ₹12.75 lakh"},
+      {"prop": "calculator", "label": "Standard deduction", "value": "₹75,000", "at": "₹75,000 comes off"},
+      {"prop": "tick", "label": "Taxable, rebate applies", "value": "₹12 lakh", "at": "leaves ₹12 lakh"}], "proof": ["no tax up to ₹12.75 lakh of salary", "Taxable income is salary minus the ₹75,000 standard deduction", "No tax if taxable income is ₹12 lakh or less"]},
+    {"kind": "myth", "wrong": "This plan will cut my tax", "right": "At her salary, in the new system, it saves nothing extra", "prop": "phone", "at": "it saves her nothing", "say": "So would that plan cut her tax? In the new system, at her salary, it saves her nothing extra. Insurance and PPF still do their own jobs.", "proof": ["At that level the old-regime deductions for PPF and insurance save nothing extra; those products still do their own jobs"]},
+    {"kind": "versus", "say": "The old system has higher rates, but more deductions. It tends to win only when those are large, typically with house rent allowance or a home loan. A salaried person can pick either one each year.", "items": [
+      {"prop": "house", "label": "Old system", "sub": "Higher rates, more deductions", "at": "The old system"},
+      {"prop": "paper", "label": "New system", "sub": "Lower rates, few deductions", "at": "pick either one"}], "proof": ["The old regime tends to win only when deductions are large, typically with house rent allowance or a home loan", "A salaried person can pick either regime each year"]},
+    {"kind": "bars", "title": "Tax on equity gains in 2026-27, before 4% cess", "say": "Next, Farah wants to sell some equity funds. The rebate doesn't cover those gains. Held under a year, they're taxed at 20%. Held longer, it's 12.5%, and only on gains above ₹1.25 lakh in the year.", "items": [
+      {"label": "Held under a year", "value": "20%", "size": 20, "at": "Held under"},
+      {"label": "Held longer", "value": "12.5%", "size": 12.5, "strong": true, "at": "Held longer"}], "proof": ["20% if held under a year; 12.5% on gains above ₹1.25 lakh if held longer", "The ₹12 lakh rebate does not cover equity capital gains", "A 4% cess is added to every tax figure", "Rules below are for tax year 2026-27"]},
+    {"kind": "date", "month": "July", "day": 31, "label": "File your return", "sub": "The date for most salaried people", "prop": "signed", "at": "31 July", "say": "Even with no tax to pay, she files a return every year. For most salaried people, the date is 31 July. Filing can bring back tax already deducted.", "proof": ["File a return every year, even when the tax is nil", "For most salaried people the date is 31 July", "gets deducted tax refunded"]},
+    {"kind": "guard", "title": "Check this before you file", "prop": "magnifier", "label": "Annual Information Statement", "say": "Before filing, she opens her Annual Information Statement. It lists the interest, dividends and sales already reported against her PAN.", "items": [
+      {"prop": "bank", "label": "Interest", "at": "the interest"},
+      {"prop": "coins", "label": "Dividends", "at": "dividends"},
+      {"prop": "chart_up", "label": "Sales", "at": "sales already"}], "proof": ["Check the Annual Information Statement before filing", "It lists the interest, dividends and sales that banks, fund houses and brokers have already reported against your PAN"]},
+    {"kind": "close", "title": "Compare both systems first", "sub": "The full chapter is on this page", "say": "And that message? Farah deletes it. Before you buy anything to save tax, compare both systems on the Income Tax Department's online calculator.", "proof": ["The Income Tax Department's online calculator compares the two"]}
+  ]
+}

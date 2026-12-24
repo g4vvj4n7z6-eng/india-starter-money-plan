@@ -1,0 +1,29 @@
+{
+  "chapter": 18,
+  "title": "Starting a business",
+  "scenes": [
+    {"kind": "open", "title": "How many jars to earn one rupee?", "say": "Everyone loves Meena's mango pickle. But how many jars must she sell before she earns a single rupee?"},
+    {"kind": "talk", "who": "meena", "name": "Meet Meena", "bubble": "I'm 62. Am I too late?", "prop": "jar", "say": "Meena is 62, and she'd like to turn her pickle into a business. People start at 22, and at 62.", "proof": ["People start at 22 and at 62"]},
+    {"kind": "versus", "say": "She could write a long business plan. Instead, she sells a few jars. One paying customer tells her more than the plan would.", "items": [
+      {"prop": "paper", "label": "A long plan", "at": "a long business plan"},
+      {"prop": "coins_small", "label": "One paying customer", "mark": "tick", "at": "One paying customer"}], "proof": ["One paying customer tells you more than a business plan."]},
+    {"kind": "big", "title": "The number to beat", "value": "400 jars", "label": "a month, just to cover the costs", "prop": "calculator", "say": "Her costs are ₹40,000 a month, and she keeps ₹100 from each jar. So the first 400 jars each month only cover costs.", "proof": ["With ₹40,000 of monthly costs and ₹100 kept per sale, you need 400 sales a month before you earn a rupee."]},
+    {"kind": "guard", "prop": "safe", "label": "Kept out of the business", "at": "stay out of it", "say": "She writes down the most she can lose. Her home, her emergency fund and her retirement money stay out of it.", "items": [
+      {"prop": "house", "label": "Her home", "at": "Her home"},
+      {"prop": "umbrella", "label": "Emergency fund", "at": "her emergency fund"},
+      {"prop": "piggy", "label": "Retirement money", "at": "her retirement money"}], "proof": ["Decide the most you can lose,", "Leave the emergency fund, retirement money and your home out of it."]},
+    {"kind": "steps", "title": "Register only what you need", "say": "Anyone selling food must register. For most small food businesses, that costs ₹100 a year. Udyam, the small business registration, is optional and free.", "items": [
+      {"prop": "food", "value": "₹100 a year", "label": "Food registration", "at": "₹100 a year"},
+      {"prop": "shop", "value": "Free", "label": "Udyam, if you want it", "at": "Udyam"}], "proof": ["Anyone making, storing or selling food", "Basic registration covers most food businesses with turnover up to ₹1.5 crore, at ₹100 a year.", "Optional, and useful for loans and late payments"]},
+    {"kind": "big", "title": "When GST begins", "value": "₹40 lakh", "label": "of goods sold in a year", "sub": "Lower in some states", "sub_at": "less in some states", "prop": "bill", "say": "She sells only goods, in person, inside her own state. She must register for GST once yearly sales cross ₹40 lakh, or less in some states.", "proof": ["₹40 lakh if you sell only goods", "a lower limit for goods in several states", "Some must register from the first sale:"]},
+    {"kind": "split", "title": "One bill, two owners", "say": "Take a bill of ₹50,000 with 18% GST. The customer pays ₹59,000. That extra ₹9,000 isn't income, so it moves to a separate account that day.", "items": [
+      {"prop": "shop", "label": "For the business", "value": "₹50,000", "size": 50, "at": "a bill of"},
+      {"prop": "bank", "label": "GST", "value": "₹9,000", "size": 9, "strong": true, "at": "₹9,000"}], "proof": ["On a ₹50,000 bill at 18%, the customer pays ₹59,000. The ₹9,000 goes to the government, less the GST you paid on your own purchases.", "Move it to a separate account the day it arrives."]},
+    {"kind": "flow", "title": "Keep the money apart", "say": "Her customers pay into a business account. From there, she pays herself a fixed amount each month, and lives on that.", "items": [
+      {"prop": "handover", "label": "Customers pay", "at": "customers pay"},
+      {"prop": "bank", "label": "Business account", "at": "a business account"},
+      {"prop": "envelope", "label": "Her fixed pay", "at": "a fixed amount"}], "proof": ["Open a current account in the business's name.", "Pay yourself a fixed amount each month and live on that."]},
+    {"kind": "date", "month": "Pay within", "day": "45", "label": "days, once the goods are accepted", "prop": "handover", "at": "45 days", "say": "One shop is slow to pay. Meena makes the pickle and has Udyam, so the shop must pay by the agreed date, within 45 days at most.", "proof": ["A buyer must pay a registered micro or small enterprise by the agreed date, and no later than 45 days after accepting the goods or service", "Traders are generally treated as outside this rule."]},
+    {"kind": "close", "title": "Work out your own number", "sub": "The full chapter is on this page", "cast": ["arjun", "meena", "farah"], "say": "Have an idea of your own? Add up its monthly costs today. Then divide by what you'd keep from each sale.", "proof": ["Divide by what you keep from each sale."]}
+  ]
+}

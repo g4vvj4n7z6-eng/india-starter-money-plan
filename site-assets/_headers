@@ -1,0 +1,5 @@
+# The playlists that let phones stream the films.
+/films/*.m3u8
+  Content-Type: application/vnd.apple.mpegurl
+/films/*.m4s
+  Content-Type: video/iso.segment

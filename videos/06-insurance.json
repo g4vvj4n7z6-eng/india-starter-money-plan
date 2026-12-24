@@ -1,0 +1,28 @@
+{
+  "chapter": 6,
+  "title": "Insurance",
+  "scenes": [
+    {"kind": "open", "title": "₹2 lakh, or ₹2 crore?", "say": "Two policies lie on Arjun's table. One covers his life for ₹2 lakh, the other for ₹2 crore.", "proof": ["₹10,025 a year buys ₹2 lakh of cover here. A term plan at 30 gives ₹2 crore"]},
+    {"kind": "guard", "title": "Who lives on his income?", "prop": "umbrella", "label": "Plain term insurance", "say": "Arjun is 30. His wife and new baby live on what he earns. Plain term insurance pays them if he dies during the term, and nothing if he lives. That's why it's cheap.", "at": "Plain term insurance", "items": [
+      {"prop": "asha", "label": "His wife", "at": "His wife"},
+      {"prop": "pram", "label": "Their baby", "at": "new baby"},
+      {"prop": "house", "label": "The monthly bills", "at": "what he earns"}], "proof": ["Pure term cover pays the sum assured if you die during the term and nothing if you survive it. That is why it is cheap."]},
+    {"kind": "versus", "say": "At 30, ₹2 crore of term cover costs a healthy non-smoking man about ₹19,100 to ₹24,700 a year. The other, for ₹2 lakh, is an endowment policy, mixing cover with saving, at ₹10,025 a year.", "items": [
+      {"prop": "umbrella", "label": "Term plan", "value": "₹2 crore", "sub": "₹19,100 to ₹24,700 a year, till age 65", "at": "₹2 crore", "mark": "tick"},
+      {"prop": "signed", "label": "Endowment policy", "value": "₹2 lakh", "sub": "₹10,025 a year", "at": "endowment policy"}], "proof": ["At 30 the same cover costs about ₹19,100 to ₹24,700", "Published yearly premiums for a healthy non-smoking man, ₹2 crore cover till age 65", "₹10,025 a year buys ₹2 lakh of cover here. A term plan at 30 gives ₹2 crore"]},
+    {"kind": "myth", "wrong": "Term cover is wasted. This one gives money back.", "right": "It's your own money, back decades later", "prop": "handover", "say": "But this one gives your money back, says the seller. It returns his own premiums, decades later, with a small gain.", "at": "his own premiums", "proof": ["The \"money back\" is your own premium, returned after decades at under 5% a year."]},
+    {"kind": "bars", "title": "What it earns in a year", "say": "The insurer's own examples work out to about 1.8% a year, or 4.8% in the better case. Neither is guaranteed. PPF now pays 7.1%, tax-free.", "items": [
+      {"label": "Endowment, lower case", "value": "1.8%", "size": 1.8, "at": "1.8%"},
+      {"label": "Endowment, better case", "value": "4.8%", "size": 4.8, "at": "4.8%"},
+      {"label": "PPF, today's rate", "value": "7.1%", "size": 7.1, "at": "7.1%", "strong": true}], "proof": ["about 1.8% and 4.8% a year", "Neither scenario is guaranteed.", "PPF, also backed by the government, pays 7.1% a year, tax-free."]},
+    {"kind": "grow", "title": "₹1 lakh a year, 25 years, at an assumed 8%", "say": "Next comes a ULIP, which mixes cover with a market fund. Its charges never arrive as a bill. In one example, assuming 8% a year, an index fund ends higher, even after tax. But the index fund has no life cover, so you'd buy that separately.", "items": [
+      {"label": "ULIP, after its charges", "value": "₹59,71,827", "size": 59.7, "at": "In one example"},
+      {"label": "Index fund, after tax", "value": "about ₹67,55,000", "size": 67.6, "at": "an index fund"}], "proof": ["₹1 lakh a year, ₹25 lakh in all", "At an 8% yearly fund return", "The ULIP, after all its charges (LIC's figure) | ₹59,71,827", "The index fund, after a one-time sale at the end | about ₹67,55,000", "A ULIP takes its charges by cancelling your units, so you never see a bill.", "The index-fund route has no life cover. Buy that separately with a term plan."]},
+    {"kind": "steps", "title": "When health cover starts to pay", "say": "Office health cover ends with the job, so he buys his own while he's well. Accidents count from the first day. Illness typically waits 30 days. Conditions he already has can wait up to 3 years.", "items": [
+      {"prop": "warning", "label": "Accidents", "value": "First day", "at": "Accidents count"},
+      {"prop": "hospital", "label": "New illness", "value": "After 30 days", "at": "Illness typically"},
+      {"prop": "calendar", "label": "Existing conditions", "value": "Up to 3 years", "at": "Conditions he already"}], "proof": ["An employer's cover ends with the job.", "Illness claims typically start 30 days after purchase. Accidents are covered from the first day.", "Pre-existing conditions are covered after a wait of up to 3 years."]},
+    {"kind": "talk", "who": "farah", "name": "Arjun's sister", "bubble": "I already have one. Do I just stop paying?", "say": "His sister has a mixed policy. Don't simply stop paying, he says. Put term cover in place first. Then compare keeping it, surrendering it, or stopping payments for a smaller benefit.", "proof": ["do not simply stop paying", "surrender it, make it paid-up (stop paying and keep a reduced benefit), or keep it", "Put term cover in place before you drop any policy,"]},
+    {"kind": "close", "title": "Is this a pure term plan?", "sub": "The full chapter is on this page", "cast": ["farah", "arjun", "joseph"], "say": "Check your own life cover today. Is it a pure term plan? If not, see how much it really covers."}
+  ]
+}

@@ -12,6 +12,7 @@ import re
 from dataclasses import dataclass
 
 import site_art
+import site_films
 
 ROW = re.compile(r"^\| (\d+) \| \[(.+?)\]\(docs/([^)]+)\.md\) \| (.+?) \|\s*$")
 
@@ -140,6 +141,11 @@ def hero(chapter_count: int, checked: str) -> str:
     )
 
 
+def film_section() -> str:
+    """The overview film, when it has been made."""
+    return site_films.film_html("00-start-here", "Where to start", base="")
+
+
 def build_home(readme: str, icons_dir: pathlib.Path) -> str:
     chapters = parse_chapters(readme)
     if not chapters:
@@ -150,6 +156,7 @@ def build_home(readme: str, icons_dir: pathlib.Path) -> str:
         [
             "---\ntitle: Home\nhide:\n  - navigation\n  - toc\n---",
             hero(len(chapters), checked),
+            film_section(),
             note,
             '<div class="sm-stages">\n' + stage_sections(chapters, icons_dir) + "\n</div>",
             '<div class="sm-home-rest" markdown>\n\n' + rest + "\n\n</div>",

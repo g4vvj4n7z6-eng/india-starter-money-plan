@@ -1,0 +1,28 @@
+{
+  "chapter": 19,
+  "title": "Life events",
+  "scenes": [
+    {"kind": "open", "title": "Life changed. Does your money know?", "say": "A wedding, a baby, a pause, a parting. Life keeps changing, but your money plan won't notice unless you tell it."},
+    {"kind": "talk", "who": "arjun", "name": "Meet Arjun", "bubble": "Asha said yes!", "prop": "flowers", "say": "Arjun and Asha are getting married. They talk about pay, debts and goals, and update the nominees on every account and policy.", "proof": ["Talk through incomes, debts, goals and who handles what.", "Update nominees on every account and policy."]},
+    {"kind": "guard", "title": "A baby arrives", "prop": "pram", "label": "Looked after", "at": "names a guardian", "say": "Then their daughter is born. They add her to the health policy, raise their life cover, and write a will that names a guardian.", "items": [
+      {"prop": "hospital", "label": "On the health policy", "at": "the health policy"},
+      {"prop": "umbrella", "label": "More life cover", "at": "raise their life cover"},
+      {"prop": "signed", "label": "A will", "at": "write a will"}], "proof": ["Raise term and health cover before or soon after the birth, and add the child to the health policy.", "Write or update the will and name a guardian."]},
+    {"kind": "flow", "title": "Paying for a pause", "say": "Arjun plans a break from work to care for her. He multiplies monthly spending by the months away. He saves that first, on top of the emergency fund.", "items": [
+      {"prop": "bill", "label": "Monthly spending", "at": "monthly spending"},
+      {"prop": "calendar", "label": "Times the months", "at": "the months away"},
+      {"prop": "jar", "label": "Saved beforehand", "at": "He saves"}], "proof": ["Multiply monthly spending by the months of the break", "Save that amount on top of the"]},
+    {"kind": "versus", "say": "His office health cover ends with the job. So he asks early about an individual policy with the same insurer. Waiting periods already served can still count.", "items": [
+      {"prop": "shield", "label": "Office health cover", "sub": "Ends with the job", "at": "office health cover"},
+      {"prop": "umbrella", "label": "An individual policy", "sub": "Ask before the office cover ends", "mark": "tick", "at": "an individual policy"}], "proof": ["Group cover ends with the job.", "move to an individual policy with the same insurer and keep credit for waiting periods already served", "Ask before the group cover ends."]},
+    {"kind": "big", "title": "Keep small accounts alive", "value": "₹500", "label": "a year keeps a PPF account active", "prop": "plant", "say": "During the break, his provident fund still earns interest. His PPF needs at least ₹500 a year.", "proof": ["The provident fund keeps earning interest with no new contributions.", "PPF needs at least ₹500 a year."]},
+    {"kind": "talk", "who": "asha", "name": "Years later", "bubble": "Let's do this kindly, and carefully.", "say": "Years later, Arjun and Asha decide to separate. It's sad, and it's nobody's failure. Each of them sees a lawyer early.", "proof": ["A lawyer is worth seeing early."]},
+    {"kind": "list", "title": "For each of them", "prop": "scales", "say": "Both gather their money records, and each opens a bank account of their own. But a joint loan binds both until it's repaid, or the lender releases one.", "items": [
+      {"label": "Gather the records", "at": "money records"},
+      {"label": "Your own bank account", "at": "a bank account"},
+      {"label": "Settle the joint loan", "at": "a joint loan"}], "proof": ["Gather the records early:", "Open a bank account in your own name", "A co-borrower remains liable for the whole loan until it is repaid or the lender agrees to release one borrower"]},
+    {"kind": "myth", "prop": "paper", "wrong": "My nominees will change by themselves", "right": "They stay until you change them", "at": "They don't change", "say": "Remember the nominees from the wedding? They don't change on their own, and neither does a will. Arjun and Asha each update theirs.", "proof": ["Change nominees, beneficiaries and the will. They do not change on their own."]},
+    {"kind": "big", "title": "Legal help can be free", "value": "15100", "label": "the national legal aid helpline", "prop": "phone", "say": "Legal help can be free for women and children on any income, and for men below an income limit. The national helpline is 15100.", "proof": ["Call the national legal aid helpline on 15100", "to any woman or child who has to bring or defend a case, whatever their income, if the case has a basis. Men qualify if their income is below the state's limit"]},
+    {"kind": "close", "title": "Check one nominee today", "sub": "The full chapter is on this page", "cast": ["asha", "joseph", "arjun"], "say": "So what has changed in your life? Pick one account today, and check who the nominee is."}
+  ]
+}

@@ -70,7 +70,7 @@ Total put in: ₹22,50,000.
 | 14% | ₹74,97,053 | ₹68,31,186 |
 
 - Tax is 12.5% plus 4% cess on gains above ₹1.25 lakh, assuming everything is sold in one financial year.
-- Fund fees are not deducted. An index fund takes about 0.1 to 0.3% a year off the return; a regular-plan active fund takes 1 to 2%.
+- Fund fees are not deducted. A direct-plan index fund took roughly 0.06% to 0.25% a year off the return in 2026; a regular-plan active fund takes 1 to 2%.
 - 10 to 12% is roughly what large Indian companies have returned over long periods. The worst 15-year stretches have ended close to PPF-level returns.
 - These are averages. Individual years have ranged from about −50% to well above +50%.
 

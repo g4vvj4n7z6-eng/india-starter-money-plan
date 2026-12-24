@@ -1,0 +1,30 @@
+{
+  "chapter": 16,
+  "title": "Higher studies and education loans",
+  "scenes": [
+    {"kind": "open", "title": "The loan that grows while you sleep", "say": "It's midnight, and Kabir is asleep over his books. His education loan is wide awake, and it's growing.", "proof": ["Interest runs from the first day,"]},
+    {"kind": "talk", "who": "kabir", "name": "Meet Kabir", "bubble": "I got in! Now, how do we pay?", "prop": "envelope", "at": "won a seat", "say": "Go back a few months. Kabir has won a seat on a two-year course. His family is thrilled, and worried."},
+    {"kind": "guard", "title": "Count the whole cost", "prop": "jar", "label": "Savings and scholarships first", "at": "savings and scholarships", "say": "Fees are only part of it. There's rent, books and travel too. So savings and scholarships go in first, and the loan fills only the gap.", "items": [
+      {"prop": "house", "label": "Rent or hostel", "at": "rent"},
+      {"prop": "books", "label": "Books and a laptop", "at": "books"},
+      {"prop": "bus", "label": "Travel", "at": "travel"}], "proof": ["hostel or rent, exam and library fees, books, a laptop, travel and insurance", "Use money that does not have to be repaid first:", "Borrow the smallest amount that gets you through the course."]},
+    {"kind": "myth", "prop": "signed", "wrong": "I'm only signing as a witness", "right": "A co-borrower can owe the whole loan", "at": "she is a co-borrower", "say": "His mother thinks she's signing as a witness. She is a co-borrower. If Kabir doesn't pay, the lender can recover the whole amount from her.", "proof": ["The parent is a co-borrower, not a witness.", "If the student does not pay, the lender can recover the whole amount from the co-borrower"]},
+    {"kind": "steps", "title": "Interest runs the whole way", "say": "At large public banks, repayment can wait. The wait covers the course, plus one more year. Interest runs all that time, and then repayment starts.", "items": [
+      {"prop": "cap", "value": "2 years", "label": "The course", "at": "the course"},
+      {"prop": "clock", "value": "1 year", "label": "The wait after it", "at": "plus one more year"},
+      {"prop": "bill", "label": "Repayment", "at": "repayment starts"}], "proof": ["The course period plus one year", "Interest is running the whole time."]},
+    {"kind": "bars", "title": "Three years of paying nothing", "say": "Say he borrows ₹7.5 lakh at 10%, all at the start. If he pays nothing for three years, he owes ₹9.75 lakh when repayment begins.", "items": [
+      {"label": "Borrowed", "value": "₹7.5 lakh", "size": 7.5, "at": "₹7.5 lakh"},
+      {"label": "Owed when repayment starts", "value": "₹9.75 lakh", "size": 9.75, "at": "₹9.75 lakh", "strong": true}], "proof": ["Take ₹7.5 lakh at 10%, all drawn at the start of a two-year course", "| Loan when repayment starts | ₹9.75 lakh | ₹7.5 lakh |"]},
+    {"kind": "big", "title": "Or stop it growing", "value": "₹6,250", "label": "a month, to cover just the interest", "prop": "coins", "say": "Suppose the family pays ₹6,250 a month from the start. That covers the interest, so the loan never grows.", "proof": ["| Paid during the three years | Nothing | ₹6,250 a month |", "Paying the interest during the course keeps the loan from growing."]},
+    {"kind": "versus", "say": "Later, the difference shows. Letting interest build means ₹12,885 a month for ten years. Paying it along the way means ₹9,911.", "items": [
+      {"prop": "chart_up", "label": "Interest left to build", "value": "₹12,885", "sub": "a month for ten years", "at": "Letting interest build"},
+      {"prop": "coins_small", "label": "Interest paid monthly", "value": "₹9,911", "sub": "a month for ten years", "mark": "tick", "at": "Paying it along"}], "proof": ["| Monthly instalment for ten years | ₹12,885 | ₹9,911 |"]},
+    {"kind": "talk", "who": "meena", "name": "Kabir's mother", "bubble": "Can we get help with the interest?", "prop": "bank", "at": "pay some or all", "say": "A central government scheme can pay some or all of the interest during the wait. It depends on the institution, the course, the loan and family income.", "proof": ["on loans up to ₹10 lakh", "students admitted to the quality institutions on the government's list", "the full interest is paid for the student on technical and professional courses", "the government pays 3 percentage points of the interest rate"]},
+    {"kind": "list", "title": "Ask every lender", "prop": "kabir", "say": "Before signing, Kabir asks every lender three things. How often does the rate reset? When does repayment start? What fees or insurance are added?", "items": [
+      {"label": "How often the rate resets", "at": "the rate reset"},
+      {"label": "When repayment starts", "at": "repayment start"},
+      {"label": "Fees and insurance added", "at": "fees or insurance"}], "proof": ["the rate, what it is linked to and how often it resets", "when repayment starts and how long it can run", "the processing fee and any insurance added to the loan"]},
+    {"kind": "close", "title": "Put the instalment beside a real salary", "sub": "The full chapter is on this page", "cast": ["meena", "kabir", "asha"], "say": "So try one sum today. Put the monthly instalment beside a realistic starting salary. A smaller loan makes everything easier.", "proof": ["the monthly instalment against a realistic starting salary", "Everything in this chapter gets easier with a smaller loan."]}
+  ]
+}

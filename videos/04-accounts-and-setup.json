@@ -1,0 +1,32 @@
+{
+  "chapter": 4,
+  "title": "Accounts and setup",
+  "scenes": [
+    {"kind": "open", "title": "One folder, one Saturday", "say": "It's Saturday morning. Kabir, 34, has a pen, some tea, and a job he has put off for years."},
+    {"kind": "list", "title": "Kabir's folder", "prop": "kabir", "say": "He starts with one folder. In go his PAN and his Aadhaar, linked to his mobile number. Then a photo, a signature, a bank statement, and proof of what he earns.", "items": [
+      {"label": "PAN", "at": "his PAN"},
+      {"label": "Aadhaar, mobile linked", "at": "his Aadhaar"},
+      {"label": "Photo and signature", "at": "a photo"},
+      {"label": "Bank statement", "at": "a bank statement"},
+      {"label": "Proof of income", "at": "proof of what"}], "proof": ["Aadhaar, with your mobile number linked to it", "A signature on white paper", "A cancelled cheque or bank statement", "Income proof for the term plan"]},
+    {"kind": "steps", "title": "The order that saves time", "say": "Then he goes in order. His salary account will do for the bank. PPF takes minutes online, the same day. Insurance goes in that same week. The account for shares comes after that.", "items": [
+      {"prop": "bank", "label": "Bank account", "value": "First", "at": "His salary account"},
+      {"prop": "jar", "label": "PPF", "value": "Same day", "at": "PPF takes"},
+      {"prop": "umbrella", "label": "Insurance", "value": "Same week", "at": "Insurance goes"},
+      {"prop": "chart_up", "label": "Account for shares", "value": "After that", "at": "The account for shares"}], "proof": ["An existing salary account works.", "the same day, from net banking", "Minutes online", "applied for in the same week"]},
+    {"kind": "bars", "title": "How long cover can take", "say": "For a healthy buyer, health cover usually arrives within days. But his mother lives on his income, so he wants term cover too. Its medical test and approval take 1 to 3 weeks.", "items": [
+      {"label": "Health cover", "value": "Within days", "size": 4, "at": "health cover"},
+      {"label": "Term cover", "value": "1 to 3 weeks", "size": 21, "at": "medical test", "strong": true}], "proof": ["term insurance if anyone depends on your income", "The term plan's medical test and approval take 1 to 3 weeks. Health cover for a healthy buyer is usually issued within days."]},
+    {"kind": "talk", "who": "kabir", "bubble": "So I need a share account to buy mutual funds?", "prop": "plant", "say": "Next, he wonders about mutual funds. They don't need a share account. One identity check, called KYC, works across all the fund houses.", "proof": ["No demat account is needed; a KYC done once is valid across fund houses"]},
+    {"kind": "big", "value": "100 times", "label": "the yearly rent, at most", "prop": "safe", "say": "Then his mother asks for a bank locker for her gold. The bank does not insure what's inside. If the loss is its own fault, it pays at most 100 times the yearly rent.", "proof": ["The bank does not insure the contents.", "it pays at most 100 times the yearly rent"]},
+    {"kind": "flow", "title": "What a locker really covers", "say": "On a yearly rent of ₹1,500, that's at most ₹1.5 lakh. For a flood or an earthquake, it pays nothing. More cover means a separate jewellery policy.", "items": [
+      {"prop": "key", "label": "Yearly rent", "value": "₹1,500", "at": "₹1,500"},
+      {"prop": "bank", "label": "The most the bank pays", "value": "₹1.5 lakh", "at": "₹1.5 lakh"},
+      {"prop": "gold", "label": "A separate policy", "value": "For more", "at": "More cover"}], "proof": ["On a ₹1,500 locker that is ₹1.5 lakh.", "Nothing is paid for floods, earthquakes or your own negligence. Cover beyond the bank's limit needs a separate jewellery or locker insurance policy."]},
+    {"kind": "guard", "title": "The last job of all", "prop": "heart", "label": "A nominee on each one", "say": "The last job is the kindest. He names a nominee on every account and every policy. The locker needs one too, or a joint holder from the family.", "at": "names a nominee", "items": [
+      {"prop": "bank", "label": "Every account", "at": "every account"},
+      {"prop": "umbrella", "label": "Every policy", "at": "every policy"},
+      {"prop": "safe", "label": "The locker", "at": "The locker"}], "proof": ["on every account and policy", "Add a nominee, or hold it jointly with a family member."]},
+    {"kind": "close", "title": "Start the folder today", "sub": "The full chapter is on this page", "cast": ["kabir", "meena", "asha"], "say": "Don't open anything today. Just start the folder. Find your PAN, and check that your mobile number is linked to your Aadhaar."}
+  ]
+}

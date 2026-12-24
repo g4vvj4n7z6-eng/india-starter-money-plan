@@ -1,0 +1,30 @@
+{
+  "chapter": 2,
+  "title": "Salaried or self-employed",
+  "scenes": [
+    {"kind": "open", "title": "What did my job do for me?", "say": "On her last day at work, Meena gets a cake and a card. What is she leaving behind?"},
+    {"kind": "talk", "who": "meena", "name": "Meet Meena", "bubble": "No more boss. No more payday, either.", "say": "Meena is 54. After years on a salary, she's going to work for herself."},
+    {"kind": "guard", "title": "What the job did quietly", "prop": "umbrella", "label": "Her employer", "say": "Her job quietly saved for her retirement. It gave her health cover. It even paid her for days off. Now all of that is hers to arrange.", "items": [
+      {"prop": "jar", "label": "Retirement saving", "at": "saved for her"},
+      {"prop": "hospital", "label": "Health cover", "at": "health cover"},
+      {"prop": "beach", "label": "Paid leave", "at": "days off"}], "at": "Her job quietly", "proof": ["Provident fund is deducted automatically and the employer adds to it", "The employer's group policy, which ends with the job", "a month of illness is a month without income"]},
+    {"kind": "versus", "say": "So she buys her own health cover before the office policy ends. She leaves her provident fund alone, instead of cashing it out.", "items": [
+      {"prop": "hospital", "label": "Her own health cover", "sub": "Before the office policy ends", "at": "her own health cover", "mark": "tick"},
+      {"prop": "piggy", "label": "Cashing out the fund", "sub": "Her provident fund stays put", "at": "her provident fund", "mark": "cross"}], "proof": ["keep the provident fund account rather than cashing it out, buy your own health cover before the group policy ends"]},
+    {"kind": "bars", "title": "Months of spending kept aside", "say": "She builds a bigger safety fund too. On a salary, 3 to 6 months of spending is usual. Working for yourself, it is often 6 to 12, because income can stop without notice.", "items": [
+      {"label": "On a salary", "value": "3 to 6 months", "size": 6, "at": "On a salary"},
+      {"label": "Working for yourself", "value": "6 to 12 months", "size": 12, "at": "Working for yourself", "strong": true}], "proof": ["3 to 6 months of spending is the usual size", "Often 6 to 12 months, because income can stop without notice"]},
+    {"kind": "flow", "title": "She becomes her own payday", "say": "One month is busy, and the next brings nothing. So clients pay into a separate work account, and she pays herself the same amount every month.", "items": [
+      {"prop": "coins", "label": "Clients pay", "at": "clients pay"},
+      {"prop": "bank", "label": "A work account", "at": "separate work account"},
+      {"prop": "calendar", "label": "The same pay each month", "at": "she pays herself"}], "proof": ["Keep a separate bank account", "Pay yourself a fixed monthly amount", "some months may bring nothing"]},
+    {"kind": "steps", "title": "Tax, in four parts", "say": "Tax is her job now, so she sets some aside from every payment. Once ₹10,000 or more is still due for the year, she pays in June, September, December and March.", "items": [
+      {"prop": "calendar", "label": "June", "at": "June"},
+      {"prop": "calendar", "label": "September", "at": "September"},
+      {"prop": "calendar", "label": "December", "at": "December"},
+      {"prop": "calendar", "label": "March", "at": "March"}], "proof": ["Set tax aside from every payment received.", "is due in four instalments, in June, September, December and March, once the year's tax, after tax already deducted at source, is ₹10,000 or more"]},
+    {"kind": "myth", "wrong": "It was a slow year. I'll skip the tax return.", "right": "That return is your only proof of income", "prop": "paper", "say": "After a slow year, she's tempted to skip her tax return. But that return is the only proof of income she has. Loans and visas depend on it.", "at": "But that return", "proof": ["File a return every year, on time.", "For you it is the only income proof there is. Loans, visas, term insurance and credit cards all depend on it."]},
+    {"kind": "talk", "who": "kabir", "name": "Her old colleague", "bubble": "I'm still on a salary. Anything for me?", "say": "Her old colleague still has a salary. Check your provident fund once a year, she says. Add a nominee, and keep your own health policy too.", "proof": ["Check the passbook on the EPFO site once a year.", "Add a nominee online.", "Keep your own policy as well."]},
+    {"kind": "close", "title": "List what your job does for you", "sub": "The full chapter is on this page", "cast": ["meena", "kabir", "farah"], "say": "So today, write down everything your job does for you. If you work for yourself, mark the ones you still need to replace."}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "chapter": 7,
+  "title": "Investing",
+  "scenes": [
+    {"kind": "open", "title": "₹10,000 every April. Then what?", "say": "Imagine putting away ₹10,000 every April for fifteen years. What could it turn into?", "proof": ["| ₹10,000 a year | ₹2.71 lakh | ₹3.49 lakh | ₹4.18 lakh |"]},
+    {"kind": "talk", "who": "kabir", "name": "Meet Kabir", "bubble": "Do I want calm, or growth?", "prop": "jar", "say": "Kabir wants to find out. He won't need this money for a long time. But he likes to sleep at night."},
+    {"kind": "big", "title": "The calm choice: PPF", "value": "7.1%", "label": "tax-free, and backed by the government", "sub": "Rate for October to December 2026", "prop": "safe", "say": "First, the calm choice. PPF pays 7.1% for October to December 2026, tax-free. The government backs it and sets the rate every quarter. The account runs for 15 years after the year he opens it.", "proof": ["It is 7.1% for October to December 2026", "The rate is set by the government every quarter", "PPF is government-backed and tax-free", "The account runs for 15 full financial years after the year you open it"]},
+    {"kind": "date", "month": "April", "day": 5, "label": "Deposit by today", "prop": "bank", "at": "5 April", "say": "He circles one date, 5 April. If his deposit goes in later, it earns nothing for that month.", "proof": ["Deposit by the 5th of April", "a later deposit earns nothing for that month"]},
+    {"kind": "guard", "title": "One company, or a whole index?", "prop": "umbrella", "label": "A fund that tracks an index", "at": "An index fund", "say": "Next, he looks at shares. A single share can go to zero. An index fund tracks a market index, so he isn't betting on one company.", "items": [
+      {"prop": "shop", "label": "One company", "at": "A single share"},
+      {"prop": "chart_down", "label": "Can go to zero", "at": "go to zero"}], "proof": ["A single share can go to zero", "Index funds track a market index"]},
+    {"kind": "myth", "wrong": "The whole market can't fall far", "right": "Large companies' shares fell about 50% in 2008", "prop": "chart_down", "at": "In 2008", "say": "Does that make it safe? Not from big falls. In 2008, shares of large companies fell about 50%.", "proof": ["Large-cap indices fell about 50% in 2008"]},
+    {"kind": "grow", "title": "₹10,000 each April, after 15 years", "say": "So here are his fifteen Aprils. PPF reaches about ₹2.71 lakh, if 7.1% held throughout. Shares reach about ₹3.49 lakh, if they grew at an assumed 10% a year. The shares figure is before tax, and not guaranteed.", "items": [
+      {"label": "PPF, if 7.1% holds", "value": "₹2.71 lakh", "size": 271, "at": "PPF reaches"},
+      {"label": "Shares, if 10% a year", "value": "₹3.49 lakh", "size": 349, "at": "Shares reach"}], "proof": ["| Deposit each April for 15 years | PPF at 7.1% | Equity at 10% | Equity at 12% |", "| ₹10,000 a year | ₹2.71 lakh | ₹3.49 lakh | ₹4.18 lakh |", "The equity columns are before tax and are not guaranteed"]},
+    {"kind": "versus", "say": "Then he spots something small. The same fund comes in two plans. The direct one has lower yearly fees, because no distributor is paid.", "items": [
+      {"prop": "bill", "label": "Regular plan", "sub": "Higher yearly fees", "at": "two plans"},
+      {"prop": "coins", "label": "Direct plan", "sub": "Lower yearly fees", "mark": "tick", "at": "The direct one"}], "proof": ["Every fund has a \"direct\" plan and a \"regular\" plan", "Direct plans carry lower yearly fees because no distributor is paid"]},
+    {"kind": "steps", "title": "What a gold coin costs you", "say": "His aunt says to buy gold. So he adds up the costs. There's 3% GST, then the seller's premium, then a discount when he sells it back. The price must rise that much before he breaks even.", "items": [
+      {"prop": "gold", "label": "GST", "value": "3%", "at": "3% GST"},
+      {"prop": "shop", "label": "Seller's premium", "at": "the seller's premium"},
+      {"prop": "handover", "label": "Buyback discount", "at": "a discount when"}], "proof": ["3% GST is charged on purchase, plus the seller's premium", "Jewellers and bullion dealers buy back at a discount", "The price has to rise by that much before you break even"]},
+    {"kind": "close", "title": "Mark the money you won't need for years", "sub": "The full chapter is on this page", "say": "How much goes where is your own decision. Today, just work out which money you won't need for years."}
+  ]
+}

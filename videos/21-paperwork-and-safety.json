@@ -1,0 +1,28 @@
+{
+  "chapter": 21,
+  "title": "Paperwork and safety",
+  "scenes": [
+    {"kind": "open", "title": "“You are under arrest”", "sub": "A video call Farah didn't expect", "say": "Farah is making tea when her phone rings. A man on video says she is under arrest. He wants money, right now."},
+    {"kind": "talk", "who": "farah", "name": "Meet Farah", "bubble": "Nobody gets arrested on a video call. Goodbye.", "say": "Farah's hands are shaking, but she knows this trick. No government agency arrests anyone over a video call, or asks for money on one. She hangs up.", "at": "She hangs up", "proof": ["No government agency arrests anyone over a video call, or asks for money on one."]},
+    {"kind": "guard", "title": "Three things to keep secret", "prop": "shield", "label": "Never shared, whoever is asking", "say": "There are three things she always keeps secret. A one-time code, a PIN, and a card's CVV. She won't share them even with someone who says they're from the bank.", "items": [
+      {"prop": "phone_alert", "label": "One-time code (OTP)", "at": "a one-time code"},
+      {"prop": "lock", "label": "PIN", "at": "a PIN"},
+      {"prop": "card", "label": "Card CVV", "at": "a card's CVV"}], "proof": ["Never share an OTP, a PIN or a card's CVV with anyone, including people who say they are from the bank, the police or a courier."]},
+    {"kind": "myth", "wrong": "Enter your UPI PIN to receive the money", "right": "You enter a UPI PIN only to pay, or to check a balance", "prop": "phone_pay", "at": "You enter it only", "say": "Has anyone ever asked for your UPI PIN so that you can receive money? It is never needed for that. You enter it only to pay or to check a balance.", "wrong_at": "asked for your UPI PIN", "proof": ["You enter a UPI PIN only to pay or to check a balance, never to receive money."]},
+    {"kind": "big", "title": "If money is ever taken", "value": "1930", "label": "the national cybercrime helpline", "prop": "phone", "sub": "Then tell your bank", "sub_at": "tell your bank", "say": "And if money is ever taken, call 1930 straight away. Then tell your bank immediately. Speed decides who bears the loss.", "proof": ["Call the national cybercrime helpline, 1930, straight away", "Tell your bank immediately. Speed decides who bears the loss"]},
+    {"kind": "list", "title": "Farah's one list", "prop": "farah", "say": "That night, Farah wonders something else. Could anyone find her accounts if she couldn't help them? So she lists her bank accounts, her insurance, her loans, and where the papers are. She leaves out every password.", "items": [
+      {"label": "Bank accounts and deposits", "at": "her bank accounts"},
+      {"label": "Insurance policies", "at": "her insurance"},
+      {"label": "Loans and cards", "at": "her loans"},
+      {"label": "Where the papers are", "at": "where the papers are"}], "proof": ["Keep a single list of everything you hold, and tell one trusted person where it is.", "Do not write passwords or PINs in it."]},
+    {"kind": "flow", "title": "What a nominee does", "say": "Beside each account she writes its nominee. That's the person the bank pays if she dies. For most assets, they receive it on behalf of the legal heirs.", "items": [
+      {"prop": "bank", "label": "The bank", "at": "Beside each account"},
+      {"prop": "handover", "label": "Pays the nominee", "at": "the person the bank"},
+      {"prop": "heart", "label": "For the legal heirs", "at": "on behalf of"}], "proof": ["A nominee is the person an institution hands the money to. Add one to every account and policy", "For most assets the nominee receives the money on behalf of the legal heirs."]},
+    {"kind": "steps", "title": "A will is simpler than it sounds", "say": "But who finally owns the money? Her will can decide that. She needs no special form. She writes it, and signs it in front of two witnesses, who sign as well.", "items": [
+      {"prop": "paper", "label": "Write it", "at": "She writes it"},
+      {"prop": "signed", "label": "Sign it", "at": "signs it"},
+      {"prop": "handover", "label": "Two witnesses sign", "at": "two witnesses"}], "proof": ["Who finally owns it is decided by your will, or by succession law if there is none.", "No special form or paper is prescribed. It should be signed by you in front of two witnesses, who also sign."]},
+    {"kind": "close", "title": "Start your one list today", "sub": "The full chapter is on this page", "cast": ["joseph", "farah", "kabir"], "say": "Farah tells her brother where the list is, and sleeps well. Start your own list today. One bank account is enough to begin.", "proof": ["tell one trusted person where it is"]}
+  ]
+}

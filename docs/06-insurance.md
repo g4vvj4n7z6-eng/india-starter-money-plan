@@ -88,7 +88,7 @@ What this looks like in real plans:
 
 - **An agent-sold ULIP** (LIC Index Plus, bought offline): 8% of the first year's premium is kept as an allocation charge, 5.5% in years 2 to 5 and 4% after that. The fund charge is 1.35% a year.
 - **A low-cost online ULIP** (HDFC Life Click 2 Invest): no allocation charge, but still 1.35% a year on every fund.
-- **A direct-plan Nifty 50 index fund** charges about 0.1% to 0.3% a year, with no other charges.
+- **A direct-plan Nifty 50 index fund** charged roughly 0.06% to 0.25% a year in 2026, with no other charges. The comparison in [NUMBERS.md](../NUMBERS.md) uses 0.3%, to be on the safe side.
 - **The insurer's own illustration** shows the result. LIC Index Plus turns an 8% fund return into 6.30% a year for the policyholder. Click 2 Invest's illustrations work out to about 5.7% to 6.25% a year on the same 8%.
 - The rules allow charges other than the cost of cover to cut the return by up to 4 percentage points a year for a policy held 5 years, 3 points at 10 years and 2.25 points from 15 years.
 

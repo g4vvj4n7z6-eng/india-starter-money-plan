@@ -1,0 +1,28 @@
+{
+  "chapter": 11,
+  "title": "Starting later",
+  "scenes": [
+    {"kind": "open", "title": "Is 51 too late to start?", "say": "The last school fee is paid. Meena is 51, and at last she can think about herself. Has she left it too late?"},
+    {"kind": "big", "title": "It is not too late", "value": "19.8 more years", "label": "for a woman of 60 in India, on average", "prop": "heart", "say": "In India, a woman of 60 lives another 19.8 years on average. So part of Meena's money still has decades to work.", "proof": ["give a man of 60 another 17.5 years on average, and a woman 19.8", "part of your money has decades left even if you start at 50"]},
+    {"kind": "talk", "who": "meena", "name": "Meet Meena", "bubble": "I'd forgotten all about this deposit!", "prop": "magnifier", "say": "First, she goes hunting at home. She looks for old provident fund accounts, forgotten deposits and lapsed policies.", "proof": ["Old provident fund accounts, forgotten deposits, lapsed policies and shares"]},
+    {"kind": "steps", "title": "The order matters", "say": "She clears expensive debt, then builds an emergency fund. She buys health insurance early, because the waiting periods start only on the day she buys.", "items": [
+      {"prop": "card", "label": "Clear costly debt", "at": "clears expensive debt"},
+      {"prop": "jar", "label": "Emergency fund", "at": "an emergency fund"},
+      {"prop": "hospital", "label": "Health insurance", "at": "She buys health"}], "proof": ["Clear expensive debt", "Build the emergency fund", "the waiting periods start only on the day you buy"]},
+    {"kind": "bars", "title": "Monthly saving for ₹1 crore, at an assumed 10%", "say": "Now she plans for ₹1 crore, at an assumed 10% a year. By 60, that takes ₹56,979 a month. By 65, it takes ₹27,260. It isn't guaranteed, and ₹1 crore will buy less by then.", "items": [
+      {"label": "Stop at 60", "value": "₹56,979", "size": 57, "at": "By 60"},
+      {"label": "Stop at 65", "value": "₹27,260", "size": 27, "strong": true, "at": "By 65"}], "proof": ["Monthly amount needed to reach ₹1 crore at 10% a year, stopping at 60 or at 65", "| 51 | ₹56,979 | ₹27,260 |", "₹1 crore at 65 buys less than it does at 60", "The return is not guaranteed"]},
+    {"kind": "myth", "wrong": "I need big risks to make up lost years", "right": "A big loss now leaves less time to recover", "prop": "trap", "at": "if it goes wrong", "say": "A friend suggests one big bet to catch up. But if it goes wrong, she has less time to recover. Meena says no.", "proof": ["Taking big risks to make up lost years can leave you with less time to recover from a loss"]},
+    {"kind": "flow", "title": "Count what is already coming", "say": "Instead, she counts what's already coming. There's her provident fund, her gratuity, and pay for unused leave. She writes a date beside each one.", "items": [
+      {"prop": "safe", "label": "Provident fund", "at": "her provident fund"},
+      {"prop": "gift", "label": "Gratuity", "at": "her gratuity"},
+      {"prop": "calendar", "label": "Pay for unused leave", "at": "pay for unused"}], "proof": ["Provident fund, gratuity, leave encashment, any property income, and the date each one arrives"]},
+    {"kind": "versus", "say": "Money she'll need within 3 to 5 years generally stays out of shares. A fall just before she stops work is the hardest one to recover from.", "items": [
+      {"prop": "bank", "label": "Needed in 3 to 5 years", "sub": "Generally kept out of shares", "mark": "tick", "at": "within 3 to 5 years"},
+      {"prop": "chart_down", "label": "A fall before you stop", "sub": "The hardest one to recover from", "mark": "cross", "at": "A fall just before"}], "proof": ["Money needed within 3 to 5 years is generally kept out of shares", "A fall just before you stop work is the hardest one to recover from"]},
+    {"kind": "steps", "title": "Some doors only open later", "say": "Some doors only open later. At 60, the Senior Citizens' Savings Scheme pays 8.2% a year, the rate for October to December 2026. At 70, every citizen can get government cover at listed hospitals, up to ₹5 lakh a year, shared by the family's 70-plus members.", "items": [
+      {"prop": "coins", "label": "At 60: savings scheme", "value": "8.2%", "at": "At 60"},
+      {"prop": "hospital", "label": "At 70: hospital cover", "value": "Up to ₹5 lakh", "at": "At 70"}], "proof": ["pays 8.2% a year (rate for October to December 2026), backed by the government", "Every citizen aged 70 or more can get Ayushman Bharat cover", "up to ₹5 lakh a year for hospital treatment in listed hospitals, shared by the members aged 70 or more in one family"]},
+    {"kind": "close", "title": "List everything you already have", "sub": "The full chapter is on this page", "say": "Meena isn't starting from nothing, and you may not be either. Today, write down every account, deposit and policy you already have.", "proof": ["Find what you already have"]}
+  ]
+}

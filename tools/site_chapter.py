@@ -11,6 +11,7 @@ import re
 
 import site_art
 import site_figures
+import site_films
 import site_glossary
 
 CHAPTER_FILE = re.compile(r"^(\d\d)-")
@@ -79,10 +80,12 @@ def chapter_page(name: str, text: str, total: int, numbers: str = "", hints: dic
     body = text[heading.end():].lstrip("\n") if heading else text
     body = timeline(promote_bold_lines(lift_leads(body.replace(BACK_LINK, "", 1))))
     front = f'---\ntitle: "{title.replace(chr(34), chr(39))}"\n---\n\n'
+    film = site_films.film_html(name.removesuffix(".md"), title)
+    shape = " sm-banner--film" if film else ""  # the film's first picture is the chapter's drawing
     banner = (
-        f'<div class="sm-banner sm-tint-{(number - 1) % 4}" data-foldable markdown>\n\n'
+        f'<div class="sm-banner{shape} sm-tint-{(number - 1) % 4}" data-foldable markdown>\n\n'
         f'<div class="sm-banner__text" markdown>\n\n<p class="sm-eyebrow">Chapter {number} of {total}</p>\n\n'
-        f"# {title}\n\n</div>\n\n{site_art.scene(number)}\n\n</div>\n\n"
+        f"# {title}\n\n</div>\n\n{film or site_art.scene(number)}\n\n</div>\n\n"
     )
     extras = "\n\n".join(p for p in (site_figures.facts_html(number), site_figures.chart_html(number)) if p)
     body = site_glossary.add_hints(body, hints or {})

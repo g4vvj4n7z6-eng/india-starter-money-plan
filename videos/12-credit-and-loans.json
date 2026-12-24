@@ -1,0 +1,29 @@
+{
+  "chapter": 12,
+  "title": "Credit and loans",
+  "scenes": [
+    {"kind": "open", "title": "Two numbers on one bill. Which do you pay?", "say": "Kabir's card bill says ₹50,000. Below it sits a much smaller number, the minimum due. Which one would you pay?", "proof": ["A balance of ₹50,000 left unpaid for a year"]},
+    {"kind": "talk", "who": "kabir", "name": "Meet Kabir", "bubble": "The small one keeps my account in order. Right?", "prop": "bill", "say": "Kabir likes the smaller number. It does keep his account in good standing. But the bank charges interest on the rest.", "proof": ["Paying the minimum keeps the account in good standing but charges interest on the rest"]},
+    {"kind": "big", "title": "If nothing is paid for a year", "value": "₹25,500", "label": "added to a balance of ₹50,000", "prop": "card", "say": "About ₹25,500 is what a ₹50,000 balance can add in a year. That's with nothing paid, at 3.5% a month.", "proof": ["A balance of ₹50,000 left unpaid for a year grows by about ₹25,500", "Credit card balance of ₹50,000 at 3.5% a month"]},
+    {"kind": "myth", "wrong": "My new shopping is still interest free", "right": "Only if the last bill was paid in full", "prop": "shop", "at": "It isn't", "say": "He thinks his new shopping is still interest free. It isn't, once he carries a balance. Interest starts on the day he buys.", "proof": ["The interest-free period applies only when the previous bill was paid in full", "Carry a balance and new purchases attract interest from the day you make them"]},
+    {"kind": "flow", "title": "Pay it all, every month", "say": "So Kabir pays the full amount. Then he sets the whole bill to pay itself. Now there's no date to forget.", "items": [
+      {"prop": "bill", "label": "Full amount due", "at": "the full amount"},
+      {"prop": "phone_pay", "label": "Automatic payment", "at": "pay itself"},
+      {"prop": "calendar", "label": "No missed date", "at": "no date to forget"}], "proof": ["Pay the total amount due, not the minimum due", "Setting up automatic payment of the full bill removes the risk of a missed date"]},
+    {"kind": "big", "title": "His credit score", "value": "750", "label": "and above is generally seen as good", "sub": "The scale runs from 300 to 900", "prop": "chart_up", "say": "Lenders generally treat a credit score of 750 or more as good. Kabir wants to get there.", "proof": ["A credit score is a number from 300 to 900 that sums up how you have handled borrowing", "Lenders generally treat 750 and above as good"]},
+    {"kind": "list", "title": "What helps the score", "say": "Four habits help his score. Pay on time. Use less than about 30% of the card's limit. Keep older accounts. Don't apply for lots of credit at once.", "items": [
+      {"label": "Pay on time", "at": "Pay on time"},
+      {"label": "Use under about 30%", "at": "less than about 30%"},
+      {"label": "Keep older accounts", "at": "Keep older accounts"},
+      {"label": "Apply rarely", "at": "don't apply"}], "proof": ["Staying under about 30% of a card's limit is the commonly quoted mark", "Older accounts help", "Many applications in a short time lower it"]},
+    {"kind": "talk", "who": "arjun", "name": "A friend asks", "bubble": "Just sign for my loan. It's only a formality!", "prop": "signed", "say": "Then a friend asks him to guarantee a loan. If the friend stops paying, Kabir is liable for all of it.", "proof": ["makes you fully liable if they stop paying"]},
+    {"kind": "versus", "say": "Kabir says no, so the friend looks at loan apps. Unregistered apps charge extreme rates, and some have harassed borrowers. Stick to lenders registered with the Reserve Bank.", "items": [
+      {"prop": "phone_alert", "label": "Unregistered loan app", "sub": "Extreme rates", "mark": "cross", "at": "Unregistered apps"},
+      {"prop": "bank", "label": "Registered lender", "sub": "On the Reserve Bank's register", "mark": "tick", "at": "lenders registered"}], "proof": ["Borrow only from banks and lenders registered with the Reserve Bank of India", "Unregistered loan apps charge extreme rates and have been known to harass borrowers"]},
+    {"kind": "bars", "title": "What borrowing can cost a year", "say": "Now he asks what loans cost a year. At one large public bank, home loans start from 7.5%. Personal loans run about 10 to 15%. An unpaid card can cost about 45%, and a few cost more.", "items": [
+      {"label": "Home loan", "value": "From 7.5%", "size": 7.5, "at": "home loans"},
+      {"label": "Personal loan", "value": "10 to 15%", "size": 12.5, "at": "Personal loans"},
+      {"label": "Unpaid card", "value": "About 45%", "size": 45, "strong": true, "at": "An unpaid card"}], "proof": ["From 7.5% at the largest public bank", "About 10 to 15% at a large public bank", "Up to about 45% at a large issuer", "some cards charge less and a few charge more"]},
+    {"kind": "close", "title": "Ask for your free credit report", "sub": "The full chapter is on this page", "say": "Today, ask a credit bureau for your free yearly report. Look for any loan or card you don't recognise."}
+  ]
+}

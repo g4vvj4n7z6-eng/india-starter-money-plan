@@ -19,6 +19,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import site_chapter  # noqa: E402
+import site_films  # noqa: E402
 import site_glossary  # noqa: E402
 import site_home  # noqa: E402
 
@@ -61,6 +62,7 @@ def site_only_edits(name: str, text: str) -> str:
     for label, words in FILE_LABELS.items():
         text = text.replace(label, words)
     if name == "index.md":
+        text = re.sub(r"^- Rather watch than read\?.*\n", "- Rather watch than read? Each chapter opens with a short film, one to two minutes long.\n", text, flags=re.M)
         text = text.replace(" Corrections are welcome through issues and pull requests.", "")
     return text
 
@@ -107,13 +109,15 @@ def main() -> int:
             text = text.replace("\n\n", '\n\n<span data-foldable></span>\n\n', 1)
         (OUT / name).write_text(text, encoding="utf-8", newline="\n")
     if ASSETS.is_dir():
-        shutil.copytree(ASSETS, OUT / "assets", ignore=shutil.ignore_patterns("_redirects"))
-        shutil.copy(ASSETS / "_redirects", OUT / "_redirects")
+        shutil.copytree(ASSETS, OUT / "assets", ignore=shutil.ignore_patterns("_redirects", "_headers"))
+        for name in ("_redirects", "_headers"):
+            shutil.copy(ASSETS / name, OUT / name)
+    films = site_films.copy_films(OUT)
     missing = missing_from_nav([target_name(s.name) for s in sources])
     if missing:
         print("Add these pages to the nav in mkdocs.yml: " + ", ".join(missing), file=sys.stderr)
         return 1
-    print(f"Wrote {len(sources)} pages to {OUT.name}/")
+    print(f"Wrote {len(sources)} pages and {films} films to {OUT.name}/")
     return 0
 
 

@@ -62,6 +62,7 @@ Supporting pages:
 - Chapters 12 to 21 are reference for when you need them.
 - Chapter 22 is worth reading before any money decision that looks like a shortcut.
 - Chapter 23 is the page to come back to each year.
+- Rather watch than read? The website version has a short film for each chapter, one to two minutes long. The scripts are in the [videos folder](videos/README.md).
 
 ## Licence
 

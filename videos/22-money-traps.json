@@ -1,0 +1,27 @@
+{
+  "chapter": 22,
+  "title": "Money traps",
+  "scenes": [
+    {"kind": "open", "title": "87.7% of them lost money", "sub": "Futures and options traders, 2025-26", "say": "The market regulator, SEBI, studied people who trade futures and options. In 2025-26, 87.7% of them lost money.", "proof": ["SEBI, the market regulator, studied trading records covering about 90% of individual F&O traders", "In 2025-26, 87.7% lost money"]},
+    {"kind": "talk", "who": "arjun", "name": "Meet Arjun", "bubble": "He made it in one afternoon. Why not me?", "prop": "phone", "say": "Arjun is 26, and a friend has just sent him a screenshot of a winning trade. It looks so easy."},
+    {"kind": "bars", "title": "Who lost money", "say": "Those trades are bets on where a price will go. Among traders under 30, 89% lost. Buying and selling shares within one day went badly too. Across all ages, 71% lost in 2022-23.", "items": [
+      {"label": "Futures, options: under 30", "value": "89%", "size": 89, "strong": true, "at": "Among traders under 30"},
+      {"label": "Same-day trades, all ages", "value": "71%", "size": 71, "at": "71% lost"}], "proof": ["contracts that bet on where a share or an index will go", "89% of them lost", "71% of individual intraday traders lost money in 2022-23"]},
+    {"kind": "versus", "say": "So Arjun looks at a paid tip group. It shows only its winning trades. It is selling to him, not advising him. Only a SEBI-registered adviser or analyst may charge for tips.", "items": [
+      {"prop": "phone_alert", "label": "Only shows its wins", "sub": "Selling, not advising", "mark": "cross", "at": "shows only its winning"},
+      {"prop": "magnifier", "label": "Registered with SEBI", "sub": "Check the name before paying", "mark": "tick", "at": "Only a SEBI-registered"}], "proof": ["Only a SEBI-registered investment adviser or research analyst may give advice or tips for a fee.", "A group that shows only its winning trades", "is selling to you, not advising you", "before paying or acting"]},
+    {"kind": "big", "title": "What about crypto?", "value": "30%", "label": "flat tax on gains, plus surcharge and cess", "prop": "coins", "sub": "A loss can't offset other income", "sub_at": "A loss can't", "say": "His cousin says crypto. Gains are taxed at a flat 30%, plus surcharge and cess. A loss can't be set against other income. And no Indian regulator protects him.", "proof": ["No Indian regulator protects you.", "Gains are taxed at a flat 30%, plus surcharge and cess.", "A crypto loss cannot be set off against any other income"]},
+    {"kind": "myth", "wrong": "Fixed returns, well above the bank, no risk", "right": "That is the mark of a scam", "prop": "trap", "at": "the mark of a scam", "say": "Then a neighbour offers fixed returns, well above bank rates, with no risk at all. That is the mark of a scam.", "proof": ["An offer of fixed returns well above bank deposit rates, with \"no risk\", is the mark of a scam."]},
+    {"kind": "flow", "title": "The “no-cost” phone", "say": "What about a new phone on a no-cost EMI? At one large bank, that still means a processing fee of ₹99 to ₹699 plus GST. There's 18% GST on the interest part too.", "items": [
+      {"prop": "phone", "label": "“No-cost” EMI", "at": "a no-cost EMI"},
+      {"prop": "bill", "value": "₹99 to ₹699", "label": "Fee, plus GST", "at": "a processing fee"},
+      {"prop": "calculator", "value": "18% GST", "label": "On the interest part", "at": "18% GST"}], "proof": ["In one large bank's current terms", "a processing fee of ₹99 to ₹699 plus GST", "18% GST on the interest part"]},
+    {"kind": "list", "title": "Arjun's questions", "prop": "arjun", "say": "By evening, Arjun has four questions for any offer. Who regulates this? What does it cost each year, in rupees? Can I get my money out? Who is paid when I say yes?", "items": [
+      {"label": "Who regulates this?", "at": "Who regulates"},
+      {"label": "Cost each year, in rupees?", "at": "What does it cost"},
+      {"label": "Can I get my money out?", "at": "Can I get"},
+      {"label": "Who is paid if I say yes?", "at": "Who is paid"}], "proof": ["Who regulates this, and is the seller registered?", "What does it cost each year, in rupees?", "Can I get my money out, when, and at what cost?", "Who is paid when I say yes?"]},
+    {"kind": "talk", "who": "arjun", "bubble": "Would I still do this in a week?", "prop": "clock", "say": "And there's one more to ask. Would I still do this if I waited a week? Urgency is a sales tool.", "at": "Would I still", "proof": ["Would I still do this if I waited a week?", "Urgency is a sales tool."]},
+    {"kind": "close", "title": "Give it a week", "sub": "The full chapter is on this page", "cast": ["farah", "arjun", "meena"], "say": "Arjun writes back to his friend. Well done, but I'll pass. If someone is rushing you today, give it a week."}
+  ]
+}

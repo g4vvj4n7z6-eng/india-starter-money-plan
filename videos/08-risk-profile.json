@@ -1,0 +1,28 @@
+{
+  "chapter": 8,
+  "title": "Risk profile",
+  "scenes": [
+    {"kind": "open", "title": "How much could you watch disappear?", "say": "How much money could you watch disappear, without doing anything about it?"},
+    {"kind": "talk", "who": "joseph", "name": "Meet Joseph", "bubble": "A 40% fall? I'd sit through it.", "say": "Joseph stops work in four years. He says a 40% fall in his shares wouldn't bother him.", "proof": ["Saying you can sit through a 40% fall"]},
+    {"kind": "big", "title": "Now say it in rupees", "value": "₹4 lakh", "label": "gone, from a holding of ₹10 lakh", "prop": "chart_down", "say": "So let's say it in rupees. He holds ₹10 lakh, so he pictures ₹4 lakh of it gone. Suddenly he goes quiet.", "proof": ["different from watching ₹4 lakh of a ₹10 lakh holding disappear"]},
+    {"kind": "steps", "title": "Your risk profile has three pieces", "say": "A risk profile has three pieces. There's how much loss his life can absorb. There's how much he can watch without selling. And there's how much return his goals need.", "items": [
+      {"prop": "shield", "label": "What life can absorb", "at": "his life can absorb"},
+      {"prop": "heart", "label": "What he can watch", "at": "he can watch"},
+      {"prop": "house", "label": "What his goals need", "at": "his goals need"}], "proof": ["How much loss can your situation absorb?", "How much loss can you watch without selling?", "How much return do your goals require?"]},
+    {"kind": "versus", "say": "Someone just starting work usually has decades of earning ahead. Joseph has four years. With the date so close, his life can absorb less.", "items": [
+      {"prop": "cap", "label": "Just starting work", "sub": "Decades of earning ahead", "at": "decades of earning"},
+      {"prop": "clock", "label": "Close to stopping", "sub": "Less time to absorb a loss", "at": "four years"}], "proof": ["Capacity is usually highest early in working life", "decades of earning ahead", "It falls as the date you need the money comes closer"]},
+    {"kind": "myth", "wrong": "I feel brave, so I can take more risk", "right": "The lowest of the three sets the limit", "prop": "scales", "at": "the lowest one", "say": "So which piece wins? It isn't the bravest one. When the three disagree, the lowest one sets the limit.", "proof": ["When the three disagree, the lowest one sets the limit"]},
+    {"kind": "bars", "title": "Risk to the money you put in", "say": "Now he checks what he owns. A fixed deposit is very low risk, within the deposit insurance of ₹5 lakh. Gold carries high risk. A single company's share is very high risk, and it can go to zero.", "items": [
+      {"label": "Fixed deposit", "value": "Very low", "size": 1, "at": "A fixed deposit"},
+      {"label": "Physical gold", "value": "High", "size": 4, "at": "Gold carries"},
+      {"label": "One company's share", "value": "Very high", "size": 5, "strong": true, "at": "A single company"}], "proof": ["Very low, within the ₹5 lakh deposit insurance", "High; silver swings more than gold", "A single company can go to zero"]},
+    {"kind": "big", "title": "When will you need it?", "value": "3 to 5 years", "label": "Needed this soon? Usually not in shares", "prop": "calendar", "say": "Money needed within about 3 to 5 years is generally kept out of shares, whatever your profile.", "proof": ["Money needed within about 3 to 5 years is generally kept out of equity, whatever the profile"]},
+    {"kind": "talk", "who": "joseph", "bubble": "Soon money stays steady. Later money can wait.", "prop": "bank", "say": "So Joseph changes his mind. What he'll need soon stays out of shares. Only money for much later goes in."},
+    {"kind": "flow", "title": "Many people start small", "say": "And if you've never lived through a big fall? Many people begin with a smaller part in shares. Once they've seen a real fall, they raise it.", "items": [
+      {"prop": "sprout", "label": "Begin smaller", "at": "begin with a smaller"},
+      {"prop": "chart_down", "label": "See a real fall", "at": "a real fall"},
+      {"prop": "tree", "label": "Then raise it", "at": "they raise it"}], "proof": ["Many people begin with a smaller equity share and raise it once they have seen one"]},
+    {"kind": "close", "title": "Say your fall in rupees", "sub": "The full chapter is on this page", "say": "Today, try Joseph's test. Turn a 40% fall into rupees of your own. Then ask, honestly, what you would do.", "proof": ["Saying you can sit through a 40% fall"]}
+  ]
+}

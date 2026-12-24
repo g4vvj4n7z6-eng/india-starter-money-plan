@@ -1,0 +1,31 @@
+{
+  "chapter": 13,
+  "title": "Renting a home",
+  "scenes": [
+    {"kind": "open", "title": "The rent is ₹30,000. What do you need on day one?", "say": "A flat is listed at ₹30,000 a month. How much would you need on the first day?", "proof": ["For a home at ₹30,000 a month with a three-month deposit"]},
+    {"kind": "talk", "who": "meena", "name": "Meet Meena", "bubble": "It's ten minutes from my daughter. I love it.", "prop": "flats", "say": "This is Meena. She wants to live near her daughter, and this flat is close."},
+    {"kind": "split", "title": "₹1,50,000 on the first day", "say": "On day one she needs ₹1,50,000. The deposit here is three months' rent, though that differs by city. Then comes the first month's rent, and the broker's fee.", "items": [
+      {"prop": "safe", "size": 90, "value": "₹90,000", "label": "Deposit, refundable", "strong": true, "at": "The deposit"},
+      {"prop": "house", "size": 30, "value": "₹30,000", "label": "First month's rent", "at": "first month's rent"},
+      {"prop": "handover", "size": 30, "value": "₹30,000", "label": "Broker", "at": "the broker's fee"}], "proof": ["| Security deposit | ₹90,000 | Refundable. Customs differ widely by city |", "| First month's rent | ₹30,000 |", "About a month's rent is common where a broker is used", "| On the first day | ₹1,50,000 |"]},
+    {"kind": "myth", "wrong": "Pay a little now and I'll hold it for you", "right": "Never pay for a home you haven't entered", "prop": "phone_alert", "at": "Meena won't", "say": "Then a cheaper flat pops up online. The owner can't meet, but wants a booking amount today. Meena won't pay for a home she hasn't entered.", "proof": ["Never pay a \"booking\", \"holding\" or \"visit\" amount for a home you have not entered", "a low rent and a reason why you cannot visit yet"]},
+    {"kind": "steps", "title": "Test, check, then pay", "say": "At the first flat, she tests the taps and locks. She matches the name on the electricity bill to the owner's identity card. Then she pays by bank transfer to the owner's own account.", "items": [
+      {"prop": "key", "label": "See it and test it", "at": "tests the taps"},
+      {"prop": "magnifier", "label": "Check who owns it", "at": "matches the name"},
+      {"prop": "bank", "label": "Pay the owner's account", "at": "by bank transfer"}], "proof": ["Ask for a recent electricity or property tax bill, or the sale deed, with the owner's name, and match it to their identity card", "Pay by bank transfer to the owner's own account"]},
+    {"kind": "big", "title": "Why this odd number?", "value": "11 months", "label": "is how long many agreements run", "prop": "signed", "say": "Her agreement runs for 11 months, like many others. Under the central law, a lease for more than one year must be registered. In Maharashtra, every agreement must be registered.", "proof": ["Why so many run for 11 months", "a lease must be registered if it is for more than one year", "Every agreement there must be written and registered, whatever its length"]},
+    {"kind": "list", "title": "Read these before signing", "prop": "paper", "say": "Before signing, she checks how much the rent will rise. She checks what can be cut from the deposit. She asks what leaving early costs, and who pays for repairs.", "items": [
+      {"label": "The yearly rise", "at": "the rent will rise"},
+      {"label": "Cuts from the deposit", "at": "cut from the deposit"},
+      {"label": "Leaving early", "at": "leaving early"},
+      {"label": "Who pays for repairs", "at": "pays for repairs"}], "proof": ["the percentage it rises on renewal", "what can be cut from it", "Whether you owe rent for the rest of a fixed period if you leave early", "Who pays for what"]},
+    {"kind": "versus", "say": "Could the owner just change the locks one day? No, he has to go through the law. And Meena must keep paying her rent.", "items": [
+      {"prop": "lock", "label": "Changing the locks", "sub": "Not allowed", "mark": "cross", "at": "change the locks"},
+      {"prop": "court", "label": "Going through the law", "sub": "How a tenant can be removed", "mark": "tick", "at": "through the law"}], "proof": ["someone in settled possession can be removed only through the law, so changing the locks to force you out is not allowed", "Simply stopping rent over a dispute can give the landlord a case against you"]},
+    {"kind": "flow", "title": "Getting the deposit back", "say": "When she moves out, her photos from the first day help. They walk round together. She tries to settle the deposit at the same meeting as the keys.", "items": [
+      {"prop": "phone", "label": "Photos, first and last day", "at": "her photos"},
+      {"prop": "magnifier", "label": "Inspect it together", "at": "walk round"},
+      {"prop": "coins", "label": "Deposit with the keys", "at": "settle the deposit"}], "proof": ["on the day you move in and the day you leave", "Meet for a joint inspection", "Try to settle the deposit at the same meeting as the keys"]},
+    {"kind": "close", "title": "Find your agreement today", "sub": "The full chapter is on this page", "say": "If you rent, find your agreement today. Read what it says about your deposit, and how soon it comes back."}
+  ]
+}

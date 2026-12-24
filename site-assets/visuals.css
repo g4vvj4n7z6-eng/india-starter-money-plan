@@ -47,6 +47,16 @@
 .md-typeset .sm-banner h1 { margin: 0; font-size: clamp(1.7rem, 3.6vw, 2.5rem); }
 .md-typeset .sm-banner .sm-eyebrow { background: var(--sm-surface); }
 
+/* Films. */
+.md-typeset .sm-film { display: block; width: auto; max-width: none; margin: 0 0 1.6rem; text-align: left; }
+.md-typeset .sm-film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 22px; background: var(--sm-panel, #0f5c4d); box-shadow: var(--sm-shadow); }
+.md-typeset .sm-film figcaption { max-width: none; margin: 0.6rem 0 0; font-size: 0.72rem; font-style: normal; text-align: left; color: var(--md-default-fg-color--light); }
+.md-typeset .sm-film figcaption strong { color: var(--md-default-fg-color); }
+
+.md-typeset .sm-banner--film { grid-template-columns: 1fr; gap: 0; padding: 0 1.1rem; }
+.md-typeset .sm-banner--film .sm-banner__text { padding: 1.3rem 0.7rem 1rem; }
+.md-typeset .sm-banner--film .sm-film { margin: 0; padding: 0 0 1rem; }
+
 /* Key figures. */
 .md-typeset ul.sm-facts:not([hidden]) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem; margin: 1.4rem 0; padding: 0; list-style: none; }
 .md-typeset .sm-facts .sm-fact {
