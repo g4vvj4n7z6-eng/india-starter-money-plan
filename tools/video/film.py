@@ -348,7 +348,7 @@ def _guard(s: Scene) -> None:
     s.title()
     items, times = s.data["items"], s.item_times()
     s.ground(870, 1090, 700)
-    s.pop(s.picture(s.data["prop"], 1440, 874, 600), s.start + 0.3, 0.7)
+    s.pop(s.picture(s.data["prop"], 1440, 874, 520 if s.data.get("title") else 600), s.start + 0.3, 0.7)
     top = 250 if s.data.get("title") else 130
     pitch = min(200, (880 - top) // len(items))
     for n, (item, at) in enumerate(zip(items, times)):
