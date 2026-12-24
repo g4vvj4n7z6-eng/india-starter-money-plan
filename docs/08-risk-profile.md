@@ -4,6 +4,8 @@
 
 Your risk profile decides the part of this guide that is left open: how much goes into funds, shares and metal. It has three pieces, and they do not always agree.
 
+## The three pieces
+
 | Piece | The question | What drives it |
 |---|---|---|
 | Capacity | How much loss can your situation absorb? | Age, years until the money is needed, income stability, dependants, debts, size of the emergency fund |
@@ -15,7 +17,7 @@ Your risk profile decides the part of this guide that is left open: how much goe
 - When the three disagree, the lowest one sets the limit. High capacity does not help if you sell at the bottom.
 - Money needed within about 3 to 5 years is generally kept out of equity, whatever the profile.
 
-**How each part of the plan sits on the risk scale**
+## How each part of the plan sits on the risk scale
 
 | Part | Risk to the amount you put in | Other risks |
 |---|---|---|
@@ -27,7 +29,7 @@ Your risk profile decides the part of this guide that is left open: how much goe
 | Shares | Very high | A single company can go to zero |
 | Physical gold and silver | High; silver swings more than gold | Earns no income; costs to buy, store and sell |
 
-**Ways to find out your profile**
+## Ways to find out your profile
 
 - Every mutual fund carries a SEBI riskometer with six levels, from Low to Very High. It rates the fund, not you, but it shows what you are taking on.
 - SEBI-registered investment advisers are required to assess a client's risk profile before recommending anything. Many fund houses and brokers offer free questionnaires that do a simpler version.

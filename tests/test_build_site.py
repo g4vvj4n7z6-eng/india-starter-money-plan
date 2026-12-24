@@ -42,11 +42,34 @@ def test_file_name_labels_become_words():
 
 def test_chapter_page_keeps_title_and_gets_label():
     text = "# Your first salary\n\n[Back to the guide](index.md)\n\nBody."
-    out = build_site.chapter_page("03-first-salary.md", text, 19)
+    out = build_site.site_chapter.chapter_page("03-first-salary.md", text, 19)
     assert out.startswith('---\ntitle: "Your first salary"\n---')
     assert "Chapter 3 of 19" in out
     assert "Back to the guide" not in out
 
 
 def test_non_chapter_page_untouched():
-    assert build_site.chapter_page("NUMBERS.md", "# The numbers", 19) == "# The numbers"
+    assert build_site.site_chapter.chapter_page("NUMBERS.md", "# The numbers", 19) == "# The numbers"
+
+
+def test_every_chapter_has_art_facts_and_matching_proofs():
+    root = build_site.ROOT
+    numbers = (root / "NUMBERS.md").read_text(encoding="utf-8")
+    for path in sorted((root / "docs").glob("[0-9][0-9]-*.md")):
+        number = int(path.name[:2])
+        text = path.read_text(encoding="utf-8")
+        assert build_site.site_chapter.site_art.scene(number), path.name
+        assert len(build_site.site_chapter.site_figures.FACTS[number]) == 3, path.name
+        assert build_site.site_chapter.site_figures.missing_proofs(number, text, numbers) == [], path.name
+
+
+def test_lead_is_lifted_only_when_it_ends_a_phrase():
+    lift = build_site.site_chapter.lift_leads
+    assert lift("- **Pay on time.** A missed") == "- **Pay on time**{ .sm-lead } A missed"
+    assert lift("- **Start, then raise** with") == "- **Start, then raise** with"
+
+
+def test_calendar_table_becomes_timeline():
+    table = "| When | What |\n|---|---|\n| 31 July | File the return |\n\nAfter."
+    out = build_site.site_chapter.timeline(table)
+    assert "sm-step__when\">31 July<" in out and "File the return" in out and "| When |" not in out

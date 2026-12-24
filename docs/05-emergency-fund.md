@@ -2,12 +2,15 @@
 
 [Back to the guide](../README.md)
 
-- Money set aside for a lost job, a medical bill the insurer does not pay, or an urgent repair. It is built before any investing and refilled after it is used.
+Money set aside for a lost job, a medical bill the insurer does not pay, or an urgent repair. It is built before any investing and refilled after it is used.
+
+## How big, and how reachable
+
 - The usual size is 3 to 6 months of spending. People with irregular income or dependants often hold more.
 - It has to be safe and reachable within a day or two. The return matters least.
 - That rules out everything in the [investing chapter](07-investing.md): PPF is locked, shares and equity funds can be down on the day you need them, and metal sells at a discount.
 
-Three common places to keep it:
+## Where to keep it
 
 | Where | How fast you get it | Indicative return | Safety |
 |---|---|---|---|
@@ -17,7 +20,7 @@ Three common places to keep it:
 
 Interest and gains from all three are taxed at your slab rate.
 
-**Liquid funds, and keeping the money out of sight**
+## Liquid funds, and keeping the money out of sight
 
 - A liquid fund lends for very short periods, up to 91 days, to banks, companies and the government. Its value rises a little almost every day.
 - Money in a liquid fund does not show in your bank or UPI balance, and getting it back takes a working day. That delay is what stops it being spent casually.

@@ -53,8 +53,8 @@ A goal without a date cannot be planned for, and money without a goal tends to g
 11. [Buying a home](12-buying-a-home.md).
 12. [Buying a car](13-buying-a-car.md).
 13. [Higher studies and education loans](14-higher-studies.md).
-15. [Travel and foreign money](15-travel-and-foreign-money.md).
-14. [Life events](16-life-events.md).
+14. [Travel and foreign money](15-travel-and-foreign-money.md).
+15. [Life events](16-life-events.md).
 16. [Paperwork and safety](17-paperwork-and-safety.md).
 17. [Money traps](18-money-traps.md).
 18. [Yearly routine](19-yearly-routine.md).

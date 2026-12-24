@@ -18,14 +18,13 @@ import shutil
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import site_chapter  # noqa: E402
 import site_home  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "site_src"
 ROOT_PAGES = ["README.md", "NUMBERS.md", "SELF-INTERVIEW.md", "SOURCES.md"]
 ASSETS = ROOT / "site-assets"
-BACK_LINK = "[Back to the guide](index.md)\n\n"
-CHAPTER_FILE = re.compile(r"^(\d\d)-")
 LICENCE_URL = "https://creativecommons.org/licenses/by/4.0/"
 LINK = re.compile(r"\]\(([^)\s#]*)(#[^)\s]*)?\)")
 
@@ -73,19 +72,6 @@ def material_icons() -> pathlib.Path:
     return pathlib.Path(material.__file__).parent / "templates" / ".icons" / "material"
 
 
-def chapter_page(name: str, text: str, total: int) -> str:
-    """Drop the GitHub-only back link and label the page with its chapter number."""
-    match = CHAPTER_FILE.match(name)
-    if not match:
-        return text
-    text = text.replace(BACK_LINK, "", 1)
-    heading = re.search(r"^# (.+)$", text, re.M)
-    title = heading.group(1).strip().replace('"', "'") if heading else name
-    front = f'---\ntitle: "{title}"\n---\n\n'
-    label = f'<p class="sm-eyebrow">Chapter {int(match.group(1))} of {total}</p>\n\n'
-    return front + label + text
-
-
 def missing_from_nav(names: list[str]) -> list[str]:
     """Pages that exist but are not listed in mkdocs.yml, so they would be unreachable."""
     config = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
@@ -101,6 +87,7 @@ def main() -> int:
         shutil.rmtree(OUT)
     OUT.mkdir()
     sources = [ROOT / p for p in ROOT_PAGES] + chapters
+    numbers = (ROOT / "NUMBERS.md").read_text(encoding="utf-8")
     for src in sources:
         if not src.is_file():
             print(f"Missing page: {src.name}", file=sys.stderr)
@@ -110,7 +97,9 @@ def main() -> int:
         if name == "index.md":
             text = site_home.build_home(text, material_icons())
         text = site_only_edits(name, rewrite_links(text))
-        text = chapter_page(name, text, len(chapters))
+        text = site_chapter.chapter_page(name, text, len(chapters), numbers)
+        if name == "NUMBERS.md":
+            text = text.replace("\n\n", '\n\n<span data-foldable></span>\n\n', 1)
         (OUT / name).write_text(text, encoding="utf-8", newline="\n")
     if ASSETS.is_dir():
         shutil.copytree(ASSETS, OUT / "assets")

@@ -40,6 +40,10 @@ extra:
 
 extra_css:
   - assets/extra.css
+  - assets/visuals.css
+
+extra_javascript:
+  - assets/folds.js
 
 markdown_extensions:
   - tables

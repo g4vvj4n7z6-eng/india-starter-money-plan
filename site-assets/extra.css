@@ -265,7 +265,6 @@ body {
   .md-typeset .sm-button--primary:hover { background: var(--sm-green-2); }
 }
 
-.md-typeset .sm-hero__stats { display: grid; gap: 0.8rem; }
 .md-typeset .sm-stat {
   display: grid;
   gap: 0.15rem;
@@ -274,7 +273,6 @@ body {
   background: var(--md-default-bg-color);
   border: 1px solid var(--sm-border);
 }
-.md-typeset .sm-stat:nth-child(2) { margin-left: 1.4rem; }
 .md-typeset .sm-stat__value { font-size: 1.45rem; font-weight: 800; letter-spacing: -0.03em; color: var(--md-primary-fg-color); line-height: 1.15; }
 .md-typeset .sm-stat__label { font-size: 0.74rem; color: var(--md-default-fg-color--light); line-height: 1.45; }
 
@@ -308,8 +306,7 @@ body {
 .md-typeset .sm-card {
   display: grid;
   align-content: start;
-  gap: 0.25rem;
-  padding: 1.1rem 1.15rem 1.2rem;
+  overflow: hidden;
   border-radius: 18px;
   background: var(--sm-surface);
   border: 1px solid var(--sm-border);
@@ -356,24 +353,20 @@ body {
 
 /* Gentle first-load entrance on the home page only. */
 @keyframes sm-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-.md-typeset .sm-hero__copy > *, .md-typeset .sm-stat { animation: sm-rise 520ms var(--sm-ease-out) both; }
+.md-typeset .sm-hero__copy > *, .md-typeset .sm-hero__art { animation: sm-rise 520ms var(--sm-ease-out) both; }
 .md-typeset .sm-hero__copy > :nth-child(2) { animation-delay: 40ms; }
 .md-typeset .sm-hero__copy > :nth-child(3) { animation-delay: 80ms; }
 .md-typeset .sm-hero__copy > :nth-child(4) { animation-delay: 120ms; }
 .md-typeset .sm-hero__copy > :nth-child(5) { animation-delay: 160ms; }
-.md-typeset .sm-stat:nth-child(1) { animation-delay: 140ms; }
-.md-typeset .sm-stat:nth-child(2) { animation-delay: 200ms; }
-.md-typeset .sm-stat:nth-child(3) { animation-delay: 260ms; }
 
 @media (prefers-reduced-motion: reduce) {
-  .md-typeset .sm-hero__copy > *, .md-typeset .sm-stat { animation: none; }
+  .md-typeset .sm-hero__copy > *, .md-typeset .sm-hero__art { animation: none; }
   .md-typeset .sm-card, .md-typeset .sm-button { transition: background-color 180ms ease, border-color 180ms ease; }
   .md-typeset .sm-card:hover { transform: none; }
 }
 
 @media screen and (max-width: 59.9375em) {
   .md-typeset .sm-hero { grid-template-columns: 1fr; padding: 1.8rem 1.3rem; gap: 1.6rem; border-radius: 22px; }
-  .md-typeset .sm-stat:nth-child(2) { margin-left: 0; }
   .md-typeset .sm-home-rest { padding: 0.2rem 1.1rem 1rem; }
   .md-typeset h1 { font-size: 1.9rem; }
 }

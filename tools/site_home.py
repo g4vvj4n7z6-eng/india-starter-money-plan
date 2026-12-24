@@ -11,6 +11,8 @@ import pathlib
 import re
 from dataclasses import dataclass
 
+import site_art
+
 ROW = re.compile(r"^\| (\d+) \| \[(.+?)\]\(docs/([^)]+)\.md\) \| (.+?) \|\s*$")
 
 STAGES: tuple[tuple[str, str, range], ...] = (
@@ -20,14 +22,6 @@ STAGES: tuple[tuple[str, str, range], ...] = (
     ("When life changes", "Events, paperwork and the traps worth knowing early.", range(16, 19)),
     ("Every year", "The routine to come back to, and the workings behind the guide.", range(19, 20)),
 )
-
-ICONS: dict[int, str] = {
-    1: "sprout", 2: "briefcase-outline", 3: "cash", 4: "bank-outline", 5: "lifebuoy",
-    6: "shield-check-outline", 7: "chart-line", 8: "scale-balance", 9: "receipt-text-outline",
-    10: "beach", 11: "credit-card-outline", 12: "home-outline", 13: "car-outline",
-    14: "school-outline", 15: "airplane", 16: "heart-outline", 17: "file-document-outline",
-    18: "alert-octagon-outline", 19: "calendar-check-outline",
-}
 
 EXTRA_CARDS: tuple[tuple[str, str, str, str], ...] = (
     ("NUMBERS", "The numbers", "Every worked figure, with the formulas.", "calculator-variant-outline"),
@@ -70,14 +64,22 @@ def icon_svg(icons_dir: pathlib.Path, name: str) -> str:
     return path.read_text(encoding="utf-8").strip() if path.is_file() else ""
 
 
-def card(href: str, eyebrow: str, title: str, summary: str, icon: str) -> str:
+def chapter_card(chapter: Chapter) -> str:
     return (
-        f'<a class="sm-card" href="{href}/">'
+        f'<a class="sm-card sm-tint-{(chapter.number - 1) % 4}" href="{chapter.slug}/">'
+        f'<span class="sm-card__art">{site_art.scene(chapter.number)}</span>'
+        f'<span class="sm-card__body"><span class="sm-card__eyebrow">Chapter {chapter.number}</span>'
+        f'<span class="sm-card__title">{html.escape(chapter.title)}</span>'
+        f'<span class="sm-card__text">{html.escape(chapter.summary)}</span></span></a>'
+    )
+
+
+def reference_card(slug: str, title: str, text: str, icon: str) -> str:
+    return (
+        f'<a class="sm-card sm-card--plain" href="{slug}/"><span class="sm-card__body">'
         f'<span class="sm-card__icon" aria-hidden="true">{icon}</span>'
-        f'<span class="sm-card__eyebrow">{html.escape(eyebrow)}</span>'
         f'<span class="sm-card__title">{html.escape(title)}</span>'
-        f'<span class="sm-card__text">{html.escape(summary)}</span>'
-        "</a>"
+        f'<span class="sm-card__text">{html.escape(text)}</span></span></a>'
     )
 
 
@@ -85,13 +87,9 @@ def stage_sections(chapters: list[Chapter], icons_dir: pathlib.Path) -> str:
     total = len(chapters)
     blocks = []
     for name, blurb, numbers in STAGES:
-        cards = [
-            card(c.slug, f"Chapter {c.number}", c.title, c.summary, icon_svg(icons_dir, ICONS.get(c.number, "")))
-            for c in chapters
-            if c.number in numbers
-        ]
+        cards = [chapter_card(c) for c in chapters if c.number in numbers]
         if name == "Every year":
-            cards += [card(slug, "Reference", title, text, icon_svg(icons_dir, icon)) for slug, title, text, icon in EXTRA_CARDS]
+            cards += [reference_card(slug, title, text, icon_svg(icons_dir, icon)) for slug, title, text, icon in EXTRA_CARDS]
         if not cards:
             continue
         first, last = numbers.start, min(numbers.stop - 1, total)
@@ -100,7 +98,7 @@ def stage_sections(chapters: list[Chapter], icons_dir: pathlib.Path) -> str:
             '<section class="sm-stage">'
             f'<div class="sm-stage__head"><p class="sm-stage__span">{span}</p>'
             f"<h2>{html.escape(name)}</h2><p>{html.escape(blurb)}</p></div>"
-            f'<div class="sm-cards">{"".join(cards)}</div>'
+            f'<div class="sm-cards sm-cards--{len(cards)}">{"".join(cards)}</div>'
             "</section>"
         )
     return "\n".join(blocks)
@@ -134,8 +132,9 @@ def hero(chapter_count: int, checked: str) -> str:
         "</div>"
         f'<p class="sm-hero__meta">{html.escape(checked)} · every figure has a listed source</p>'
         "</div>"
-        f'<div class="sm-hero__stats" aria-label="Examples from the guide">{stats}</div>'
+        f'<div class="sm-hero__art">{site_art.hero_scene()}</div>'
         "</section>"
+        f'<div class="sm-stats" aria-label="Examples from the guide">{stats}</div>'
     )
 
 

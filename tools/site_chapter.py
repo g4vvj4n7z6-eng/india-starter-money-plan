@@ -1,0 +1,75 @@
+"""Turn a chapter's Markdown into its website layout.
+
+The text itself is unchanged. The site adds an illustrated banner, key figures
+and a chart, puts the bold opening of a bullet on its own line so lists can be
+skimmed, and shows the yearly calendar as a timeline.
+"""
+
+from __future__ import annotations
+
+import re
+
+import site_art
+import site_figures
+
+CHAPTER_FILE = re.compile(r"^(\d\d)-")
+BACK_LINK = "[Back to the guide](index.md)\n\n"
+HEADING = re.compile(r"^# (.+)$", re.M)
+LEAD = re.compile(r"^(\s*)- \*\*([^*]+[.:?])\*\* (?=\S)", re.M)
+BOLD_LINE = re.compile(r"^\*\*([^*]+)\*\*$", re.M)
+CALENDAR = re.compile(r"^\| When \| What \|\n\|[-| ]+\|\n((?:\|.*\|\n)+)", re.M)
+
+
+def lift_leads(text: str) -> str:
+    """'- **Lead.** rest' becomes a bullet whose lead sits on its own line."""
+
+    def fix(match: re.Match) -> str:
+        indent, lead = match.groups()
+        return f'{indent}- **{lead.rstrip(".:")}**{{ .sm-lead }} '
+
+    return LEAD.sub(fix, text)
+
+
+def promote_bold_lines(text: str) -> str:
+    """Chapters without sections use bold lines as headings; make them real ones."""
+    return text if "\n## " in text else BOLD_LINE.sub(r"## \1", text)
+
+
+def timeline(text: str) -> str:
+    """Show the 'When / What' calendar table as a timeline."""
+
+    def build(match: re.Match) -> str:
+        steps = []
+        for row in match.group(1).strip().splitlines():
+            when, what = (cell.strip() for cell in row.strip("|").split("|", 1))
+            steps.append(
+                '<div class="sm-step" markdown>\n\n'
+                f'<p class="sm-step__when">{when}</p>\n\n{what.rstrip("|").strip()}\n\n</div>'
+            )
+        return '<div class="sm-timeline" markdown>\n\n' + "\n\n".join(steps) + "\n\n</div>\n"
+
+    return CALENDAR.sub(build, text, count=1)
+
+
+def chapter_page(name: str, text: str, total: int, numbers: str = "") -> str:
+    """Lay out one chapter. Pages that are not chapters come back unchanged."""
+    match = CHAPTER_FILE.match(name)
+    if not match:
+        return text
+    number = int(match.group(1))
+    missing = site_figures.missing_proofs(number, text, numbers)
+    if missing and numbers:
+        raise ValueError(f"{name}: figures in site_figures.py no longer match the text: {missing}")
+    heading = HEADING.search(text)
+    title = heading.group(1).strip() if heading else name
+    body = text[heading.end():].lstrip("\n") if heading else text
+    body = timeline(promote_bold_lines(lift_leads(body.replace(BACK_LINK, "", 1))))
+    front = f'---\ntitle: "{title.replace(chr(34), chr(39))}"\n---\n\n'
+    banner = (
+        f'<div class="sm-banner sm-tint-{(number - 1) % 4}" data-foldable markdown>\n\n'
+        f'<div class="sm-banner__text" markdown>\n\n<p class="sm-eyebrow">Chapter {number} of {total}</p>\n\n'
+        f"# {title}\n\n</div>\n\n{site_art.scene(number)}\n\n</div>\n\n"
+    )
+    extras = "\n\n".join(p for p in (site_figures.facts_html(number), site_figures.chart_html(number)) if p)
+    intro, marker, rest = body.partition("\n## ")
+    return front + banner + intro.strip() + "\n\n" + extras + "\n" + (f"\n## {rest}" if marker else "") + "\n"
