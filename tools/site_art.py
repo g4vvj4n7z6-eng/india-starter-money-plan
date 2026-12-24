@@ -222,6 +222,19 @@ def scene_life() -> str:
     return ground() + boxes + heart + person(200, 222, "a-gold", True, 0.72) + pram
 
 
+def scene_baby() -> str:
+    """A cot with a mobile above it, a teddy and a birth certificate."""
+    mobile = line("M62 222V44h110", "l-bark", 6) + line("M172 44v18M142 62h60M142 62v20M172 62v30M202 62v20", "l-ink", 3)
+    mobile += coin(142, 92, 12) + path("M172 118c-14-10-18-16-18-22 0-10 14-12 18-4 4-8 18-6 18 4 0 6-4 12-18 22z", "a-coral") + circle(202, 94, 12, "a-sky2")
+    baby = rect(90, 156, 52, 26, "a-white", 12) + circle(118, 150, 17, "a-skin") + path("M101 147c0-22 34-22 34 0-9-8-25-8-34 0z", "a-hair")
+    blanket = path("M136 182c0-26 12-32 34-32h40c14 0 22 12 22 32z", "a-green2")
+    cot = "".join(rect(94 + i * 20, 176, 6, 34, "a-gold", 3) for i in range(7)) + rect(76, 170, 168, 10, "a-gold", 5) + rect(76, 202, 168, 10, "a-gold", 5)
+    cot += rect(76, 132, 11, 90, "a-gold", 5) + rect(233, 146, 11, 76, "a-gold", 5)
+    paper = document(270, 66, 78, 100, 4, 6) + tick(338, 156, 15)
+    teddy = circle(290, 178, 8, "a-bark") + circle(318, 178, 8, "a-bark") + circle(304, 208, 17, "a-bark") + circle(304, 186, 14, "a-bark") + circle(304, 190, 6, "a-gold3")
+    return ground() + paper + mobile + baby + blanket + cot + teddy
+
+
 def scene_parent() -> str:
     """A framed photo of two people, a lamp and flowers: remembering someone."""
     frame = rect(146, 46, 112, 132, "a-bark", 8) + rect(156, 56, 92, 112, "a-gold3", 4)
@@ -299,7 +312,7 @@ SCENES = {
     1: scene_basics, 2: scene_two_paths, 3: scene_salary, 4: scene_accounts, 5: scene_umbrella,
     6: scene_shield, 7: scene_growth, 8: scene_balance, 9: scene_tax, 10: scene_beach, 11: scene_later, 18: scene_business,
     12: scene_card, 13: scene_renting, 14: scene_home, 15: scene_car, 16: scene_studies, 17: scene_travel,
-    19: scene_life, 20: scene_parent, 21: scene_paper, 22: scene_trap, 23: scene_calendar,
+    19: scene_life, 20: scene_baby, 21: scene_parent, 22: scene_paper, 23: scene_trap, 24: scene_calendar,
 }
 
 

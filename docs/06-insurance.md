@@ -141,4 +141,4 @@ What this looks like in real plans:
 
 ## When to review cover
 
-Review all cover at marriage, a birth, a home loan and each large rise in income. See [Life events](19-life-events.md).
+Review all cover at marriage, a birth, a home loan and each large rise in income. See [Life events](19-life-events.md) and [Having a baby](20-having-a-baby.md).

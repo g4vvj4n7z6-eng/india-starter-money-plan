@@ -35,7 +35,7 @@ The advertised rent is not the amount you need on the first day. For a home at â
 
 - **The listing is a copy.** Photos of a real home, a low rent and a reason why you cannot visit yet. Mumbai's cyber police advise never paying in advance without physically checking the property.
 - **The "officer" who cannot meet.** Fraudsters pose as armed forces staff on transfer. They target people letting out a home too, and ask them to approve a payment "to receive" the deposit. You never enter a UPI PIN to receive money.
-- If it happens, call **1930** at once and report it at [cybercrime.gov.in](https://cybercrime.gov.in). See [Paperwork and safety](21-paperwork-and-safety.md#if-something-goes-wrong).
+- If it happens, call **1930** at once and report it at [cybercrime.gov.in](https://cybercrime.gov.in). See [Paperwork and safety](22-paperwork-and-safety.md#if-something-goes-wrong).
 
 ## The agreement
 

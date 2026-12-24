@@ -1,6 +1,6 @@
 # India Starter Money Plan
 
-A money guide for anyone in India who is setting up their financial life from zero, at any age. It starts with habits and salary, moves through accounts, safety nets, investing and retirement, and goes on to loans, renting, buying a home and a car, higher studies, travel abroad, starting a business, life events, paperwork and the traps to avoid. It is never too late to begin: [Starting later](docs/11-starting-later.md) is for people who start at 35, 45, 55 or after.
+A money guide for anyone in India who is setting up their financial life from zero, at any age. It starts with habits and salary, moves through accounts, safety nets, investing and retirement, and goes on to loans, renting, buying a home and a car, higher studies, travel abroad, starting a business, life events, having a baby, paperwork and the traps to avoid. It is never too late to begin: [Starting later](docs/11-starting-later.md) is for people who start at 35, 45, 55 or after.
 
 > **Educational only.** This is not investment, tax, insurance or legal advice, and the author is not a licensed adviser. The guide explains how things work and what they cost. It does not say how much to put where, or which fund, share, insurer, bank or broker to choose. Those decisions are yours.
 
@@ -29,10 +29,11 @@ A money guide for anyone in India who is setting up their financial life from ze
 | 17 | [Travel and foreign money](docs/17-travel-and-foreign-money.md) | The yearly limit on money sent abroad, tax collected at source, card markups and forex cards, cash limits, travel insurance |
 | 18 | [Starting a business](docs/18-starting-a-business.md) | Testing the idea, sole owner, LLP or company, registrations, GST and tax, funding, getting paid and closing |
 | 19 | [Life events](docs/19-life-events.md) | First job, marriage, a home, children, parents, job loss, a career break, separation, a windfall |
-| 20 | [When a parent dies](docs/20-when-a-parent-dies.md) | What to do first, claiming accounts, insurance and pensions, who inherits, the house, debts, tax and finding forgotten money |
-| 21 | [Paperwork and safety](docs/21-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
-| 22 | [Money traps](docs/22-money-traps.md) | Trading futures and options, tip groups, crypto, insurance sold as investment, "guaranteed" schemes, risky platforms and borrowing traps |
-| 23 | [Yearly routine](docs/23-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
+| 20 | [Having a baby](docs/20-having-a-baby.md) | What a birth costs, maternity cover, leave, the baby's papers, protecting the family and saving for a child |
+| 21 | [When a parent dies](docs/21-when-a-parent-dies.md) | What to do first, claiming accounts, insurance and pensions, who inherits, the house, debts, tax and finding forgotten money |
+| 22 | [Paperwork and safety](docs/22-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
+| 23 | [Money traps](docs/23-money-traps.md) | Trading futures and options, tip groups, crypto, insurance sold as investment, "guaranteed" schemes, risky platforms and borrowing traps |
+| 24 | [Yearly routine](docs/24-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
 
 Supporting pages:
 
@@ -59,9 +60,9 @@ Supporting pages:
 - Look up any term or short form in the [glossary](GLOSSARY.md).
 - Read chapters 1 to 6 in order and act on them first. They are the base.
 - Chapters 7 to 11 are the long-term part. If you are starting after 35, read chapter 11 early. Answer the [self-interview](SELF-INTERVIEW.md) before deciding amounts.
-- Chapters 12 to 21 are reference for when you need them.
-- Chapter 22 is worth reading before any money decision that looks like a shortcut.
-- Chapter 23 is the page to come back to each year.
+- Chapters 12 to 22 are reference for when you need them.
+- Chapter 23 is worth reading before any money decision that looks like a shortcut.
+- Chapter 24 is the page to come back to each year.
 - Rather watch than read? The website version has a short film for each chapter, one to two minutes long. The scripts are in the [videos folder](videos/README.md).
 
 ## Licence

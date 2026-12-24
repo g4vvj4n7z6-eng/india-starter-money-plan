@@ -288,6 +288,20 @@ Both amounts are credited against your tax, or refunded, when you file the retur
 
 **GST on a bill.** ₹50,000 of work at 18% is ₹9,000 of GST, so the customer pays ₹59,000.
 
+## A baby fund
+
+What you expect to pay, less what the policy pays, divided by the months left. The figures are an example, not a price.
+
+| Step | Amount |
+|---|---|
+| Hospital's written estimate | ₹1,20,000 |
+| Less the policy's maternity limit | ₹50,000 |
+| Left to save | ₹70,000 |
+| Months until the birth | 7 |
+| To save each month | ₹10,000 |
+
+See [Having a baby](docs/20-having-a-baby.md).
+
 ## Budget split
 
 The 50/30/20 rule of thumb applied to monthly income after tax:

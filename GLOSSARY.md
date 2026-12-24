@@ -25,12 +25,13 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **Cashless claim.** A hospital bill the health insurer settles directly with the hospital.
 - **Cess.** An extra charge worked out on the tax itself. The one on income tax is 4%.
 - **Clawback.** A clause that makes you return money, such as a joining bonus, if you leave early.
-- **Clubbing.** Adding someone else's income to yours for tax, for example income from money you gave to your spouse.
+- **Clubbing.** Adding someone else's income to yours for tax, for example income from money you gave to your spouse, or income in a young child's name.
 - **Collateral.** Something of value pledged for a loan. The lender can sell it if the loan is not repaid.
 - **Composition scheme.** A simpler form of GST for small businesses: a low rate on turnover, with no right to charge GST or claim it back. See [Starting a business](docs/18-starting-a-business.md).
 - **Compounding.** Earning a return on past returns as well as on the money you put in.
 - **Consolidated account statement.** One statement that lists your mutual funds and demat holdings together.
 - **Co-payment.** The share of every health claim that you pay yourself.
+- **Cord blood banking.** Storing the blood left in the cord after a birth. Private storage is often sold as "biological insurance". See [Having a baby](docs/20-having-a-baby.md).
 - **Credit report.** The record of your loans, cards and repayments kept by a credit bureau. You can get one free full report a year from each bureau.
 - **Credit score.** A number from 300 to 900 that sums up how you have handled borrowing. See [Credit and loans](docs/12-credit-and-loans.md).
 - **Critical illness cover.** Insurance that pays a lump sum when you are diagnosed with a listed illness.
@@ -65,7 +66,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **Family pension.** A pension paid to the husband, wife or children after an employee or pensioner dies.
 - **FD (fixed deposit).** Money left with a bank for a set time at a set rate.
 - **Floating rate.** A loan rate that moves with an outside benchmark, such as the repo rate.
-- **F&O (futures and options).** Contracts that bet on where a share or index will go, with borrowed exposure. Most individuals who trade them lose money. See [Money traps](docs/22-money-traps.md).
+- **F&O (futures and options).** Contracts that bet on where a share or index will go, with borrowed exposure. Most individuals who trade them lose money. See [Money traps](docs/23-money-traps.md).
 - **Form 130.** The yearly certificate from an employer showing salary paid and tax deducted. It was called Form 16.
 - **Free-look period.** The 30 days after a new life or health policy arrives, in which you can return it for a refund, less small charges.
 - **FSSAI (Food Safety and Standards Authority of India).** The regulator that registers and licenses food businesses.
@@ -118,6 +119,7 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **Margin.** Your own share of what a loan is paying for.
 - **Marginal relief.** A rule that stops the tax just above a limit from being more than the extra income.
 - **Markup.** The percentage a bank adds when a card is used in a foreign currency.
+- **Maternity cover.** The part of a health policy that pays for a birth. It usually has its own waiting period and its own, lower limit. See [Having a baby](docs/20-having-a-baby.md).
 - **Maturity.** The date a deposit, policy or scheme ends and pays out.
 - **Minimum due.** The least you can pay on a card bill to stay in good standing. The unpaid part is charged interest, and new purchases are charged from the day you make them until the bill is cleared.
 - **Moratorium.** A period in which loan payments are paused. Interest usually keeps adding up.
@@ -129,8 +131,9 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 
 - **NAV (net asset value).** The price of one unit of a mutual fund or ULIP, usually worked out each business day.
 - **No-claim bonus.** A reward for a year without a claim: a discount on the own-damage part of a motor premium or, in many health policies, more cover.
-- **Nominee.** The person an institution hands your money to if you die. Often they receive it on behalf of your legal heirs. See [Paperwork and safety](docs/21-paperwork-and-safety.md).
+- **Nominee.** The person an institution hands your money to if you die. Often they receive it on behalf of your legal heirs. See [Paperwork and safety](docs/22-paperwork-and-safety.md).
 - **NPS (National Pension System).** A retirement account that invests in shares and bonds, open from age 18 to 85.
+- **NPS Vatsalya.** An NPS account a parent or guardian opens for a child under 18. See [Having a baby](docs/20-having-a-baby.md).
 
 ## O
 
@@ -180,7 +183,8 @@ The words and short forms used in the [guide](README.md), in plain English. Each
 - **Standard deduction.** A fixed amount taken off salary before tax: ₹75,000 in the new regime and ₹50,000 in the old.
 - **Stridhan.** Property that belongs to a woman herself, such as gifts and jewellery given to her around her marriage.
 - **Sublet.** To rent out all or part of a home that you yourself rent.
-- **Succession certificate.** A court paper that lets heirs collect money, deposits and shares when there is no will. It does not cover land or a house. See [When a parent dies](docs/20-when-a-parent-dies.md).
+- **Succession certificate.** A court paper that lets heirs collect money, deposits and shares when there is no will. It does not cover land or a house. See [When a parent dies](docs/21-when-a-parent-dies.md).
+- **Sukanya Samriddhi.** A government savings account for a girl, opened before she turns 10. See [Having a baby](docs/20-having-a-baby.md).
 - **Sum assured.** The amount a life policy promises to pay on death. Health policies call their limit the sum insured.
 - **Super top-up.** A health policy that starts paying once the year's bills pass a set amount.
 - **Surcharge.** An extra tax on the income tax of people and firms with high incomes.

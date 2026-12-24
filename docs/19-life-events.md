@@ -50,6 +50,7 @@ What changes in your money when life changes. Each event below lists what to loo
 
 ## Children
 
+- [Having a baby](20-having-a-baby.md) is a chapter of its own: hospital costs, maternity cover, the baby's papers and saving for a child.
 - Raise term and health cover before or soon after the birth, and add the child to the health policy.
 - Write or update the will and name a guardian.
 - Education costs rise every year, and fees for professional courses can jump sharply. Treat higher education as a dated goal with its own money. See [Higher studies and education loans](16-higher-studies.md).
@@ -61,7 +62,7 @@ What changes in your money when life changes. Each event below lists what to loo
 - Find out what they have: savings, pension, insurance, property papers, nominees and a will.
 - The Senior Citizens' Savings Scheme pays 8.2% on their own savings (rate for October to December 2026), with interest paid out every quarter.
 - Under the old tax regime, the health premium you pay for parents has its own deduction.
-- When a parent dies, [this chapter](20-when-a-parent-dies.md) sets out what to do and in what order.
+- When a parent dies, [this chapter](21-when-a-parent-dies.md) sets out what to do and in what order.
 - Money you give regularly to parents is part of your monthly spending. Size the emergency fund and term cover with it included.
 
 ## Losing a job or a slow period in business
@@ -108,7 +109,7 @@ A sabbatical, a course, time caring for a child or a parent, or a gap between jo
 - **Work from home after maternity leave:** where the work can be done from home, the employer may allow it on agreed terms. It is not a right.
 - **A workplace with 50 or more employees must provide a crèche** for children up to six.
 - **There is no paternity leave in law for private-sector employees.** Male central government staff with fewer than two surviving children get 15 days, for a birth or an adoption. In March 2026 the Supreme Court urged the government to make paternity leave a legal benefit. In the private sector, any paternity leave comes from the employer's own policy.
-- **Plan for the costs a birth brings:** add the child to the health policy, raise term cover, and write or update the will. See [Children](#children) above.
+- **Plan for the costs a birth brings:** add the child to the health policy, raise term cover, and write or update the will. [Having a baby](20-having-a-baby.md) goes through it step by step.
 
 ## Separation and divorce
 
@@ -131,7 +132,7 @@ This section covers the money side only. It is not legal advice, and the rules d
 - **Open a bank account in your own name** if you do not have one, and change passwords and PINs on your own accounts, phone and email.
 - **Joint loans stay joint.** A co-borrower remains liable for the whole loan until it is repaid or the lender agrees to release one borrower, and the loan appears on both credit reports. Deciding who keeps a jointly owned home and its loan is part of the settlement. See [Buying a home](14-buying-a-home.md).
 - **Joint accounts and cards.** Check what each of you can do alone on a joint bank account or demat account, and close or convert add-on cards.
-- **Change nominees, beneficiaries and the will.** They do not change on their own. See [Paperwork and safety](21-paperwork-and-safety.md).
+- **Change nominees, beneficiaries and the will.** They do not change on their own. See [Paperwork and safety](22-paperwork-and-safety.md).
 - **A life policy taken for a wife under the Married Women's Property Act** is held in trust for her and is not part of the husband's estate. The Act does not end the trust on divorce, and at least one insurer says the wife named in the policy still receives the payout after a divorce. Check with the insurer.
 - **Health cover.** If you are on a spouse's policy or a family floater, find out when that cover ends, and ask the insurer about moving to a policy of your own that keeps credit for waiting periods served.
 - **Tax.**

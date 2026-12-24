@@ -26,6 +26,6 @@
       {"label": "Starting a business", "at": "a business"},
       {"label": "Travel abroad", "at": "a trip abroad"}]},
     {"kind": "talk", "who": "asha", "bubble": "It looks like a shortcut. Is it?", "prop": "trap", "say": "And if someone offers either of them a shortcut? They read the money traps chapter first. A lot of lost money goes to things that look like shortcuts.", "proof": ["A lot of the money people lose is not lost to bad luck. It goes to a handful of products and pitches that look like shortcuts."]},
-    {"kind": "close", "title": "Open chapter 1 today", "sub": "All 23 chapters are on this page", "cast": ["meena", "joseph", "asha"], "say": "Joseph hasn't missed the bus after all. He opens chapter 1 and writes down what he spent today. You can do the same."}
+    {"kind": "close", "title": "Open chapter 1 today", "sub": "All 24 chapters are on this page", "cast": ["meena", "joseph", "asha"], "say": "Joseph hasn't missed the bus after all. He opens chapter 1 and writes down what he spent today. You can do the same."}
   ]
 }

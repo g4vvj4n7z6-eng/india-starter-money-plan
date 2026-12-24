@@ -34,7 +34,7 @@ That is all you need for now. The sections below are for when you are ready.
 ## Finding what they had
 
 - **Start with one year of bank statements.** They show premiums, instalments, pensions, dividends and lockers. Two small yearly payments matter: ₹436 and ₹20 are the government's life and accident covers, worth ₹2 lakh each.
-- **Look at** the tax return and Annual Information Statement, email, post, the phone, the locker, and any [master list](21-paperwork-and-safety.md#one-master-list).
+- **Look at** the tax return and Annual Information Statement, email, post, the phone, the locker, and any [master list](22-paperwork-and-safety.md#one-master-list).
 - **Old, forgotten accounts.** A government search site, [unclaimedassetsportal.in](https://unclaimedassetsportal.in), looks for unclaimed deposits, shares, funds and insurance in one place. The Reserve Bank's UDGAM site covers bank deposits. They show only money that has lain unclaimed for years, about ten for bank deposits, so your parent's recent accounts will not be there. They only search. You then claim from each institution.
 - **You do not need an agent** to search or to claim. Be careful with anyone who offers to do it for a share.
 
@@ -137,4 +137,4 @@ Ask each institution what it needs before you go to court. A succession certific
 
 ## Make it easier for your own family
 
-When you are ready, an hour spent on your own papers can save your family months: one [master list](21-paperwork-and-safety.md#one-master-list), a nominee on every account, a [will](21-paperwork-and-safety.md#nominees-and-a-will), and one person who knows where they are.
+When you are ready, an hour spent on your own papers can save your family months: one [master list](22-paperwork-and-safety.md#one-master-list), a nominee on every account, a [will](22-paperwork-and-safety.md#nominees-and-a-will), and one person who knows where they are.

@@ -1,0 +1,30 @@
+{
+  "chapter": 20,
+  "title": "Having a baby",
+  "scenes": [
+    {"kind": "open", "title": "A baby is on the way. What comes first?", "say": "There's a baby on the way! There's also a long to-do list. Let's make it short."},
+    {"kind": "talk", "who": "farah", "name": "Meet Farah", "bubble": "Seven months to go. What will this cost?", "prop": "calendar", "say": "Farah and Kabir have seven months to get ready. First question: what will the birth cost?"},
+    {"kind": "bars", "title": "What families paid, on average", "say": "In government hospitals, families paid ₹2,299 on average. In private ones, ₹37,630. A big-city hospital can charge far more, so they get a written estimate.", "items": [
+      {"label": "Government hospital", "value": "₹2,299", "size": 2299, "at": "government hospitals"},
+      {"label": "Private hospital", "value": "₹37,630", "size": 37630, "at": "private ones"}], "proof": ["| Government hospital or health centre | ₹2,299 |", "| Private hospital | ₹37,630 |", "A large private hospital in a big city can charge far more.", "Ask for a written estimate"]},
+    {"kind": "big", "title": "Check the maternity line", "value": "9 months +", "label": "the usual wait for maternity cover", "prop": "umbrella", "say": "Maternity cover usually makes you wait, from nine months to four years. So a policy bought now won't normally pay for this birth.", "proof": ["anywhere from nine months to four years", "a policy bought during a pregnancy will not normally pay for that birth"]},
+    {"kind": "flow", "title": "Their baby fund", "say": "So they save. They take the hospital's estimate, less what Farah's office policy pays, and spread it over seven months. For them, that's ₹10,000 a month.", "items": [
+      {"prop": "bill", "label": "The estimate", "at": "the hospital's estimate"},
+      {"prop": "shield", "label": "Less the insurance", "at": "office policy pays"},
+      {"prop": "jar", "label": "Saved each month", "value": "₹10,000", "at": "₹10,000 a month"}], "proof": ["Over seven months that is ₹10,000 a month."]},
+    {"kind": "versus", "say": "Farah's employer must give her 26 weeks of paid leave. Kabir has a private job, and no law gives him any. He asks what his office allows.", "items": [
+      {"prop": "farah", "label": "26 weeks, paid", "sub": "With 10 or more employees", "mark": "tick", "at": "26 weeks"},
+      {"prop": "kabir", "label": "No legal right", "sub": "Ask what the employer gives", "at": "no law gives him"}], "proof": ["Paid maternity leave is 26 weeks in workplaces with 10 or more employees", "Fathers have no legal right to paid leave in private jobs. Ask what your employer's policy gives."]},
+    {"kind": "steps", "title": "The baby's papers", "say": "Then she's here! Her birth is registered within 21 days, for free. No name yet? That can be added later. Next comes her Aadhaar.", "items": [
+      {"prop": "calendar", "value": "Within 21 days", "label": "Register the birth", "at": "registered within 21 days"},
+      {"prop": "paper", "label": "Add the name later", "at": "added later"},
+      {"prop": "envelope", "label": "Then her Aadhaar", "at": "her Aadhaar"}], "proof": ["Register within 21 days, and it is free.", "The name can be added free within 12 months", "Aadhaar for a baby needs the birth certificate"]},
+    {"kind": "guard", "title": "Keep her safe", "prop": "pram", "label": "Looked after", "at": "name a guardian", "say": "They add her to the health policy straight away. Then they raise their term cover, write a will, and name a guardian.", "items": [
+      {"prop": "hospital", "label": "On the health policy", "at": "the health policy"},
+      {"prop": "umbrella", "label": "More term cover", "at": "term cover"},
+      {"prop": "signed", "label": "A will", "at": "write a will"}], "proof": ["Add the baby on time.", "Term insurance comes before any saving for the child.", "Write a will and name a guardian."]},
+    {"kind": "myth", "prop": "phone", "wrong": "Store the cord blood, it's insurance", "right": "Children almost never use their own", "at": "0.04%", "say": "Then a caller offers to store her cord blood, as insurance. The chance she would ever use it is 0.04% at most. If an illness runs in the family, ask your doctor.", "proof": ["the chance that a child ever uses their own stored blood at about 0.005% to 0.04% in the first 20 years", "Doctors do suggest it when a brother, sister or parent has an illness it could treat"]},
+    {"kind": "big", "title": "Then, start small", "value": "₹250", "label": "a year opens a Sukanya Samriddhi account", "prop": "piggy", "say": "Saving for her comes last, and it can start small. Sukanya Samriddhi, a government account for girls under 10, takes as little as ₹250 a year.", "proof": ["| Sukanya Samriddhi, for a girl under 10 | ₹250 to ₹1.5 lakh a year"]},
+    {"kind": "close", "title": "Read the maternity line today", "sub": "The full chapter is on this page", "cast": ["kabir", "farah", "meena"], "say": "Is a baby in your plans? Open your health policy today. How long is the wait for maternity cover?"}
+  ]
+}

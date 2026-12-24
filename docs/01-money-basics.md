@@ -58,7 +58,8 @@ A goal without a date cannot be planned for, and money without a goal tends to g
 16. [Travel and foreign money](17-travel-and-foreign-money.md).
 17. [Starting a business](18-starting-a-business.md).
 18. [Life events](19-life-events.md).
-19. [When a parent dies](20-when-a-parent-dies.md).
-20. [Paperwork and safety](21-paperwork-and-safety.md).
-21. [Money traps](22-money-traps.md).
-22. [Yearly routine](23-yearly-routine.md).
+19. [Having a baby](20-having-a-baby.md).
+20. [When a parent dies](21-when-a-parent-dies.md).
+21. [Paperwork and safety](22-paperwork-and-safety.md).
+22. [Money traps](23-money-traps.md).
+23. [Yearly routine](24-yearly-routine.md).
