@@ -8,7 +8,7 @@ The habits that everything else in this guide rests on. None of them needs an ac
 
 - Track one full month of spending before changing anything. Bank and UPI statements already hold the record.
 - Sort it into three piles: things you must pay, things you choose to pay, and what is left.
-- What is left is your saving rate. In your 20s it matters more than which investment you pick, because the amounts are still small and the years are long. See [NUMBERS.md](../NUMBERS.md).
+- What is left is your saving rate. At the start it matters more than which investment you pick, because the amounts are still small. See [NUMBERS.md](../NUMBERS.md).
 
 ## Save first, spend the rest
 
@@ -20,7 +20,7 @@ The habits that everything else in this guide rests on. None of them needs an ac
 ## Clear expensive debt before investing
 
 - A credit card balance at a large issuer costs up to 45% a year, and some cards charge more. No investment in this guide earns that.
-- Personal loans and app loans come next. See [Credit and loans](11-credit-and-loans.md).
+- Personal loans and app loans come next. See [Credit and loans](12-credit-and-loans.md).
 
 ## Give every goal a date and an amount
 
@@ -34,8 +34,8 @@ A goal without a date cannot be planned for, and money without a goal tends to g
 
 ## Grow the income
 
-- In your 20s the largest lever is usually what you earn, not what your investments return.
-- A skill, a qualification or a better job can double income in a few years. No portfolio of this size does that.
+- While you are building up, the largest lever is usually what you earn, not what your investments return.
+- A skill, a qualification or a better job can raise income a good deal, and a small portfolio cannot match that.
 - Count the cost of a course or certification as an investment and judge it the same way: what it costs, and what it is likely to add to income.
 
 ## The order this guide follows
@@ -49,12 +49,14 @@ A goal without a date cannot be planned for, and money without a goal tends to g
 7. [Investing](07-investing.md), guided by your [risk profile](08-risk-profile.md).
 8. [Tax planning](09-tax.md).
 9. [Retirement](10-retirement.md).
-10. [Credit and loans](11-credit-and-loans.md).
-11. [Buying a home](12-buying-a-home.md).
-12. [Buying a car](13-buying-a-car.md).
-13. [Higher studies and education loans](14-higher-studies.md).
-14. [Travel and foreign money](15-travel-and-foreign-money.md).
-15. [Life events](16-life-events.md).
-16. [Paperwork and safety](17-paperwork-and-safety.md).
-17. [Money traps](18-money-traps.md).
-18. [Yearly routine](19-yearly-routine.md).
+10. [Starting later](11-starting-later.md), if you begin at 35 or after.
+11. [Credit and loans](12-credit-and-loans.md).
+12. [Buying a home](13-buying-a-home.md).
+13. [Buying a car](14-buying-a-car.md).
+14. [Higher studies and education loans](15-higher-studies.md).
+15. [Travel and foreign money](16-travel-and-foreign-money.md).
+16. [Starting a business](17-starting-a-business.md).
+17. [Life events](18-life-events.md).
+18. [Paperwork and safety](19-paperwork-and-safety.md).
+19. [Money traps](20-money-traps.md).
+20. [Yearly routine](21-yearly-routine.md).

@@ -17,10 +17,10 @@ ROW = re.compile(r"^\| (\d+) \| \[(.+?)\]\(docs/([^)]+)\.md\) \| (.+?) \|\s*$")
 
 STAGES: tuple[tuple[str, str, range], ...] = (
     ("Start here", "The base: habits, your salary, accounts and safety nets.", range(1, 7)),
-    ("Grow it", "Investing for the long run, and the tax and retirement rules around it.", range(7, 11)),
-    ("Big decisions", "Borrowing, a home, a car, a degree and money abroad.", range(11, 16)),
-    ("When life changes", "Events, paperwork and the traps worth knowing early.", range(16, 19)),
-    ("Every year", "The routine to come back to, and the workings behind the guide.", range(19, 20)),
+    ("Grow it", "Investing for the long run, and the tax and retirement rules around it.", range(7, 12)),
+    ("Big decisions", "Borrowing, a home, a car, a degree, money abroad and a business.", range(12, 18)),
+    ("When life changes", "Events, paperwork and the traps worth knowing early.", range(18, 21)),
+    ("Every year", "The routine to come back to, and the workings behind the guide.", range(21, 22)),
 )
 
 EXTRA_CARDS: tuple[tuple[str, str, str, str], ...] = (
@@ -30,7 +30,7 @@ EXTRA_CARDS: tuple[tuple[str, str, str, str], ...] = (
 )
 
 HERO_LEAD = (
-    "Your first salary, saving, insurance, investing, tax, and the big decisions that come after. "
+    "Starting out or starting over, it is never too late. Saving, insurance, investing, tax and the big decisions, step by step. "
     "Written in plain English, with nothing to sell you."
 )
 
@@ -124,11 +124,12 @@ def hero(chapter_count: int, checked: str) -> str:
         '<section class="sm-hero">'
         '<div class="sm-hero__copy">'
         f'<p class="sm-hero__eyebrow">A free guide for India · {chapter_count} chapters</p>'
-        '<h1 class="sm-hero__title">Money, sorted for your <span>twenties</span>.</h1>'
+        '<h1 class="sm-hero__title">Money, sorted at <span>any age</span>.</h1>'
         f'<p class="sm-hero__lead">{html.escape(HERO_LEAD)}</p>'
         '<div class="sm-hero__actions">'
         '<a class="sm-button sm-button--primary" href="01-money-basics/">Start with chapter 1</a>'
-        '<a class="sm-button" href="03-first-salary/">I just got my first job</a>'
+        '<a class="sm-button" href="03-first-salary/">My first job</a>'
+        '<a class="sm-button" href="11-starting-later/">I am starting late</a>'
         "</div>"
         f'<p class="sm-hero__meta">{html.escape(checked)} · every figure has a listed source</p>'
         "</div>"

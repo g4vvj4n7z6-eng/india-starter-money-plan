@@ -24,10 +24,10 @@ Health insurance and medical insurance are the same thing; insurers and hospital
 
 - It pays hospital bills. Without it, one hospital stay can undo years of saving, which is why it sits ahead of every investment in this guide.
 - **An employer's cover ends with the job.** A fresh policy bought later costs more and starts its waiting periods from zero. Moving from the group policy to the same insurer's individual plan carries over the waiting time already served.
-- Indicative premium for an individual in their mid-20s, ₹10 lakh cover: about ₹6,000 to ₹14,000 a year, depending on insurer, plan and city. See [NUMBERS.md](../NUMBERS.md).
+- Indicative premium for an individual in their mid-20s, ₹10 lakh cover: about ₹6,000 to ₹14,000 a year, depending on insurer, plan and city. See [NUMBERS.md](../NUMBERS.md). For premiums at older ages, see [Starting later](11-starting-later.md).
 - There has been no GST on individual health premiums since 22 September 2025. Group policies still carry 18%.
 - **The premium is not fixed.** Unlike a term plan, it rises with your age band and with medical costs.
-- **Waiting periods** are the main reason to buy while young and healthy:
+- **Waiting periods** are the main reason to buy while you are healthy, before you need it:
   - Illness claims typically start 30 days after purchase. Accidents are covered from the first day.
   - Pre-existing conditions are covered after a wait of up to 3 years.
   - A listed set of treatments, such as cataract or hernia surgery, also carries a wait of up to 3 years.
@@ -141,4 +141,4 @@ What this looks like in real plans:
 
 ## When to review cover
 
-Review all cover at marriage, a birth, a home loan and each large rise in income. See [Life events](16-life-events.md).
+Review all cover at marriage, a birth, a home loan and each large rise in income. See [Life events](18-life-events.md).

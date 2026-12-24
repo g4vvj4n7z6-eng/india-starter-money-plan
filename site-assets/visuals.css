@@ -26,7 +26,7 @@
 .a-sky { fill: var(--art-sky); } .a-sky2 { fill: var(--art-sky2); } .a-white { fill: var(--art-white); }
 .a-ink { fill: var(--art-ink); } .a-ink2 { fill: var(--art-ink2); } .a-soft2 { fill: var(--art-soft2); }
 .a-sand { fill: var(--art-sand); } .a-bark { fill: var(--art-bark); } .a-shade { fill: var(--art-shade); }
-.a-skin { fill: #b9794f; } .a-skin2 { fill: #a56a43; } .a-hair { fill: #2b2320; }
+.a-skin { fill: #b9794f; } .a-skin2 { fill: #a56a43; } .a-hair { fill: #2b2320; } .a-hair2 { fill: #c3c8c6; } .a-ring { fill: none; stroke: var(--art-gold); stroke-width: 7; }
 .a-glass { fill: var(--art-white); fill-opacity: 0.72; } .a-bg { fill: var(--sm-panel, var(--tint-3)); }
 .a-hill1 { fill: var(--art-hill1); } .a-hill2 { fill: var(--art-hill2); } .a-hill3 { fill: var(--art-hill3); }
 .a-rupee { fill: #7a4b06; font-weight: 800; text-anchor: middle; font-family: var(--md-text-font-family); }

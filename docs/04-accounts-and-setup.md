@@ -27,7 +27,7 @@ Which accounts to open, what papers they need, and the order that saves time.
 
 1. **Bank account.** An existing salary account works. The emergency fund starts here.
 2. **PPF**, the same day, from net banking.
-3. **Term and health insurance**, applied for in the same week. The term plan's medical test and approval take 1 to 3 weeks. Health cover for a healthy young buyer is usually issued within days.
+3. **Health insurance, and term insurance if anyone depends on your income**, applied for in the same week. The term plan's medical test and approval take 1 to 3 weeks. Health cover for a healthy buyer is usually issued within days.
 4. **Demat and trading**, with only the equity segment switched on. The derivatives segment needs separate income proof and can stay off. The same KYC lets you buy mutual funds, including a liquid fund for the emergency money.
 5. **Bank locker.** Apply early if the branch has a waiting list, otherwise before the first metal purchase.
 6. **Nominees** on every account and policy.

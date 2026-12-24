@@ -12,7 +12,7 @@ Your risk profile decides the part of this guide that is left open: how much goe
 | Tolerance | How much loss can you watch without selling? | Temperament and experience; mostly unknown until you have lived through a fall |
 | Need | How much return do your goals require? | The goal amount, the time left and what you can save |
 
-- **Capacity is usually high in the mid-20s**: decades of earning ahead and often no dependants. It drops when income is unstable, when others rely on you, or when the money has a near date on it.
+- **Capacity is usually highest early in working life**: decades of earning ahead and often no dependants. It falls as the date you need the money comes closer, when income is unstable, or when others rely on you.
 - **Tolerance is the one people misjudge.** Saying you can sit through a 40% fall is different from watching ₹4 lakh of a ₹10 lakh holding disappear. See [NUMBERS.md](../NUMBERS.md) for what falls look like in rupees.
 - When the three disagree, the lowest one sets the limit. High capacity does not help if you sell at the bottom.
 - Money needed within about 3 to 5 years is generally kept out of equity, whatever the profile.

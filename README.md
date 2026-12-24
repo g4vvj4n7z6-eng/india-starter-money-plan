@@ -1,6 +1,6 @@
 # India Starter Money Plan
 
-A money guide for people in India in their 20s who are setting up their financial life from zero. It starts with habits and the first salary, moves through accounts, safety nets and investing, and ends with retirement, loans, buying a home and a car, higher studies, travel abroad, life events, paperwork and the traps to avoid.
+A money guide for anyone in India who is setting up their financial life from zero, at any age. It starts with habits and salary, moves through accounts, safety nets, investing and retirement, and goes on to loans, buying a home and a car, higher studies, travel abroad, starting a business, life events, paperwork and the traps to avoid. It is never too late to begin: [Starting later](docs/11-starting-later.md) is for people who start at 35, 45, 55 or after.
 
 > **Educational only.** This is not investment, tax, insurance or legal advice, and the author is not a licensed adviser. The guide explains how things work and what they cost. It does not say how much to put where, or which fund, share, insurer, bank or broker to choose. Those decisions are yours.
 
@@ -20,15 +20,17 @@ A money guide for people in India in their 20s who are setting up their financia
 | 8 | [Risk profile](docs/08-risk-profile.md) | Capacity, tolerance and need, and how each investment sits on the risk scale |
 | 9 | [Tax planning](docs/09-tax.md) | The two regimes, how each product is taxed, allowances and filing |
 | 10 | [Retirement](docs/10-retirement.md) | How much is needed, provident fund, NPS, and why starting early matters |
-| 11 | [Credit and loans](docs/11-credit-and-loans.md) | Credit score, credit cards, loan costs and what to check before borrowing |
-| 12 | [Buying a home](docs/12-buying-a-home.md) | Rent or buy, the real cost, how a home loan works, checks before paying, tax and paying it off sooner |
-| 13 | [Buying a car](docs/13-buying-a-car.md) | The on-road price, insurance, the car loan, what a car costs to own, new or used, electric cars |
-| 14 | [Higher studies and education loans](docs/14-higher-studies.md) | Weighing a course, how education loans work, government help, tax, and studying abroad |
-| 15 | [Travel and foreign money](docs/15-travel-and-foreign-money.md) | The yearly limit on money sent abroad, tax collected at source, card markups and forex cards, cash limits, travel insurance |
-| 16 | [Life events](docs/16-life-events.md) | First job, marriage, a home, children, parents, job loss, a career break, separation, a windfall |
-| 17 | [Paperwork and safety](docs/17-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
-| 18 | [Money traps](docs/18-money-traps.md) | Trading futures and options, tip groups, crypto, insurance sold as investment, "guaranteed" schemes, risky platforms and borrowing traps |
-| 19 | [Yearly routine](docs/19-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
+| 11 | [Starting later](docs/11-starting-later.md) | What changes at 35, 45, 55 or after retiring: the order to do things in, catch-up sums, insurance, senior schemes and tax |
+| 12 | [Credit and loans](docs/12-credit-and-loans.md) | Credit score, credit cards, loan costs and what to check before borrowing |
+| 13 | [Buying a home](docs/13-buying-a-home.md) | Rent or buy, the real cost, how a home loan works, checks before paying, tax and paying it off sooner |
+| 14 | [Buying a car](docs/14-buying-a-car.md) | The on-road price, insurance, the car loan, what a car costs to own, new or used, electric cars |
+| 15 | [Higher studies and education loans](docs/15-higher-studies.md) | Weighing a course, how education loans work, government help, tax, and studying abroad |
+| 16 | [Travel and foreign money](docs/16-travel-and-foreign-money.md) | The yearly limit on money sent abroad, tax collected at source, card markups and forex cards, cash limits, travel insurance |
+| 17 | [Starting a business](docs/17-starting-a-business.md) | Testing the idea, sole owner, LLP or company, registrations, GST and tax, funding, getting paid and closing |
+| 18 | [Life events](docs/18-life-events.md) | First job, marriage, a home, children, parents, job loss, a career break, separation, a windfall |
+| 19 | [Paperwork and safety](docs/19-paperwork-and-safety.md) | Documents, nominees, a will, records and protection from fraud |
+| 20 | [Money traps](docs/20-money-traps.md) | Trading futures and options, tip groups, crypto, insurance sold as investment, "guaranteed" schemes, risky platforms and borrowing traps |
+| 21 | [Yearly routine](docs/21-yearly-routine.md) | The calendar, what is fixed and what is open, and a checklist by stage |
 
 Supporting pages:
 
@@ -41,10 +43,10 @@ Supporting pages:
 1. Spend less than you earn, and move the saving out on the day income arrives.
 2. Clear credit card and personal loan debt before investing.
 3. Hold 3 to 6 months of spending as an emergency fund, more if your income is irregular.
-4. Buy health insurance and term insurance while young and healthy.
+4. Buy health insurance, and term insurance if anyone depends on your income, as early as you can. Both cost more with age.
 5. Use PPF and the provident fund for the safe, largely tax-free part of long-term saving.
 6. Put long-term money to work according to your own risk profile, and leave it alone through falls.
-7. Start retirement saving now and raise it every year.
+7. Start retirement saving now, whatever your age, and raise it every year.
 8. Borrow only for things that last, and read the total cost first.
 9. File a tax return every year.
 10. Keep nominees, a will and one list of everything up to date.
@@ -52,10 +54,10 @@ Supporting pages:
 ## How to use it
 
 - Read chapters 1 to 6 in order and act on them first. They are the base.
-- Chapters 7 to 10 are the long-term part. Answer the [self-interview](SELF-INTERVIEW.md) before deciding amounts.
-- Chapters 11 to 17 are reference for when you need them.
-- Chapter 18 is worth reading before any money decision that looks like a shortcut.
-- Chapter 19 is the page to come back to each year.
+- Chapters 7 to 11 are the long-term part. If you are starting after 35, read chapter 11 early. Answer the [self-interview](SELF-INTERVIEW.md) before deciding amounts.
+- Chapters 12 to 19 are reference for when you need them.
+- Chapter 20 is worth reading before any money decision that looks like a shortcut.
+- Chapter 21 is the page to come back to each year.
 
 ## Licence
 

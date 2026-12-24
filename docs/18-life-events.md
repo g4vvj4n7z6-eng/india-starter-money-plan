@@ -28,7 +28,7 @@ What changes in your money when life changes. Each event below lists what to loo
 
 ## Buying a vehicle
 
-- This has its own chapter: [Buying a car](13-buying-a-car.md).
+- This has its own chapter: [Buying a car](14-buying-a-car.md).
 - Third-party motor insurance is compulsory by law.
 - Count the full cost of owning it, not just the instalment.
 
@@ -42,7 +42,7 @@ What changes in your money when life changes. Each event below lists what to loo
 
 ## Buying a home
 
-- This has its own chapter: [Buying a home](12-buying-a-home.md).
+- This has its own chapter: [Buying a home](13-buying-a-home.md).
 - Do not empty the emergency fund for the down payment.
 - A home loan usually needs term cover large enough to clear it.
 - Update nominees and the will once the home is yours.
@@ -51,7 +51,7 @@ What changes in your money when life changes. Each event below lists what to loo
 
 - Raise term and health cover before or soon after the birth, and add the child to the health policy.
 - Write or update the will and name a guardian.
-- Education costs rise every year, and fees for professional courses can jump sharply. Treat higher education as a dated goal with its own money. See [Higher studies and education loans](14-higher-studies.md).
+- Education costs rise every year, and fees for professional courses can jump sharply. Treat higher education as a dated goal with its own money. See [Higher studies and education loans](15-higher-studies.md).
 - For a daughter, the government's Sukanya Samriddhi scheme pays 8.2% (rate for October to December 2026) and can be opened until she is 10.
 
 ## Supporting parents
@@ -77,7 +77,7 @@ A sabbatical, a course, time caring for a child or a parent, or a gap between jo
 ### Before the break
 
 - **Work out the runway.** Multiply monthly spending by the months of the break, and add any known one-off costs, such as course fees. Save that amount on top of the [emergency fund](05-emergency-fund.md), so that the fund is still there for a real emergency.
-- **Loan instalments do not pause.** There is no automatic moratorium when you stop earning. If a break will make an instalment hard to pay, talk to the lender before you miss one, because a missed payment goes on your credit report. See [Credit and loans](11-credit-and-loans.md).
+- **Loan instalments do not pause.** There is no automatic moratorium when you stop earning. If a break will make an instalment hard to pay, talk to the lender before you miss one, because a missed payment goes on your credit report. See [Credit and loans](12-credit-and-loans.md).
 - **Health cover is the first thing to sort out.** Group cover ends with the job. Insurance rules let members of a group policy, including family members on it, move to an individual policy with the same insurer and keep credit for waiting periods already served, up to the old sum insured. Porting to another insurer also carries credit, but check that the insurer accepts a move from group cover. Ask before the group cover ends.
 - **Keep paying term insurance premiums.** The cover is still needed, and a new policy later costs more and needs fresh medical checks.
 
@@ -127,9 +127,9 @@ This section covers the money side only. It is not legal advice, and the rules d
 
 - **Gather the records early:** salary slips, tax returns, bank and card statements, investment and provident fund statements, loan papers, property documents and insurance policies. They are needed for the disclosure affidavit.
 - **Open a bank account in your own name** if you do not have one, and change passwords and PINs on your own accounts, phone and email.
-- **Joint loans stay joint.** A co-borrower remains liable for the whole loan until it is repaid or the lender agrees to release one borrower, and the loan appears on both credit reports. Deciding who keeps a jointly owned home and its loan is part of the settlement. See [Buying a home](12-buying-a-home.md).
+- **Joint loans stay joint.** A co-borrower remains liable for the whole loan until it is repaid or the lender agrees to release one borrower, and the loan appears on both credit reports. Deciding who keeps a jointly owned home and its loan is part of the settlement. See [Buying a home](13-buying-a-home.md).
 - **Joint accounts and cards.** Check what each of you can do alone on a joint bank account or demat account, and close or convert add-on cards.
-- **Change nominees, beneficiaries and the will.** They do not change on their own. See [Paperwork and safety](17-paperwork-and-safety.md).
+- **Change nominees, beneficiaries and the will.** They do not change on their own. See [Paperwork and safety](19-paperwork-and-safety.md).
 - **A life policy taken for a wife under the Married Women's Property Act** is held in trust for her and is not part of the husband's estate. The Act does not end the trust on divorce, and at least one insurer says the wife named in the policy still receives the payout after a divorce. Check with the insurer.
 - **Health cover.** If you are on a spouse's policy or a family floater, find out when that cover ends, and ask the insurer about moving to a policy of your own that keeps credit for waiting periods served.
 - **Tax.**
@@ -151,7 +151,7 @@ This section covers the money side only. It is not legal advice, and the rules d
 
 ## Moving abroad
 
-- The rules for sending money abroad, and the tax collected on it, are in [Travel and foreign money](15-travel-and-foreign-money.md).
+- The rules for sending money abroad, and the tax collected on it, are in [Travel and foreign money](16-travel-and-foreign-money.md).
 - Tell your banks, fund houses and broker. Resident accounts have to be converted once you become a non-resident.
 - An existing PPF account can run to maturity but cannot be extended, and a non-resident cannot open a new one.
 - Tax residency decides where your income is taxed. Get advice in the year you move.

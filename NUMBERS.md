@@ -268,6 +268,26 @@ Both amounts are credited against your tax, or refunded, when you file the retur
 - 500 dollars left unspent comes back as 500 × ₹91.93 = ₹45,965. Those dollars had cost 500 × ₹93.02 = ₹46,510.
 - The round trip loses ₹545 on the unspent part, about 1.2%, before fees and GST. SBI also charges ₹100 plus GST for each refund.
 
+## Starting a business
+
+**Break-even.** Monthly costs of ₹40,000 divided by ₹100 kept on each sale is 400 sales a month.
+
+**Income tax on ₹20,00,000 of profit left in the business,** tax year 2026-27, no other income:
+
+| Structure | How it is worked out | Tax |
+|---|---|---|
+| Sole owner, new regime | Slabs give ₹2,00,000, plus 4% cess | ₹2,08,000 |
+| Company, 22% option | 22% plus 10% surcharge and 4% cess, 25.168% in all | ₹5,03,360 |
+| LLP or partnership firm | 30% plus 4% cess, 31.2% in all | ₹6,24,000 |
+
+- The slabs on ₹20 lakh are nil on the first ₹4 lakh, then ₹20,000, ₹40,000, ₹60,000 and ₹80,000 on the next four steps of ₹4 lakh.
+- Pay to working partners (within set limits) or to directors is a cost of the business, and is taxed in their own hands. It lowers the LLP and company figures.
+- A company's profit is taxed again when it is paid out as a dividend. A partner's share of an LLP's profit is not.
+
+**A business loan** of ₹5,00,000 at 18% over 3 years: ₹18,076 a month and ₹1,50,743 of interest.
+
+**GST on a bill.** ₹50,000 of work at 18% is ₹9,000 of GST, so the customer pays ₹59,000.
+
 ## Budget split
 
 The 50/30/20 rule of thumb applied to monthly income after tax:
@@ -310,6 +330,29 @@ Monthly amount needed to reach ₹5 crore at 60, at 10% a year:
 | 41 | ₹73,352 |
 
 All retirement figures are before tax, use monthly compounding and assume a constant return.
+
+## Starting later
+
+₹10,000 at the start of every month until 60, for later starting ages:
+
+| Starting age | Total put in | At 8% a year | At 10% a year |
+|---|---|---|---|
+| 41 | ₹22,80,000 | ₹53,59,322 | ₹68,16,491 |
+| 46 | ₹16,80,000 | ₹31,00,761 | ₹36,68,409 |
+| 51 | ₹10,80,000 | ₹15,84,791 | ₹17,55,042 |
+
+Monthly amount needed to reach ₹1 crore at 10% a year, stopping at 60 or at 65:
+
+| Starting age | By 60 | By 65 |
+|---|---|---|
+| 46 | ₹27,260 | ₹14,670 |
+| 51 | ₹56,979 | ₹27,260 |
+
+- Five more years of work roughly halves the monthly amount, because there are more deposits and each one grows for longer.
+- ₹25,000 a month from 46 to 60 at 10% gives ₹91,71,024. Raising it by 10% every year gives about ₹1,57,43,000.
+- The Senior Citizens' Savings Scheme at 8.2% on ₹30,00,000 pays ₹2,46,000 a year, or ₹61,500 a quarter, before tax.
+
+The savings figures are before tax and inflation, use monthly compounding and assume a constant return. At 6% inflation, ₹1 crore at 65 buys what about ₹75 lakh buys at 60.
 
 ## Loans
 
@@ -376,7 +419,7 @@ How a ₹48,00,000 loan at 8.5% over 20 years is repaid. The instalment is ₹41
 | 15 | ₹1,87,163 | ₹3,12,704 | ₹20,30,339 |
 | 20 | ₹22,274 | ₹4,77,593 | nil |
 
-Cash needed to buy a ₹60,00,000 ready home with an 80% loan: down payment ₹12,00,000, stamp duty and registration at 7% ₹4,20,000, processing fee at 0.5% plus GST ₹28,320, a total of ₹16,48,320. See [Buying a home](docs/12-buying-a-home.md).
+Cash needed to buy a ₹60,00,000 ready home with an 80% loan: down payment ₹12,00,000, stamp duty and registration at 7% ₹4,20,000, processing fee at 0.5% plus GST ₹28,320, a total of ₹16,48,320. See [Buying a home](docs/13-buying-a-home.md).
 
 ## Car loan and ownership
 
@@ -408,7 +451,7 @@ Five years of owning that car, with ₹2,00,000 down and ₹8,00,000 borrowed ov
 | Per month | ₹16,135 |
 | Per kilometre | ₹19 |
 
-Insurance renewals, servicing, tyres, parking and tolls are not included. See [Buying a car](docs/13-buying-a-car.md).
+Insurance renewals, servicing, tyres, parking and tolls are not included. See [Buying a car](docs/14-buying-a-car.md).
 
 ## Education loan
 
@@ -432,6 +475,6 @@ Simple interest is charged during the course and the repayment holiday, then equ
 | Monthly instalment | ₹53,730 | ₹42,984 |
 | Total paid | ₹96,71,446 | ₹87,37,157 |
 
-See [Higher studies and education loans](docs/14-higher-studies.md).
+See [Higher studies and education loans](docs/15-higher-studies.md).
 
 Sources are listed in [SOURCES.md](SOURCES.md).

@@ -2,11 +2,11 @@
 
 [Back to the guide](../README.md)
 
-Most money lost in your twenties is not lost to bad luck. It goes to a handful of products and pitches that look like shortcuts. This chapter names them, with the regulators' own figures. Outright fraud, such as fake calls, OTP theft and "digital arrest", is covered in [Paperwork and safety](17-paperwork-and-safety.md#protecting-yourself-from-fraud).
+A lot of the money people lose is not lost to bad luck. It goes to a handful of products and pitches that look like shortcuts. This chapter names them, with the regulators' own figures. Outright fraud, such as fake calls, OTP theft and "digital arrest", is covered in [Paperwork and safety](19-paperwork-and-safety.md#protecting-yourself-from-fraud).
 
 ## Trading futures and options
 
-Futures and options (F&O) are contracts that bet on where a share or an index will go, with borrowed exposure. They are sold to young people through apps, courses and screenshots of winning trades.
+Futures and options (F&O) are contracts that bet on where a share or an index will go, with borrowed exposure. They are sold through apps, courses and screenshots of winning trades.
 
 - **Most traders lose.** SEBI, the market regulator, studied trading records covering about 90% of individual F&O traders:
   - In 2025-26, **87.7% lost money**. Together the traders it studied lost ₹91,685 crore, about ₹1.17 lakh per trader.
@@ -57,7 +57,7 @@ ULIPs, endowment, money-back and "guaranteed" plans are the most commonly sold t
 
 ## Borrowing traps
 
-- **Paying only the minimum due on a credit card.** One large bank charges 3.75% a month (45% a year) plus GST on most of its cards. Pay less than the total and interest runs on the whole balance from the date of each purchase, and new purchases carry interest too until the old balance is cleared. See [Credit and loans](11-credit-and-loans.md#credit-cards).
+- **Paying only the minimum due on a credit card.** One large bank charges 3.75% a month (45% a year) plus GST on most of its cards. Pay less than the total and interest runs on the whole balance from the date of each purchase, and new purchases carry interest too until the old balance is cleared. See [Credit and loans](12-credit-and-loans.md#credit-cards).
 - **"No-cost" EMIs.** In 2013 the Reserve Bank warned that on zero-percent EMI offers, the interest is often hidden in a processing fee. In one large bank's current terms, the bank still charges interest and the seller gives a discount of the same amount. You still pay:
   - a processing fee of ₹99 to ₹699 plus GST, and
   - 18% GST on the interest part.

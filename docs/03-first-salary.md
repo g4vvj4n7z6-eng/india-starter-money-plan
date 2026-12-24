@@ -101,7 +101,7 @@ Under the Code on Wages and its central rules, the employer gives a wage slip, o
 - Choose the tax regime.
 - On payday, move money out before you spend it. The order is in [Money basics](01-money-basics.md#the-order-this-guide-follows):
   1. start the [emergency fund](05-emergency-fund.md);
-  2. clear any card or personal loan debt ([Credit and loans](11-credit-and-loans.md));
+  2. clear any card or personal loan debt ([Credit and loans](12-credit-and-loans.md));
   3. then invest according to your [risk profile](08-risk-profile.md).
 - Keep the offer letter, the appointment letter, every payslip and each Form 130. Loans, visas and the next employer will ask for them.
 
@@ -120,4 +120,4 @@ Under the Code on Wages and its central rules, the employer gives a wage slip, o
 - **Transfer the provident fund rather than withdrawing it,** for the reasons in [Retirement](10-retirement.md). With an Aadhaar-verified UAN and KYC done, the transfer may start on its own after the new employer's first contribution. Check the passbook, and if nothing moves, file a transfer claim online.
 - **Collect the papers:** the relieving letter, the experience letter, the last payslips and Form 130.
 - **Gratuity** applies in workplaces with 10 or more employees and is paid after five years with the employer, or earlier on death or disablement. It is 15 days' wages for each completed year, counting a part-year of more than six months as a year, with the last monthly wage divided by 26 to get a day's wage. It is capped at ₹20 lakh.
-- **Health cover:** check for a gap between the old group policy ending and the new one starting. See [Life events](16-life-events.md#changing-jobs).
+- **Health cover:** check for a gap between the old group policy ending and the new one starting. See [Life events](18-life-events.md#changing-jobs).

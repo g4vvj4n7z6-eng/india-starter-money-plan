@@ -51,5 +51,6 @@ Most of this guide applies to everyone. This page covers what differs depending 
 
 ## If you move between the two
 
+- Growing past a one-person income: [Starting a business](17-starting-a-business.md) covers structures, registration, funding and getting paid.
 - Leaving a job for self-employment: keep the provident fund account rather than cashing it out, buy your own health cover before the group policy ends, and build the larger emergency fund first if you can.
 - Taking a job after self-employment: keep filing returns for any side income, and keep the insurance you bought yourself.

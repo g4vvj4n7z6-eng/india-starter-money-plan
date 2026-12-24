@@ -9,7 +9,7 @@ A home is the largest purchase most people make, and the loan for it is the long
 Buying tends to go well when these are already true:
 
 - The [emergency fund](05-emergency-fund.md) is full and will stay full after the down payment.
-- Expensive debt is cleared. See [Credit and loans](11-credit-and-loans.md).
+- Expensive debt is cleared. See [Credit and loans](12-credit-and-loans.md).
 - Income is steady enough to carry an instalment for 15 to 20 years.
 - You expect to stay in the city for several years. Stamp duty, registration and brokerage are lost each time you buy and sell, so a short stay rarely recovers them.
 - Your credit score is in good shape. The rate a lender offers depends on it.

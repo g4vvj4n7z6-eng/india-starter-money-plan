@@ -62,10 +62,11 @@ def cloud(x: float, y: float, s: float = 1) -> str:
     return group(x, y, circle(18, 16, 14, "a-white") + circle(38, 10, 18, "a-white") + circle(60, 17, 13, "a-white") + rect(8, 14, 64, 16, "a-white", 8), s)
 
 
-def person(x: float, base: float, shirt: str, long_hair: bool = False, s: float = 1) -> str:
+def person(x: float, base: float, shirt: str, long_hair: bool = False, s: float = 1, older: bool = False) -> str:
     """Simple bust: no facial features, so the figure stays neutral."""
-    hair_back = path("M-24-92c0-34 48-34 48 0v36c-8 8-40 8-48 0z", "a-hair") if long_hair else ""
-    hair_front = path("M-22-88c-2-30 46-32 44 2-10-2-18-8-24-14-4 8-12 12-20 12z", "a-hair")
+    hair = "a-hair2" if older else "a-hair"
+    hair_back = path("M-24-92c0-34 48-34 48 0v36c-8 8-40 8-48 0z", hair) if long_hair else ""
+    hair_front = path("M-22-88c-2-30 46-32 44 2-10-2-18-8-24-14-4 8-12 12-20 12z", hair)
     body = path("M-46 0c0-34 14-50 46-50s46 16 46 50z", shirt)
     neck = rect(-8, -66, 16, 22, "a-skin2", 8)
     return group(x, base, hair_back + body + neck + circle(0, -82, 20, "a-skin") + hair_front, s)
@@ -172,7 +173,7 @@ def scene_beach() -> str:
     sand = path("M30 186c80-22 250-22 340 0v32a12 12 0 0 1-12 12H42a12 12 0 0 1-12-12z", "a-sand")
     palm = line("M74 206c4-50 10-78 26-104", "l-bark", 8) + "".join(path(d, "a-green") for d in ("M100 102c-34-20-60-4-66 18 22-10 44-12 66-18z", "M100 102c26-32 56-26 68-6-24-2-46 2-68 6z", "M100 102c-8-34 14-52 38-52-10 18-24 34-38 52z", "M100 102c26 0 44 16 44 36-14-14-28-26-44-36z"))
     bench = rect(172, 180, 116, 9, "a-bark", 4) + rect(172, 160, 116, 9, "a-bark", 4) + rect(182, 160, 7, 52, "a-bark", 3) + rect(270, 160, 7, 52, "a-bark", 3)
-    couple = person(208, 182, "a-coral", True, 0.62) + person(252, 182, "a-green", False, 0.62)
+    couple = person(208, 182, "a-coral", True, 0.62, True) + person(252, 182, "a-green", False, 0.62, True)
     return sun + sea + sand + palm + couple + bench
 
 
@@ -243,11 +244,30 @@ def scene_calendar() -> str:
     return ground() + page + cells + tick(298, 194, 26) + plant(62, 222, 60) + coin_stack(346, 222, 4)
 
 
+def scene_later() -> str:
+    """A tree planted later still grows: an older gardener, a sapling, a clock."""
+    clock = circle(312, 92, 44, "a-white") + circle(312, 92, 44, "a-ring") + line("M312 92V64M312 92l20 12", "l-ink", 5) + circle(312, 92, 5, "a-ink")
+    clock += "".join(circle(312 + dx, 92 + dy, 3, "a-ink2") for dx, dy in ((0, -34), (34, 0), (0, 34), (-34, 0)))
+    can = group(142, 128, rect(0, 14, 44, 36, "a-sky2", 8) + line("M44 28l22-12", "l-sky2", 8) + line("M8 14c0-18 28-18 28 0", "l-sky2", 5))
+    drops = "".join(circle(x, y, 3.5, "a-sky2") for x, y in ((214, 150), (220, 162), (210, 168)))
+    return ground() + clock + person(92, 222, "a-green", True, 1.2, True) + can + drops + pot(234, 222, 52) + plant(234, 180, 62) + coin_stack(312, 222, 4) + coin(356, 192, 13)
+
+
+def scene_business() -> str:
+    """A small shop front with an awning and an open sign."""
+    wall = rect(92, 92, 216, 130, "a-white", 6) + rect(92, 210, 216, 12, "a-green", 3)
+    awning = "".join(path(f"M{84 + i * 29} 84h29v26a14.5 14.5 0 0 1-29 0z", "a-coral" if i % 2 else "a-gold2") for i in range(8)) + rect(84, 72, 232, 16, "a-green", 5)
+    door = rect(228, 134, 56, 78, "a-green2", 5) + rect(236, 144, 40, 34, "a-sky", 3) + circle(274, 186, 4, "a-gold")
+    window = rect(110, 134, 100, 58, "a-sky", 5) + rect(110, 176, 100, 16, "a-bark", 3) + coin(134, 162, 12) + rect(152, 150, 20, 26, "a-coral", 3) + rect(180, 156, 18, 20, "a-gold", 3)
+    sign = line("M150 40l-14 32M250 40l14 32", "l-soft", 3) + rect(140, 26, 120, 30, "a-ink", 8) + tick(162, 41, 9) + rect(180, 37, 62, 8, "a-gold2", 4)
+    return ground() + wall + door + window + awning + sign + plant(62, 222, 58) + coin_stack(346, 222, 6)
+
+
 SCENES = {
     1: scene_basics, 2: scene_two_paths, 3: scene_salary, 4: scene_accounts, 5: scene_umbrella,
-    6: scene_shield, 7: scene_growth, 8: scene_balance, 9: scene_tax, 10: scene_beach,
-    11: scene_card, 12: scene_home, 13: scene_car, 14: scene_studies, 15: scene_travel,
-    16: scene_life, 17: scene_paper, 18: scene_trap, 19: scene_calendar,
+    6: scene_shield, 7: scene_growth, 8: scene_balance, 9: scene_tax, 10: scene_beach, 11: scene_later, 17: scene_business,
+    12: scene_card, 13: scene_home, 14: scene_car, 15: scene_studies, 16: scene_travel,
+    18: scene_life, 19: scene_paper, 20: scene_trap, 21: scene_calendar,
 }
 
 
@@ -269,11 +289,11 @@ def hero_scene() -> str:
     )
     trail = '<path d="M286 398c50-10 70-34 96-62s54-60 92-74" class="l-white" stroke-width="5" stroke-dasharray="3 14"/>'
     grown = coin_stack(330, 362, 3, 46) + plant(330, 332, 44) + coin_stack(404, 366, 5, 46) + plant(404, 316, 66)
-    people = person(150, 424, "a-coral", True, 1.2) + person(234, 424, "a-gold", False, 1.12)
+    people = person(240, 424, "a-sky2", True, 1.02, True) + person(80, 424, "a-gold", False, 1.08) + person(160, 424, "a-coral", True, 1.2)
     plane = group(188, 60, path("M0 26l74-26c10-2 14 6 6 12L56 26l8 40-12 4-18-34-22 8-2 14-8 2-4-20-14-12 6-4z", "a-white"), 0.9)
     extras = cloud(44, 74, 1.15) + cloud(300, 40, 0.9) + plane + coin(84, 226, 17) + coin(300, 168, 13)
     return (
         '<svg class="sm-art sm-art--hero" viewBox="0 0 600 420" role="img" '
-        'aria-label="Two young people looking out over hills at sunrise, with plants growing from stacks of coins on the way to a house">'
+        'aria-label="People of different ages looking out over hills at sunrise, with plants growing from stacks of coins on the way to a house">'
         + sky + extras + hills + trail + house(486, 262, 0.82) + grown + people + "</svg>"
     )
