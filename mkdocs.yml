@@ -1,0 +1,79 @@
+site_name: Starter Money
+site_description: A money guide for people in India in their 20s. Educational only, not advice.
+site_url: !ENV [SITE_URL, ""]
+docs_dir: site_src
+site_dir: site
+use_directory_urls: true
+copyright: Educational only. Not investment, tax, insurance or legal advice. Text released under CC BY 4.0.
+
+theme:
+  name: material
+  language: en
+  font: false
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - toc.follow
+
+extra:
+  generator: false
+
+extra_css:
+  - assets/extra.css
+
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+nav:
+  - Home: index.md
+  - Chapters:
+    - 01-money-basics.md
+    - 02-salaried-or-self-employed.md
+    - 03-first-salary.md
+    - 04-accounts-and-setup.md
+    - 05-emergency-fund.md
+    - 06-insurance.md
+    - 07-investing.md
+    - 08-risk-profile.md
+    - 09-tax.md
+    - 10-retirement.md
+    - 11-credit-and-loans.md
+    - 12-buying-a-home.md
+    - 13-buying-a-car.md
+    - 14-higher-studies.md
+    - 15-travel-and-foreign-money.md
+    - 16-life-events.md
+    - 17-paperwork-and-safety.md
+    - 18-money-traps.md
+    - 19-yearly-routine.md
+  - Supporting pages:
+    - NUMBERS.md
+    - SELF-INTERVIEW.md
+    - SOURCES.md
