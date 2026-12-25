@@ -11,6 +11,9 @@ import json
 import re
 from pathlib import Path
 
+import site_words
+from site_words import t
+
 ROOT = Path(__file__).resolve().parent.parent
 PICTURES = ROOT / "site-assets" / "share"
 MADE_FROM = PICTURES / "made-from.json"
@@ -64,15 +67,21 @@ def with_meta(name: str, text: str) -> str:
     stem = name.removesuffix(".md")
     if stem not in DESCRIPTIONS:
         raise ValueError(f"{name}: add a description to tools/site_share.py")
-    title = HOME_TITLE if stem == "index" else page_title(text)
+    title = t(HOME_TITLE) if stem == "index" else page_title(text)
     lines = "".join(f"{key}: {json.dumps(value, ensure_ascii=False)}\n" for key, value in (
-        ("description", DESCRIPTIONS[stem]), ("share", stem), ("share_title", title)))
+        ("description", t(DESCRIPTIONS[stem])), ("share", stem), ("share_title", title)))
     if text.startswith("---\n"):
         return "---\n" + lines + text[4:]
     return f"---\n{lines}---\n\n{text}"
 
 
+def pictures() -> Path:
+    """Where the share pictures of the language being built are kept."""
+    return PICTURES if site_words.lang == "en" else PICTURES / site_words.lang
+
+
 def missing_pictures(titles: dict[str, str]) -> list[str]:
     """Pages whose picture is missing or was made with an older title."""
-    made = json.loads(MADE_FROM.read_text(encoding="utf-8")) if MADE_FROM.is_file() else {}
-    return [stem for stem, title in titles.items() if made.get(stem) != title or not (PICTURES / f"{stem}.jpg").is_file()]
+    record = pictures() / MADE_FROM.name
+    made = json.loads(record.read_text(encoding="utf-8")) if record.is_file() else {}
+    return [stem for stem, title in titles.items() if made.get(stem) != title or not (pictures() / f"{stem}.jpg").is_file()]

@@ -3,13 +3,14 @@
    to their account. The rules for joining two copies are in progress-rules.js. */
 (function () {
   "use strict";
-  var rules = window.StarterProgress;
+  var rules = window.StarterProgress, T = window.StarterWords;
   if (!rules) return;
   var ITEMS = "sm-progress", ACCOUNT = "sm-account", SYNCED = "sm-synced", OWNER = "sm-owner", LEAVING = "sm-leaving", EMAIL = "sm-email", CLEARED = "sm-cleared";
   var WAIT = 1500, FRESH = 60000;
   var listeners = [], timer = null, sending = null;
   var canSave = true, inMemory = {};
   var base = typeof window.__md_scope === "object" ? window.__md_scope : new URL("/", location.href);
+  var root = T.root(base); // accounts live with the English site, whichever language is open
 
   function read(store, name) {
     try { return store.getItem(name); } catch (error) { canSave = false; return null; }
@@ -65,7 +66,7 @@
   }
 
   function api(method, path, body, keepalive) {
-    return fetch(new URL("api/" + path, base), {
+    return fetch(new URL("api/" + path, root), {
       method: method, credentials: "same-origin", keepalive: Boolean(keepalive),
       headers: method === "GET" ? {} : { "Content-Type": "application/json" },
       body: body === undefined ? undefined : JSON.stringify(body)
@@ -194,8 +195,8 @@
     if (!search) return;
     var link = make("a", "md-header__button md-icon sm-mine-link");
     link.href = new URL("progress/", base).href;
-    link.title = "My progress";
-    link.setAttribute("aria-label", "My progress");
+    link.title = T("My progress");
+    link.setAttribute("aria-label", T("My progress"));
     link.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16m4.6-12.4L10 14.2l-2.6-2.6L6 13l4 4 8-8z"/></svg>';
     search.before(link);
   }
@@ -219,9 +220,9 @@
     nav.append(link);
     refreshers.push(function () {
       var isIn = signedIn();
-      link.title = !isIn ? "Sign in to keep your progress on all your devices" : save.email() ? "Signed in as " + save.email() : "You are signed in";
+      link.title = !isIn ? T("Sign in to keep your progress on all your devices") : save.email() ? T("Signed in as {email}", { email: save.email() }) : T("You are signed in");
       link.classList.toggle("is-out", !isIn);
-      link.replaceChildren(avatar(), make("span", "sm-profile-link__name", isIn ? "My profile" : "Sign in"));
+      link.replaceChildren(avatar(), make("span", "sm-profile-link__name", isIn ? T("My profile") : T("Sign in")));
     });
   }
 
@@ -239,17 +240,18 @@
         else if (!next) next = item.card;
         item.card.classList.toggle("is-read", on);
         var chip = item.eyebrow.querySelector(".sm-chip");
-        if (on && !chip) item.eyebrow.append(make("span", "sm-chip", "✓ Read"));
+        if (on && !chip) item.eyebrow.append(make("span", "sm-chip", T("✓ Read")));
         if (!on && chip) chip.remove();
       });
       if (!done) return;
-      var words = make("p", "", done === cards.length ? "You have read all " + done + " chapters. " : "You have read " + done + " of " + cards.length + " chapters. ");
+      var count = { done: done, total: cards.length };
+      var words = make("p", "", (done === cards.length ? T("You have read all {done} chapters.", count) : T("You have read {done} of {total} chapters.", count)) + " ");
       if (next) {
-        var link = make("a", "", "Next: " + next.querySelector(".sm-card__title").textContent);
+        var link = make("a", "", T("Next: {title}", { title: next.querySelector(".sm-card__title").textContent }));
         link.href = next.getAttribute("href");
         words.append(link, " · ");
       }
-      var mine = make("a", "", "My progress");
+      var mine = make("a", "", T("My progress"));
       mine.href = "progress/";
       words.append(mine);
       strip.replaceChildren(bar(done, cards.length), words);
@@ -272,15 +274,15 @@
     var key = "done:" + place.getAttribute("data-read");
     var toggle = button("sm-button sm-button--primary", "", function () { set([key], !isOn(key)); });
     var words = make("p", "sm-read__words");
-    var mine = make("a", "", "See my progress");
+    var mine = make("a", "", T("See my progress"));
     mine.href = new URL("progress/", base).href;
     place.append(toggle, words);
     refreshers.push(function () {
       var on = isOn(key);
-      toggle.textContent = on ? "✓ Read" : "Mark as read";
+      toggle.textContent = on ? T("✓ Read") : T("Mark as read");
       toggle.setAttribute("aria-pressed", String(on));
       toggle.classList.toggle("sm-button--primary", !on);
-      words.replaceChildren(on ? "Marked as read. " : "Finished this chapter? ", on ? mine : "");
+      words.replaceChildren(on ? T("Marked as read.") + " " : T("Finished this chapter?") + " ", on ? mine : "");
     });
   }
 
@@ -307,17 +309,17 @@
     var tools = make("div", "sm-tools"), count = make("p", "sm-tools__count"), meter = make("div");
     count.setAttribute("role", "status");
     var undo = [];
-    var clear = button("sm-tools__button", "Clear ticks", function () {
+    var clear = button("sm-tools__button", T("Clear ticks"), function () {
       if (undo.length) { set(undo, true); undo = []; }
       else { undo = ticks.map(function (t) { return t.key; }).filter(isOn); set(undo, false); }
       refresh();
     });
-    var print = button("sm-tools__button", "Print the list", function () {
+    var print = button("sm-tools__button", T("Print the list"), function () {
       document.documentElement.classList.add("sm-print-list");
       window.print();
     });
     window.addEventListener("afterprint", function () { document.documentElement.classList.remove("sm-print-list"); });
-    var home = make("p", "sm-tools__note"), mine = make("a", "", "See all your progress");
+    var home = make("p", "sm-tools__note"), mine = make("a", "", T("See all your progress"));
     mine.href = new URL("progress/", base).href;
     tools.append(count, meter, print, clear, home);
     first.before(tools);
@@ -339,14 +341,14 @@
         if (t.box.checked) done += 1;
       });
       if (done) undo = [];
-      count.textContent = done + " of " + ticks.length + " done";
+      count.textContent = T("{done} of {total} done", { done: done, total: ticks.length });
       meter.replaceChildren(bar(done, ticks.length));
-      clear.textContent = undo.length ? "Undo" : "Clear ticks";
+      clear.textContent = undo.length ? T("Undo") : T("Clear ticks");
       clear.hidden = !done && !undo.length;
-      if (!save.works()) home.textContent = "Your browser is not letting this site save, so ticks will be lost when you close the page.";
-      else if (signedIn()) home.textContent = "Saved to your account.";
-      else home.replaceChildren("Saved on this device. ", mine, ".");
-      if (jump) jump.textContent = done ? "Checklist: " + done + " of " + ticks.length + " done" : "Go to the checklist: " + ticks.length + " things to tick";
+      if (!save.works()) home.textContent = T("Your browser is not letting this site save, so ticks will be lost when you close the page.");
+      else if (signedIn()) home.textContent = T("Saved to your account.");
+      else home.replaceChildren(T("Saved on this device.") + " ", mine, T("."));
+      if (jump) jump.textContent = done ? T("Checklist: {done} of {total} done", { done: done, total: ticks.length }) : T("Go to the checklist: {total} things to tick", { total: ticks.length });
     });
   }
 
@@ -354,7 +356,7 @@
   function linksPill() {
     var promise = document.querySelector("[data-links]"), panel = promise && promise.closest(".sm-fold__panel");
     if (!panel) return;
-    var go = make("a", "sm-jump-list", "Where to do this: " + promise.getAttribute("data-links") + " official links");
+    var go = make("a", "sm-jump-list", T("Where to do this: {count} official links", { count: promise.getAttribute("data-links") }));
     go.href = "#" + panel.previousElementSibling.id;
     var other = document.querySelector(".sm-jump-list");
     (other || document.querySelector(".sm-facts, .sm-calc, .sm-fold-all") || panel.previousElementSibling).before(go);

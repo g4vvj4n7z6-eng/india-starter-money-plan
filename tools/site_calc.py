@@ -12,6 +12,8 @@ import json
 from dataclasses import dataclass, field
 
 import site_art
+import site_words
+from site_words import t
 
 PAGE = "calculators.md"
 WORKINGS = "NUMBERS.md#the-calculators"
@@ -77,15 +79,17 @@ IN_CHAPTERS: dict[int, Placing] = {
 
 def calculator_html(kind: str, start: dict[str, float] | None = None, chapter_link: bool = False) -> str:
     calc = CALCULATORS[kind]
-    more = f' <a href="{calc.chapter}.md">Read the chapter: {html.escape(calc.chapter_title)}</a>.' if chapter_link else ""
+    read = t("Read the chapter: {title}").format(title=html.escape(t(calc.chapter_title)))
+    end = site_words.stop()
+    more = f' <a href="{calc.chapter}.md">{read}</a>{end}' if chapter_link else ""
     return (
         f'<section class="sm-calc" id="calculator-{kind}" aria-labelledby="calculator-{kind}-title">'
-        f'<p class="sm-calc__tag">Calculator</p><h2 class="sm-calc__title" id="calculator-{kind}-title">{html.escape(calc.title)}</h2>'
-        f'<p class="sm-calc__lead">{html.escape(calc.lead)}</p>'
+        f'<p class="sm-calc__tag">{t("Calculator")}</p><h2 class="sm-calc__title" id="calculator-{kind}-title">{html.escape(t(calc.title))}</h2>'
+        f'<p class="sm-calc__lead">{html.escape(t(calc.lead))}</p>'
         f'<div data-calc="{kind}" data-start="{html.escape(json.dumps(start or {}), quote=True)}">'
-        "<p>This calculator needs JavaScript, which is switched off in your browser.</p></div>"
-        f'<p class="sm-calc__note">{html.escape(calc.note)} An example to learn from, not advice. '
-        f'What you type stays on your device. <a href="{WORKINGS}">How it works</a>.{more}</p></section>'
+        f"<p>{t('This calculator needs JavaScript, which is switched off in your browser.')}</p></div>"
+        f'<p class="sm-calc__note">{html.escape(t(calc.note))} {t("An example to learn from, not advice. What you type stays on your device.")} '
+        f'<a href="{WORKINGS}">{t("How it works")}</a>{end}{more}</p></section>'
     )
 
 
@@ -95,11 +99,11 @@ def chapter_calculator(number: int) -> str:
 
 
 def calculators_page() -> str:
-    jumps = "".join(f'<li><a href="#calculator-{kind}">{html.escape(calc.title)}</a></li>' for kind, calc in CALCULATORS.items())
+    jumps = "".join(f'<li><a href="#calculator-{kind}">{html.escape(t(calc.title))}</a></li>' for kind, calc in CALCULATORS.items())
     banner = (
         '<div class="sm-banner sm-tint-1" markdown>\n\n<div class="sm-banner__text" markdown>\n\n'
-        f'<p class="sm-eyebrow">{len(CALCULATORS)} calculators</p>\n\n# Calculators\n\n</div>\n\n{site_art.calculator_scene()}\n\n</div>'
+        f'<p class="sm-eyebrow">{t("{count} calculators").format(count=len(CALCULATORS))}</p>\n\n# {t("Calculators")}\n\n</div>\n\n{site_art.calculator_scene()}\n\n</div>'
     )
-    intro = "Try the guide's sums with your own numbers. Each one opens with an example, so change what you like."
+    intro = t("Try the guide's sums with your own numbers. Each one opens with an example, so change what you like.")
     blocks = "\n\n".join(calculator_html(kind, chapter_link=True) for kind in CALCULATORS)
-    return f'---\ntitle: "Calculators"\nhide:\n  - toc\n---\n\n{banner}\n\n{intro}\n\n<ul class="sm-jumps">{jumps}</ul>\n\n{blocks}\n'
+    return f'---\ntitle: "{t("Calculators")}"\nhide:\n  - toc\n---\n\n{banner}\n\n{intro}\n\n<ul class="sm-jumps">{jumps}</ul>\n\n{blocks}\n'

@@ -16,6 +16,8 @@ import os
 
 import site_art
 import site_progress
+import site_words
+from site_words import t
 
 PAGE = "privacy.md"
 UPDATED = "25 December 2026"
@@ -77,7 +79,9 @@ Accounts are for people aged 18 or over, so please do not make one. Everything e
 
 CHANGES = """## If this policy changes
 
-We will change the date at the top and say here what is different. This is the first version. Later on the same day we added the My profile page, the Delete my progress button, and the note that your browser remembers your email while you are signed in."""
+We will change the date at the top and say here what is different. This is the first version. Later on the same day we added the My profile page, the Delete my progress button, and the note that your browser remembers your email while you are signed in.
+
+This policy is also in Hindi. If the two ever differ, the English page is the one that counts."""
 
 
 def owner() -> str:
@@ -89,14 +93,15 @@ def privacy_page(run_by: str, has_accounts: bool) -> str:
         raise ValueError("Set SITE_OWNER: a site with accounts has to say who keeps people's data")
     banner = (
         '<div class="sm-banner sm-tint-2" markdown>\n\n<div class="sm-banner__text" markdown>\n\n'
-        f'<p class="sm-eyebrow">Last updated {UPDATED}</p>\n\n# Privacy policy\n\n</div>\n\n{site_art.scene(22)}\n\n</div>'
+        f'<p class="sm-eyebrow">{t("Last updated {date}").format(date=t(UPDATED))}</p>\n\n# {t("Privacy policy")}\n\n</div>\n\n{site_art.scene(22)}\n\n</div>'
     )
-    short = "\n".join(f"- {line}" for line in (SHORT + (SHORT_ACCOUNT,) if has_accounts else SHORT))
-    who = f"\n\n## Who runs this site\n\nStarter Money is run by {html.escape(run_by)}. It decides how the details described here are used, and is responsible for them." if run_by else ""
-    parts = [READING]
+    short = "\n".join(f"- {t(line)}" for line in (SHORT + (SHORT_ACCOUNT,) if has_accounts else SHORT))
+    ran = t("Starter Money is run by {owner}. It decides how the details described here are used, and is responsible for them.").format(owner=html.escape(run_by))
+    who = f"\n\n## {t('Who runs this site')}\n\n{ran}" if run_by else ""
+    parts = [site_words.lines(READING)]
     if has_accounts:
-        kept = "\n\n".join(f"**{name}.** {words}" for name, words in site_progress.KEPT if name != site_progress.UNDER_18)
-        parts += [ACCOUNT.format(kept=kept), UNDER_18]
+        kept = "\n\n".join(f"**{t(name)}{site_words.stop()}** {t(words)}" for name, words in site_progress.KEPT if name != site_progress.UNDER_18)
+        parts += [site_words.lines(ACCOUNT).format(kept=kept), site_words.lines(UNDER_18)]
     return (
-        f'---\ntitle: "Privacy policy"\nhide:\n  - toc\n---\n\n{banner}\n\n{short}{who}\n\n' + "\n\n".join([*parts, CHANGES]) + "\n"
+        f'---\ntitle: "{t("Privacy policy")}"\nhide:\n  - toc\n---\n\n{banner}\n\n{short}{who}\n\n' + "\n\n".join([*parts, site_words.lines(CHANGES)]) + "\n"
     )

@@ -10,6 +10,8 @@ from __future__ import annotations
 import html
 from dataclasses import dataclass
 
+from site_words import t
+
 
 @dataclass(frozen=True)
 class Fact:
@@ -380,18 +382,18 @@ def facts_html(number: int) -> str:
     if not facts:
         return ""
     items = "".join(
-        f'<li class="sm-fact"><span class="sm-fact__value">{html.escape(f.value)}</span>'
-        f'<span class="sm-fact__label">{html.escape(f.label)}</span></li>'
+        f'<li class="sm-fact"><span class="sm-fact__value">{html.escape(t(f.value))}</span>'
+        f'<span class="sm-fact__label">{html.escape(t(f.label))}</span></li>'
         for f in facts
     )
-    return f'<ul class="sm-facts" aria-label="Key figures in this chapter">{items}</ul>'
+    return f'<ul class="sm-facts" aria-label="{t("Key figures in this chapter")}">{items}</ul>'
 
 
 def _figure(title: str, note: str, body: str, anchor: str) -> str:
-    link = f' <a href="NUMBERS.md#{anchor}">See the workings</a>' if anchor else ""
+    link = f' <a href="NUMBERS.md#{anchor}">{t("See the workings")}</a>' if anchor else ""
     return (
-        f'<figure class="sm-chart"><figcaption><strong>{html.escape(title)}</strong></figcaption>'
-        f'{body}<p class="sm-chart__note">{html.escape(note)}{link}</p></figure>'
+        f'<figure class="sm-chart"><figcaption><strong>{html.escape(t(title))}</strong></figcaption>'
+        f'{body}<p class="sm-chart__note">{html.escape(t(note))}{link}</p></figure>'
     )
 
 
@@ -401,22 +403,23 @@ def _bars(chart: Chart, top: float) -> str:
         width = round(bar.value / top, 4)
         strong = " sm-bar--strong" if bar.strong else ""
         rows.append(
-            f'<li class="sm-bar{strong}" title="{html.escape(bar.label)}: {html.escape(bar.shown)}">'
-            f'<span class="sm-bar__label">{html.escape(bar.label)}</span>'
+            f'<li class="sm-bar{strong}" title="{html.escape(t(bar.label))}: {html.escape(t(bar.shown))}">'
+            f'<span class="sm-bar__label">{html.escape(t(bar.label))}</span>'
             f'<span class="sm-bar__track"><span class="sm-bar__fill" style="--w:{width}"></span>'
-            f'<span class="sm-bar__value">{html.escape(bar.shown)}</span></span></li>'
+            f'<span class="sm-bar__value">{html.escape(t(bar.shown))}</span></span></li>'
         )
     return f'<ul class="sm-bars">{"".join(rows)}</ul>'
 
 
 def _stack(chart: Stack) -> str:
-    first, second = chart.names
+    first, second = (t(name) for name in chart.names)
     legend = (
         f'<p class="sm-legend"><span class="sm-key sm-key--one"></span>{html.escape(first)}'
         f'<span class="sm-key sm-key--two"></span>{html.escape(second)}</p>'
     )
     rows = []
     for label, a, a_shown, b, b_shown in chart.rows:
+        label = t(label)
         share = round(100 * a / (a + b), 2)
         rows.append(
             f'<li class="sm-bar" title="{label}: {first.lower()} {a_shown}, {second.lower()} {b_shown}">'

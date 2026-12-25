@@ -9,6 +9,8 @@ from __future__ import annotations
 import html
 import re
 
+import site_words
+
 ENTRY = re.compile(r"^- \*\*([A-Z&]{2,6}) \(([^)]+)\)\.\*\* (.+)$", re.M)
 PROTECTED = re.compile(r"(\[[^\]]*\]\([^)]*\)|<[^>]+>|`[^`]*`|\{[^}]*\})")
 LINK = re.compile(r"\[([^\]]+)\]\([^)]+\)")
@@ -18,8 +20,8 @@ def short_forms(glossary: str) -> dict[str, str]:
     """Map each short form to 'Expansion. First sentence of its meaning.'"""
     hints = {}
     for short, expansion, meaning in ENTRY.findall(glossary):
-        sentence = re.split(r"(?<=[a-z0-9)])\. ", LINK.sub(r"\1", meaning))[0].rstrip(".")
-        hints[short] = f"{expansion[0].upper()}{expansion[1:]}. {sentence}."
+        sentence = re.split(r"(?<=[a-z0-9)])\. |(?<=।) ", LINK.sub(r"\1", meaning))[0].rstrip(".।")
+        hints[short] = f"{expansion[0].upper()}{expansion[1:]}. {sentence}{site_words.stop()}"
     return hints
 
 

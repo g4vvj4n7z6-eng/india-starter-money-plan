@@ -386,3 +386,20 @@ body {
 }
 .md-footer-meta .md-copyright { font-size: 0.68rem; line-height: 1.6; }
 .md-footer-meta.md-typeset .md-copyright a { color: var(--md-typeset-a-color); text-decoration: underline; text-underline-offset: 0.15em; }
+
+/* Hindi. Devanagari has no capital letters, hangs from a top line and stacks marks above and
+   below it, so it needs more room between lines and no squeezing or spreading of letters. */
+:lang(hi) .md-typeset { line-height: 1.85; }
+:lang(hi) :is(h1, h2, h3, .md-header__title, .sm-hero__title, .sm-stat__value, .sm-card__title, .sm-mine__big) { letter-spacing: 0 !important; }
+:lang(hi) .md-typeset :is(h1, h2, .sm-hero__title) { line-height: 1.35; }
+:lang(hi) :is(.sm-eyebrow, .sm-hero__eyebrow, .sm-card__eyebrow, .sm-stage__span, .sm-calc__tag, .md-nav__item--section > .md-nav__link) { letter-spacing: 0 !important; font-size: 0.72rem !important; }
+:lang(hi) .md-typeset .sm-button, :lang(hi) .md-nav__link { line-height: 1.5; }
+/* A word of the other language inside a page keeps its own spacing. */
+:lang(hi) :lang(en) { letter-spacing: normal; }
+
+/* The language menu in the header. */
+.md-header .md-select__inner { background: var(--sm-surface); color: var(--md-default-fg-color); border: 1px solid var(--sm-border); border-radius: 12px; box-shadow: var(--sm-shadow); }
+.md-header .md-select__inner::after { display: none; }
+.md-header .md-select__link { font-weight: 650; }
+.md-header .md-select__link[aria-current] { color: var(--md-primary-fg-color); }
+.md-typeset .sm-hero__meta a { font-weight: 700; }

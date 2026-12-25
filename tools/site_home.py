@@ -11,9 +11,12 @@ import pathlib
 import re
 from dataclasses import dataclass
 
+import check_hindi
 import site_art
 import site_films
 import site_progress
+import site_words
+from site_words import t
 
 ROW = re.compile(r"^\| (\d+) \| \[(.+?)\]\(docs/([^)]+)\.md\) \| (.+?) \|\s*$")
 
@@ -72,7 +75,7 @@ def chapter_card(chapter: Chapter) -> str:
     return (
         f'<a class="sm-card sm-tint-{(chapter.number - 1) % 4}" href="{chapter.slug}/">'
         f'<span class="sm-card__art">{site_art.scene(chapter.number)}</span>'
-        f'<span class="sm-card__body"><span class="sm-card__eyebrow">Chapter {chapter.number}</span>'
+        f'<span class="sm-card__body"><span class="sm-card__eyebrow">{t("Chapter {number}").format(number=chapter.number)}</span>'
         f'<span class="sm-card__title">{html.escape(chapter.title)}</span>'
         f'<span class="sm-card__text">{html.escape(chapter.summary)}</span></span></a>'
     )
@@ -93,15 +96,15 @@ def stage_sections(chapters: list[Chapter], icons_dir: pathlib.Path) -> str:
     for name, blurb, numbers in STAGES:
         cards = [chapter_card(c) for c in chapters if c.number in numbers]
         if name == "Every year":
-            cards += [reference_card(slug, title, text, icon_svg(icons_dir, icon)) for slug, title, text, icon in EXTRA_CARDS]
+            cards += [reference_card(slug, t(title), t(text), icon_svg(icons_dir, icon)) for slug, title, text, icon in EXTRA_CARDS]
         if not cards:
             continue
         first, last = numbers.start, min(numbers.stop - 1, total)
-        span = f"Chapter {first}" if first == last else f"Chapters {first} to {last}"
+        span = t("Chapter {number}").format(number=first) if first == last else t("Chapters {first} to {last}").format(first=first, last=last)
         blocks.append(
             '<section class="sm-stage">'
             f'<div class="sm-stage__head"><p class="sm-stage__span">{span}</p>'
-            f"<h2>{html.escape(name)}</h2><p>{html.escape(blurb)}</p></div>"
+            f"<h2>{html.escape(t(name))}</h2><p>{html.escape(t(blurb))}</p></div>"
             f'<div class="sm-cards sm-cards--{len(cards)}">{"".join(cards)}</div>'
             "</section>"
         )
@@ -111,51 +114,61 @@ def stage_sections(chapters: list[Chapter], icons_dir: pathlib.Path) -> str:
 def readme_parts(readme: str) -> tuple[str, str, str, str]:
     """Return (intro, disclaimer, last_checked, rest) from the README."""
     intro = re.search(r"^# .+?\n\n(.+?)\n", readme, re.S).group(1).strip()
-    disclaimer = re.search(r"^> \*\*Educational only\.\*\* (.+)$", readme, re.M).group(1).strip()
-    checked = re.search(r"^\*\*(Figures last checked: [^*]+)\*\*", readme, re.M).group(1).rstrip(".")
-    rest = readme[readme.index("## The short version"):]
-    rest = rest[: rest.index("## Licence")].rstrip() if "## Licence" in rest else rest
+    disclaimer = re.search(rf"^> \*\*{re.escape(t('Educational only.'))}\*\* (.+)$", readme, re.M).group(1).strip()
+    checked = re.search(rf"^\*\*({re.escape(t('Figures last checked:'))} [^*]+)\*\*", readme, re.M).group(1).rstrip(".।")
+    rest = readme[readme.index(f"## {t('The short version')}"):]
+    licence = f"## {t('Licence')}"
+    rest = rest[: rest.index(licence)].rstrip() if licence in rest else rest
     return intro, disclaimer, checked, rest
+
+
+def other_language() -> str:
+    """A link to this page in the other language, when the guide has a Hindi version."""
+    if not check_hindi.is_complete():
+        return ""
+    if site_words.lang == "en":
+        return ' · <a href="hi/" lang="hi" hreflang="hi">हिंदी में पढ़ें</a>'
+    return ' · <a href="../" lang="en" hreflang="en">Read in English</a>'
 
 
 def hero(chapter_count: int, checked: str) -> str:
     stats = "".join(
-        f'<div class="sm-stat"><span class="sm-stat__value">{html.escape(v)}</span>'
-        f'<span class="sm-stat__label">{html.escape(label)}</span></div>'
+        f'<div class="sm-stat"><span class="sm-stat__value">{html.escape(t(v))}</span>'
+        f'<span class="sm-stat__label">{html.escape(t(label))}</span></div>'
         for v, label in HERO_STATS
     )
     return (
         '<section class="sm-hero">'
         '<div class="sm-hero__copy">'
-        f'<p class="sm-hero__eyebrow">A free guide for India · {chapter_count} chapters</p>'
-        '<h1 class="sm-hero__title">Money, sorted at <span>any age</span>.</h1>'
-        f'<p class="sm-hero__lead">{html.escape(HERO_LEAD)}</p>'
+        f'<p class="sm-hero__eyebrow">{t("A free guide for India · {count} chapters").format(count=chapter_count)}</p>'
+        f'<h1 class="sm-hero__title">{t("Money, sorted at <span>any age</span>.")}</h1>'
+        f'<p class="sm-hero__lead">{html.escape(t(HERO_LEAD))}</p>'
         '<div class="sm-hero__actions">'
-        '<a class="sm-button sm-button--primary" href="#where-to-start">Where should I start?</a>'
-        '<a class="sm-button" href="01-money-basics/">Chapter 1</a>'
-        '<a class="sm-button" href="links/">Do it now: official links</a>'
-        '<a class="sm-button" href="calculators/">Calculators</a>'
+        f'<a class="sm-button sm-button--primary" href="#where-to-start">{t("Where should I start?")}</a>'
+        f'<a class="sm-button" href="01-money-basics/">{t("Chapter {number}").format(number=1)}</a>'
+        f'<a class="sm-button" href="links/">{t("Do it now: official links")}</a>'
+        f'<a class="sm-button" href="calculators/">{t("Calculators")}</a>'
         "</div>"
-        f'<p class="sm-hero__meta">{html.escape(checked)} · every figure has a listed source</p>'
+        f'<p class="sm-hero__meta">{t("{checked} · every figure has a listed source").format(checked=html.escape(checked))}{other_language()}</p>'
         "</div>"
         f'<div class="sm-hero__art">{site_art.hero_scene()}</div>'
         "</section>"
-        f'<div class="sm-stats" aria-label="Examples from the guide">{stats}</div>'
+        f'<div class="sm-stats" aria-label="{t("Examples from the guide")}">{stats}</div>'
     )
 
 
 def quiz_section() -> str:
     """Five questions that lead to a short reading list. start-quiz.js builds it."""
     return (
-        '<section class="sm-quiz" id="where-to-start"><h2>Where should I start?</h2>'
-        '<p class="sm-quiz__lead">Five quick questions, then the chapters to read first. Your answers are not saved.</p>'
-        '<div data-start-quiz><p>Read chapters 1 to 6 first, in order. They are the base for everything else.</p></div></section>'
+        f'<section class="sm-quiz" id="where-to-start"><h2>{t("Where should I start?")}</h2>'
+        f'<p class="sm-quiz__lead">{t("Five quick questions, then the chapters to read first. Your answers are not saved.")}</p>'
+        f'<div data-start-quiz><p>{t("Read chapters 1 to 6 first, in order. They are the base for everything else.")}</p></div></section>'
     )
 
 
 def film_section() -> str:
     """The overview film, when it has been made."""
-    return site_films.film_html("00-start-here", "Where to start")
+    return site_films.film_html("00-start-here", t("Where to start"))
 
 
 def build_home(readme: str, icons_dir: pathlib.Path) -> str:
@@ -163,10 +176,10 @@ def build_home(readme: str, icons_dir: pathlib.Path) -> str:
     if not chapters:
         raise ValueError("No chapter rows found in the README table")
     _, disclaimer, checked, rest = readme_parts(readme)
-    note = f'<div class="sm-note"><strong>Educational only.</strong> {html.escape(disclaimer)}</div>'
+    note = f'<div class="sm-note"><strong>{t("Educational only.")}</strong> {html.escape(disclaimer)}</div>'
     return "\n\n".join(
         [
-            "---\ntitle: Home\nhide:\n  - navigation\n  - toc\n---",
+            f"---\ntitle: {t('Home')}\nhide:\n  - navigation\n  - toc\n---",
             hero(len(chapters), checked),
             site_progress.home_strip(),
             film_section(),

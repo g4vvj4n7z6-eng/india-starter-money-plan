@@ -1,6 +1,8 @@
 .venv/
 site/
 site_src/
+site_src_hi/
+mkdocs.hi.yml
 .cache/
 __pycache__/
 .pytest_cache/

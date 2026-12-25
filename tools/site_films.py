@@ -16,6 +16,9 @@ import re
 import shutil
 from pathlib import Path
 
+import site_words
+from site_words import t
+
 ROOT = Path(__file__).resolve().parent.parent
 CUE_END = re.compile(r"--> (\d\d):(\d\d):(\d\d)\.\d+")
 FILM_FILES = (".mp4", ".webp", ".vtt")
@@ -34,7 +37,7 @@ def length_words(captions: str) -> str:
     """'1 min 40 s' from the last caption's end time."""
     hours, minutes, seconds = (int(x) for x in CUE_END.findall(captions)[-1])
     minutes += 60 * hours
-    return f"{minutes} min {seconds} s" if minutes else f"{seconds} s"
+    return t("{minutes} min {seconds} s").format(minutes=minutes, seconds=seconds) if minutes else t("{seconds} s").format(seconds=seconds)
 
 
 def film_html(stem: str, title: str) -> str:
@@ -43,15 +46,15 @@ def film_html(stem: str, title: str) -> str:
         return ""
     captions = (films_folder() / f"{stem}.vtt").read_text(encoding="utf-8")
     name = html.escape(title, quote=True)
-    root = f"films/{stem}"
+    root = f"films/{stem}" if site_words.lang == "en" else f"../films/{stem}"  # one copy of the films serves every language
     return (
         '<figure class="sm-film">'
-        f'<video controls playsinline preload="none" poster="{root}.webp" width="1920" height="1080" aria-label="Film: {name}">'
+        f'<video controls playsinline preload="none" poster="{root}.webp" width="1920" height="1080" aria-label="{t("Film: {name}").format(name=name)}">'
         f'<source src="{root}/play.m3u8" type="application/vnd.apple.mpegurl">'
         f'<source src="{root}.mp4" type="video/mp4">'
         f'<track kind="captions" src="{root}.vtt" srclang="en" label="English" default>'
         "</video>"
-        f"<figcaption><strong>Watch instead of reading.</strong> {length_words(captions)}, with captions. The voice is computer-made.</figcaption></figure>"
+        "<figcaption>" + t("<strong>Watch instead of reading.</strong> {length}, with captions. The voice is computer-made.").format(length=length_words(captions)) + "</figcaption></figure>"
     )
 
 

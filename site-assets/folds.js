@@ -30,7 +30,7 @@
 
   function refresh() {
     var allOpen = headings.every(isOpen);
-    toggleAll.textContent = allOpen ? "Fold all sections" : "Open all sections";
+    toggleAll.textContent = allOpen ? window.StarterWords("Fold all sections") : window.StarterWords("Open all sections");
   }
 
   headings.forEach(function (heading) {

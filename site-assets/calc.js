@@ -2,7 +2,7 @@
    Nothing typed here is saved or sent anywhere. */
 (function () {
   "use strict";
-  var S = window.StarterSums;
+  var S = window.StarterSums, T = window.StarterWords;
   var places = document.querySelectorAll("[data-calc]");
   if (!S || !places.length) return;
 
@@ -18,13 +18,16 @@
   function count(key, label, value, unit, min, top, max, extra) {
     return Object.assign({ key: key, label: label, value: value, kind: COUNT, unit: unit, min: min, max: max, bottom: min, top: top, step: 1 }, extra);
   }
-  function plural(number, word) {
-    return number + " " + word + (number === 1 ? "" : "s");
+  function months(n) { return n === 1 ? T("{n} month", { n: n }) : T("{n} months", { n: n }); }
+  function years(n) { return n === 1 ? T("{n} year", { n: n }) : T("{n} years", { n: n }); }
+  function monthsInWords(count) {
+    var whole = Math.floor(count / 12), rest = count % 12;
+    if (!whole) return months(rest);
+    return rest ? T("{years} and {months}", { years: years(whole), months: months(rest) }) : years(whole);
   }
-  function monthsInWords(months) {
-    var years = Math.floor(months / 12), rest = months % 12;
-    if (!years) return plural(rest, "month");
-    return plural(years, "year") + (rest ? " and " + plural(rest, "month") : "");
+  /* "₹48 lakh", with the unit in the reader's language. */
+  function inWords(number) {
+    return S.inWords(number).replace(" crore", " " + T("crore")).replace(" lakh", " " + T("lakh"));
   }
 
   /* Each calculator: its boxes, and what to show for the values typed.
@@ -32,120 +35,120 @@
   var CALCULATORS = {
     pay: {
       fields: [
-        money("ctc", "CTC a year", 900000, 5000000, 10000, { min: 60000 }),
-        money("variable", "Variable or bonus pay in that CTC, a year", 90000, 1000000, 5000, { follows: ["ctc", 0.1, 1000] }),
-        money("basic", "Basic pay and dearness allowance, a month", 35000, 200000, 500, { follows: ["ctc", 35 / 900, 500], hint: "Use the figure in your offer letter or payslip." }),
-        { key: "pf", label: "Provident fund, from you and your employer", kind: "choice", value: "ceiling",
-          options: [["ceiling", "12% of \u20b925,000 at most"], ["full", "12% of full basic pay"], ["none", "None"]] },
-        money("insurance", "Insurance counted in CTC, a year", 6000, 50000, 500),
-        money("professionalTax", "Professional tax, a month", 200, 300, 10, { max: 2500, hint: "\u20b9200 in Maharashtra and Karnataka. Some states charge none." }),
-        { key: "gratuity", label: "Gratuity is counted in CTC", kind: "tick", value: true }
+        money("ctc", T("CTC a year"), 900000, 5000000, 10000, { min: 60000 }),
+        money("variable", T("Variable or bonus pay in that CTC, a year"), 90000, 1000000, 5000, { follows: ["ctc", 0.1, 1000] }),
+        money("basic", T("Basic pay and dearness allowance, a month"), 35000, 200000, 500, { follows: ["ctc", 35 / 900, 500], hint: T("Use the figure in your offer letter or payslip.") }),
+        { key: "pf", label: T("Provident fund, from you and your employer"), kind: "choice", value: "ceiling",
+          options: [["ceiling", T("12% of \u20b925,000 at most")], ["full", T("12% of full basic pay")], ["none", T("None")]] },
+        money("insurance", T("Insurance counted in CTC, a year"), 6000, 50000, 500),
+        money("professionalTax", T("Professional tax, a month"), 200, 300, 10, { max: 2500, hint: T("\u20b9200 in Maharashtra and Karnataka. Some states charge none.") }),
+        { key: "gratuity", label: T("Gratuity is counted in CTC"), kind: "tick", value: true }
       ],
       show: function (v) {
         var r = S.takeHome(v);
-        if (r.problem === "basic") return { problem: "The basic pay is more than what is left of this CTC. Check the CTC, the variable pay and the basic pay." };
-        if (r.problem === "surcharge") return { problem: "This calculator stops at \u20b950 lakh of taxable pay a year. Above that an extra tax, called a surcharge, begins." };
+        if (r.problem === "basic") return { problem: T("The basic pay is more than what is left of this CTC. Check the CTC, the variable pay and the basic pay.") };
+        if (r.problem === "surcharge") return { problem: T("This calculator stops at \u20b950 lakh of taxable pay a year. Above that an extra tax, called a surcharge, begins.") };
         var paper = v.ctc / 12;
         return {
-          label: "Reaches your bank each month", value: S.rupees(r.inHand),
-          sub: Math.round(100 * r.inHand / paper) + "% of CTC \u00f7 12, which is " + S.rupees(paper),
-          split: [["In hand", r.inHand, "two"], ["Everything else", paper - r.inHand, "one"]],
+          label: T("Reaches your bank each month"), value: S.rupees(r.inHand),
+          sub: T("{share}% of CTC \u00f7 12, which is {amount}", { share: Math.round(100 * r.inHand / paper), amount: S.rupees(paper) }),
+          split: [[T("In hand"), r.inHand, "two"], [T("Everything else"), paper - r.inHand, "one"]],
           lines: [
-            ["Monthly pay before deductions", S.rupees(r.gross)],
-            ["Your provident fund", minus(r.pf)],
-            r.esi ? ["State insurance (ESI), 0.75%", minus(r.esi)] : null,
-            ["Professional tax", minus(v.professionalTax)],
-            ["Income tax, new regime", r.tax ? minus(r.tax) : "Nil"],
-            v.variable ? ["Variable pay after tax, if paid in full", S.rupees(r.variableAfterTax) + " a year"] : null,
-            r.pf ? ["Going into your provident fund", S.rupees(r.pfYearly) + " a year"] : null
+            [T("Monthly pay before deductions"), S.rupees(r.gross)],
+            [T("Your provident fund"), minus(r.pf)],
+            r.esi ? [T("State insurance (ESI), 0.75%"), minus(r.esi)] : null,
+            [T("Professional tax"), minus(v.professionalTax)],
+            [T("Income tax, new regime"), r.tax ? minus(r.tax) : T("Nil")],
+            v.variable ? [T("Variable pay after tax, if paid in full"), T("{amount} a year", { amount: S.rupees(r.variableAfterTax) })] : null,
+            r.pf ? [T("Going into your provident fund"), T("{amount} a year", { amount: S.rupees(r.pfYearly) })] : null
           ]
         };
       }
     },
     fund: {
       fields: [
-        money("spending", "Your spending a month", 30000, 200000, 1000, { min: 1000 }),
-        count("months", "Months to cover", 6, "month", 1, 12, 36, { hint: "3 to 6 is usual. Often 6 to 12 if your income is irregular." }),
-        money("saved", "Already set aside", 40000, 1000000, 5000),
-        money("saving", "You can add each month", 10000, 100000, 500)
+        money("spending", T("Your spending a month"), 30000, 200000, 1000, { min: 1000 }),
+        count("months", T("Months to cover"), 6, "month", 1, 12, 36, { hint: T("3 to 6 is usual. Often 6 to 12 if your income is irregular.") }),
+        money("saved", T("Already set aside"), 40000, 1000000, 5000),
+        money("saving", T("You can add each month"), 10000, 100000, 500)
       ],
       show: function (v) {
         var r = S.emergency(v);
-        var wait = r.left === 0 ? "You are there" : r.wait === null ? "Add a monthly amount to see" : monthsInWords(r.wait);
+        var wait = r.left === 0 ? T("You are there") : r.wait === null ? T("Add a monthly amount to see") : monthsInWords(r.wait);
         return {
-          label: "Your emergency fund", value: S.rupees(r.target),
-          sub: r.left === 0 ? "You already have this much." : S.rupees(r.left) + " left to save",
-          split: [["Set aside", r.saved, "two"], ["Left to save", r.left, "one"]],
-          lines: [["Time to get there", wait], ["If spending rises by \u20b91,000 a month, the fund grows by", S.rupees(1000 * v.months)]]
+          label: T("Your emergency fund"), value: S.rupees(r.target),
+          sub: r.left === 0 ? T("You already have this much.") : T("{amount} left to save", { amount: S.rupees(r.left) }),
+          split: [[T("Set aside"), r.saved, "two"], [T("Left to save"), r.left, "one"]],
+          lines: [[T("Time to get there"), wait], [T("If spending rises by \u20b91,000 a month, the fund grows by"), S.rupees(1000 * v.months)]]
         };
       }
     },
     cover: {
       fields: [
-        money("spending", "What your family spends a month, without you", 40000, 300000, 1000, { min: 1000 }),
-        count("years", "Years they would need it", 20, "year", 1, 40, 60),
-        money("loans", "Loans to clear", 2000000, 2 * CR, LAKH / 2),
-        money("goals", "Big goals to pay for, such as education", 1500000, 2 * CR, LAKH / 2),
-        money("savings", "Savings they could use", 1000000, 2 * CR, LAKH / 2, { hint: "Leave out the home they live in." }),
-        money("existing", "Life cover you already have", 0, 3 * CR, LAKH, { hint: "Cover from your employer ends with the job." }),
-        money("income", "Your income a year", 1200000, 5000000, 10000)
+        money("spending", T("What your family spends a month, without you"), 40000, 300000, 1000, { min: 1000 }),
+        count("years", T("Years they would need it"), 20, "year", 1, 40, 60),
+        money("loans", T("Loans to clear"), 2000000, 2 * CR, LAKH / 2),
+        money("goals", T("Big goals to pay for, such as education"), 1500000, 2 * CR, LAKH / 2),
+        money("savings", T("Savings they could use"), 1000000, 2 * CR, LAKH / 2, { hint: T("Leave out the home they live in.") }),
+        money("existing", T("Life cover you already have"), 0, 3 * CR, LAKH, { hint: T("Cover from your employer ends with the job.") }),
+        money("income", T("Your income a year"), 1200000, 5000000, 10000)
       ],
       show: function (v) {
         var r = S.cover(v);
         return {
-          label: "The gap life cover would fill", value: S.inWords(r.gap),
-          sub: r.gap === 0 ? "What they have already covers this." : r.times === null ? "" : "About " + r.times.toFixed(1).replace(".0", "") + " times your yearly income",
-          split: [["Already there", Math.min(r.has, r.needed), "two"], ["The gap", r.gap, "one"]],
+          label: T("The gap life cover would fill"), value: inWords(r.gap),
+          sub: r.gap === 0 ? T("What they have already covers this.") : r.times === null ? "" : T("About {times} times your yearly income", { times: r.times.toFixed(1).replace(".0", "") }),
+          split: [[T("Already there"), Math.min(r.has, r.needed), "two"], [T("The gap"), r.gap, "one"]],
           lines: [
-            ["Living costs for " + plural(v.years, "year"), S.inWords(r.living)],
-            ["Loans and goals", S.inWords(v.loans + v.goals)],
-            ["Less savings and cover you have", minus(r.has, S.inWords)]
+            [T("Living costs for {years}", { years: years(v.years) }), inWords(r.living)],
+            [T("Loans and goals"), inWords(v.loans + v.goals)],
+            [T("Less savings and cover you have"), minus(r.has, inWords)]
           ],
-          after: r.times > 25 ? "Insurers limit cover by income, from about 15 to 25 times a year\u2019s income or more for people under 35. This gap may be above what one would sell you." : ""
+          after: r.times > 25 ? T("Insurers limit cover by income, from about 15 to 25 times a year\u2019s income or more for people under 35. This gap may be above what one would sell you.") : ""
         };
       }
     },
     grow: {
       fields: [
-        money("monthly", "Amount each month", 10000, 200000, 500, { min: 100 }),
-        count("years", "For how long", 15, "year", 1, 40, 60),
-        percent("rate", "Return a year", 10, 15, 20, { hint: "A guess, not a promise. 10 to 12% is roughly what large Indian companies have returned over long periods." }),
-        percent("raise", "Raise the amount each year by", 0, 20, 50, { step: 1 }),
-        percent("inflation", "Prices rise a year by", 6, 12, 20)
+        money("monthly", T("Amount each month"), 10000, 200000, 500, { min: 100 }),
+        count("years", T("For how long"), 15, "year", 1, 40, 60),
+        percent("rate", T("Return a year"), 10, 15, 20, { hint: T("A guess, not a promise. 10 to 12% is roughly what large Indian companies have returned over long periods.") }),
+        percent("raise", T("Raise the amount each year by"), 0, 20, 50, { step: 1 }),
+        percent("inflation", T("Prices rise a year by"), 6, 12, 20)
       ],
       show: function (v) {
         var r = S.grow(v);
         var low = S.grow(Object.assign({}, v, { rate: Math.max(0, v.rate - 3) }));
         return {
-          label: "Might grow to", value: S.inWords(r.value),
-          sub: "In today\u2019s money, about " + S.inWords(r.today),
-          split: [["You pay in", r.paid, "two"], ["Growth", r.growth, "one"]],
+          label: T("Might grow to"), value: inWords(r.value),
+          sub: T("In today\u2019s money, about {amount}", { amount: inWords(r.today) }),
+          split: [[T("You pay in"), r.paid, "two"], [T("Growth"), r.growth, "one"]],
           lines: [
-            ["You pay in", S.inWords(r.paid)],
-            ["Growth, before tax", S.inWords(r.growth)],
-            v.rate >= 3 ? ["If the return is 3 points lower", S.inWords(low.value)] : null
+            [T("You pay in"), inWords(r.paid)],
+            [T("Growth, before tax"), inWords(r.growth)],
+            v.rate >= 3 ? [T("If the return is 3 points lower"), inWords(low.value)] : null
           ]
         };
       }
     },
     loan: {
       fields: [
-        money("amount", "Loan amount", 5000000, 2 * CR, LAKH / 2, { min: 1000 }),
-        percent("rate", "Interest rate a year", 8.5, 20, 60, { step: 0.05 }),
-        count("years", "To repay over", 20, "year", 1, 30, 40),
-        money("pay", "Your take-home pay a month", 0, 500000, 1000, { hint: "Leave at 0 to skip this." })
+        money("amount", T("Loan amount"), 5000000, 2 * CR, LAKH / 2, { min: 1000 }),
+        percent("rate", T("Interest rate a year"), 8.5, 20, 60, { step: 0.05 }),
+        count("years", T("To repay over"), 20, "year", 1, 30, 40),
+        money("pay", T("Your take-home pay a month"), 0, 500000, 1000, { hint: T("Leave at 0 to skip this.") })
       ],
       show: function (v) {
         var r = S.loan(v);
         var longer = v.years > 1 ? S.loan(Object.assign({}, v, { years: Math.max(1, Math.round(v.years * 0.75)) })) : null;
         return {
-          label: "Monthly instalment (EMI)", value: S.rupees(r.emi),
-          sub: v.pay > 0 ? Math.round(100 * r.emi / v.pay) + "% of your take-home pay" : "for " + plural(r.months, "month"),
-          split: [["Loan", v.amount, "two"], ["Interest", r.interest, "one"]],
+          label: T("Monthly instalment (EMI)"), value: S.rupees(r.emi),
+          sub: v.pay > 0 ? T("{share}% of your take-home pay", { share: Math.round(100 * r.emi / v.pay) }) : T("for {months}", { months: months(r.months) }),
+          split: [[T("Loan"), v.amount, "two"], [T("Interest"), r.interest, "one"]],
           lines: [
-            ["Total interest", S.inWords(r.interest)],
-            ["Total you repay", S.inWords(r.total)],
-            longer && longer.months < r.months ? ["Over " + plural(longer.months / 12, "year") + " instead", S.rupees(longer.emi) + " a month, " + S.inWords(longer.interest) + " interest"] : null
+            [T("Total interest"), inWords(r.interest)],
+            [T("Total you repay"), inWords(r.total)],
+            longer && longer.months < r.months ? [T("Over {years} instead", { years: years(longer.months / 12) }), T("{emi} a month, {interest} interest", { emi: S.rupees(longer.emi), interest: inWords(longer.interest) })] : null
           ]
         };
       }
@@ -173,8 +176,9 @@
   }
 
   function limits(field) {
-    var show = function (n) { return field.kind === MONEY ? S.inWords(n) : write(field, n) + (field.kind === PERCENT ? "%" : ""); };
-    return "Type a number from " + show(field.min) + " to " + show(field.max) + ".";
+    var show = function (n) { return field.kind === MONEY ? inWords(n) : write(field, n) + (field.kind === PERCENT ? "%" : ""); };
+    var values = { from: show(field.min), to: show(field.max) };
+    return field.kind === COUNT ? T("Type a whole number from {from} to {to}.", values) : T("Type a number from {from} to {to}.", values);
   }
 
   function build(place, index) {
@@ -227,9 +231,9 @@
         var value = box.value(), bad = isNaN(value);
         wrap.classList.toggle("is-wrong", bad);
         input.setAttribute("aria-invalid", String(bad));
-        var big = field.kind === MONEY && value >= LAKH ? S.inWords(value) + (field.hint ? ". " : "") : "";
-        words.textContent = bad ? (field.kind === COUNT ? limits(field).replace("number", "whole number") : limits(field)) : big + (field.hint || "");
-        if (unit) unit.textContent = value === 1 ? field.unit : field.unit + "s";
+        var big = field.kind === MONEY && value >= LAKH ? inWords(value) + (field.hint ? ". " : "") : "";
+        words.textContent = bad ? limits(field) : big + (field.hint || "");
+        if (unit) unit.textContent = T(field.unit + (value === 1 ? "" : "s"));
         if (bad) return;
         range.value = value;
         range.style.setProperty("--at", 100 * (range.value - range.min) / (range.max - range.min) + "%");
@@ -304,9 +308,9 @@
         values[box.field.key] = box.value();
         if (typeof values[box.field.key] === "number" && isNaN(values[box.field.key])) wrong = true;
       });
-      var out = wrong ? { problem: "Fix the box marked in red to see the answer." } : plan.show(values);
+      var out = wrong ? { problem: T("Fix the box marked in red to see the answer.") } : plan.show(values);
       result.classList.toggle("is-empty", Boolean(out.problem));
-      label.textContent = out.problem ? "No answer yet" : out.label;
+      label.textContent = out.problem ? T("No answer yet") : out.label;
       big.textContent = out.problem ? "" : out.value;
       sub.textContent = out.problem || out.sub;
       bar.replaceChildren(); legend.replaceChildren(); lines.replaceChildren();
@@ -330,7 +334,7 @@
       });
     }
 
-    var again = make("button", "sm-calc__reset", "Back to the example");
+    var again = make("button", "sm-calc__reset", T("Back to the example"));
     again.type = "button";
     again.addEventListener("click", function () { boxes.forEach(function (box) { box.reset(); }); update(); });
 

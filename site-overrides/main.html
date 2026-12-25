@@ -2,11 +2,20 @@
 
 {% block extrahead %}
   {% if config.extra.accounts in ("on", true) %}<meta name="sm-accounts" content="on">{% endif %}
+  {% if config.site_url and page and config.extra.alternate %}
+    {# The same page in the other language. The Hindi site sits in hi/ under the English one.
+       The space after "alternate" is on purpose: search engines read it the same, but the theme's
+       script, which looks for exactly rel=alternate and expects a whole site there, leaves it alone. #}
+    {% set english = config.site_url[:-3] if config.theme.language == "hi" else config.site_url %}
+    <link rel="alternate " hreflang="en" href="{{ english }}{{ page.url }}">
+    <link rel="alternate " hreflang="hi" href="{{ english }}hi/{{ page.url }}">
+    <link rel="alternate " hreflang="x-default" href="{{ english }}{{ page.url }}">
+  {% endif %}
   {% if config.site_url and page and page.meta and page.meta.share %}
     {% set picture = config.site_url ~ "assets/share/" ~ page.meta.share ~ ".jpg" %}
     <meta property="og:type" content="{{ 'website' if page.meta.share == 'index' else 'article' }}">
     <meta property="og:site_name" content="{{ config.site_name }}">
-    <meta property="og:locale" content="en_IN">
+    <meta property="og:locale" content="{{ 'hi_IN' if config.theme.language == 'hi' else 'en_IN' }}">
     <meta property="og:title" content="{{ page.meta.share_title | e }}">
     <meta property="og:description" content="{{ page.meta.description | e }}">
     <meta property="og:url" content="{{ page.canonical_url }}">

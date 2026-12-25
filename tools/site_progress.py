@@ -14,6 +14,7 @@ import os
 import re
 
 import site_art
+from site_words import t
 
 PAGE = "progress.md"
 ITEM = re.compile(r"^(\s*- \[ \] )(.+)$", re.M)
@@ -35,9 +36,12 @@ def item_ids(text: str) -> list[str]:
     return [item_id(words) for _, words in ITEM.findall(text)]
 
 
-def mark_items(text: str) -> str:
-    """Give each '- [ ] item' an id the page can remember."""
-    return ITEM.sub(lambda m: f'{m[1]}<span class="sm-tick" data-tick="{item_id(m[2])}">{m[2]}</span>', text)
+def mark_items(text: str, ids: list[str] | None = None) -> str:
+    """Give each '- [ ] item' an id the page can remember. A translated page is given the English page's ids, in order."""
+    left = list(ids) if ids is not None else None
+    if left is not None and len(left) != len(ITEM.findall(text)):
+        raise ValueError(f"The translated page has {len(ITEM.findall(text))} checklist items, but the English page has {len(left)}")
+    return ITEM.sub(lambda m: f'{m[1]}<span class="sm-tick" data-tick="{left.pop(0) if left is not None else item_id(m[2])}">{m[2]}</span>', text)
 
 
 def page_marker(name: str) -> str:
@@ -51,13 +55,17 @@ def read_button(name: str) -> str:
 
 
 def home_strip() -> str:
-    return '<div class="sm-strip" data-progress-strip><p><a href="progress/">Keep track of what you have read and done</a></p></div>'
+    return f'<div class="sm-strip" data-progress-strip><p><a href="progress/">{t("Keep track of what you have read and done")}</a></p></div>'
 
 
-def progress_data(pages: list[tuple[str, str, int, str]]) -> str:
-    """The list of chapters and their items: (file name, title, chapter number or 0, text)."""
+def progress_data(pages: list[tuple[str, str, int, str]], english: list[tuple[str, str, int, str]] | None = None) -> str:
+    """The list of chapters and their items: (file name, title, chapter number or 0, text).
+
+    For a translated site, `english` is the same list in English: its item ids are the ones used.
+    """
+    same = {name: text for name, _, _, text in english or []}
     rows = [
-        {"key": page_key(name), "href": f"../{name.removesuffix('.md')}/", "title": title, "number": number, "items": item_ids(text)}
+        {"key": page_key(name), "href": f"../{name.removesuffix('.md')}/", "title": title, "number": number, "items": item_ids(same.get(name, text))}
         for name, title, number, text in pages
     ]
     return json.dumps(rows, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
@@ -86,19 +94,19 @@ def accounts_are_open() -> bool:
     return os.environ.get("ACCOUNTS") == "on"
 
 
-def progress_page(pages: list[tuple[str, str, int, str]], has_accounts: bool = False) -> str:
+def progress_page(pages: list[tuple[str, str, int, str]], has_accounts: bool = False, english: list[tuple[str, str, int, str]] | None = None) -> str:
     banner = (
         '<div class="sm-banner sm-tint-0" markdown>\n\n<div class="sm-banner__text" markdown>\n\n'
-        f'<p class="sm-eyebrow">Read it, tick it, keep it</p>\n\n# My progress\n\n</div>\n\n{site_art.scene(24)}\n\n</div>'
+        f'<p class="sm-eyebrow">{t("Read it, tick it, keep it")}</p>\n\n# {t("My progress")}\n\n</div>\n\n{site_art.scene(24)}\n\n</div>'
     )
-    kept = "".join(f"<dt>{html.escape(name)}</dt><dd>{html.escape(words)}</dd>" for name, words in (KEPT if has_accounts else KEPT_ON_DEVICE))
-    title = "What an account keeps" if has_accounts else "Where this is kept"
-    promise = " With an account, they follow you to your other devices." if has_accounts else ""
+    kept = "".join(f"<dt>{html.escape(t(name))}</dt><dd>{html.escape(t(words))}</dd>" for name, words in (KEPT if has_accounts else KEPT_ON_DEVICE))
+    title = t("What an account keeps") if has_accounts else t("Where this is kept")
+    promise = " " + t("With an account, they follow you to your other devices.") if has_accounts else ""
     switch = ' data-accounts="on"' if has_accounts else ""
     return (
-        f'---\ntitle: "My progress"\nhide:\n  - toc\n---\n\n{banner}\n\n'
-        f"The chapters you have read and the checklist items you have ticked. They are saved on this device by themselves.{promise}\n\n"
-        f'<div class="sm-mine" data-my-progress{switch}><p>This page needs JavaScript, which is switched off in your browser.</p></div>\n\n'
-        f'<section class="sm-kept" id="what-is-kept"><h2>{title}</h2><dl>{kept}</dl><p><a href="privacy.md">Read the full privacy policy</a></p></section>\n\n'
-        f'<script type="application/json" id="sm-progress-data">{progress_data(pages)}</script>\n'
+        f'---\ntitle: "{t("My progress")}"\nhide:\n  - toc\n---\n\n{banner}\n\n'
+        f"{t('The chapters you have read and the checklist items you have ticked. They are saved on this device by themselves.')}{promise}\n\n"
+        f'<div class="sm-mine" data-my-progress{switch}><p>{t("This page needs JavaScript, which is switched off in your browser.")}</p></div>\n\n'
+        f'<section class="sm-kept" id="what-is-kept"><h2>{title}</h2><dl>{kept}</dl><p><a href="privacy.md">{t("Read the full privacy policy")}</a></p></section>\n\n'
+        f'<script type="application/json" id="sm-progress-data">{progress_data(pages, english)}</script>\n'
     )

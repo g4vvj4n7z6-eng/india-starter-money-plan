@@ -2,6 +2,8 @@
 
 A money guide for anyone in India who is setting up their financial life from zero, at any age. It starts with habits and salary, moves through accounts, safety nets, investing and retirement, and goes on to loans, renting, buying a home and a car, higher studies, travel abroad, starting a business, life events, having a baby, paperwork and the traps to avoid. It is never too late to begin: [Starting later](docs/11-starting-later.md) is for people who start at 35, 45, 55 or after.
 
+Also in Hindi: [हिंदी में पढ़ें](hi/README.md).
+
 > **Educational only.** This is not investment, tax, insurance or legal advice, and the author is not a licensed adviser. The guide explains how things work and what they cost. It does not say how much to put where, or which fund, share, insurer, bank or broker to choose. Those decisions are yours.
 
 **Figures last checked: 11 to 25 December 2026.** Rates, premiums, fees and tax rules change. See [SOURCES.md](SOURCES.md) before acting on any number.

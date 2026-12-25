@@ -11,10 +11,13 @@
 
   var label = document.createElement("label");
   label.className = "sm-filter";
-  label.innerHTML = '<span class="sm-visually-hidden">Find a term</span>';
+  var T = window.StarterWords, name = document.createElement("span");
+  name.className = "sm-visually-hidden";
+  name.textContent = T("Find a term");
+  label.appendChild(name);
   var input = document.createElement("input");
   input.type = "search";
-  input.placeholder = "Find a term, for example CTC or nominee";
+  input.placeholder = T("Find a term, for example CTC or nominee");
   label.appendChild(input);
   var empty = document.createElement("p");
   empty.className = "sm-filter__empty";
@@ -38,6 +41,6 @@
       group.list.hidden = !any;
     });
     marker.hidden = Boolean(query);
-    empty.textContent = shown ? "" : "No term matches. Try the site search at the top.";
+    empty.textContent = shown ? "" : T("No term matches. Try the site search at the top.");
   });
 })();

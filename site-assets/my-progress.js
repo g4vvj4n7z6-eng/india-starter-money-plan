@@ -10,7 +10,7 @@
   var pages = JSON.parse(source.textContent);
   var chapters = pages.filter(function (p) { return p.number; });
 
-  var make = save.make, button = save.button;
+  var make = save.make, button = save.button, T = window.StarterWords;
 
   function ticksOf(page) { return page.items.map(function (id) { return "tick:" + page.key + ":" + id; }); }
   function countOn(keys) { return keys.filter(save.isOn).length; }
@@ -38,11 +38,11 @@
     list.append(row);
     return function () {
       var keys = ticksOf(page), on = page.number && save.isOn(key);
-      ticks.textContent = keys.length ? countOn(keys) + " of " + keys.length + " ticked" : "";
+      ticks.textContent = keys.length ? T("{done} of {total} ticked", { done: countOn(keys), total: keys.length }) : "";
       if (!toggle) return;
-      toggle.textContent = on ? "✓ Read" : "Mark as read";
+      toggle.textContent = on ? T("✓ Read") : T("Mark as read");
       toggle.setAttribute("aria-pressed", String(on));
-      toggle.setAttribute("aria-label", (on ? "Read: " : "Mark as read: ") + page.title);
+      toggle.setAttribute("aria-label", on ? T("Read: {title}", { title: page.title }) : T("Mark as read: {title}", { title: page.title }));
     };
   });
 
@@ -50,18 +50,18 @@
     var done = countOn(chapters.map(function (p) { return "done:" + p.key; }));
     var all = pages.reduce(function (keys, p) { return keys.concat(ticksOf(p)); }, []);
     var next = chapters.find(function (p) { return !save.isOn("done:" + p.key); });
-    var big = make("p", "sm-mine__big", done + " of " + chapters.length);
-    var nodes = [big, make("p", "sm-mine__label", "chapters read, and " + countOn(all) + " of " + all.length + " checklist items ticked"), save.bar(done, chapters.length)];
+    var big = make("p", "sm-mine__big", T("{done} of {total}", { done: done, total: chapters.length }));
+    var nodes = [big, make("p", "sm-mine__label", T("chapters read, and {done} of {total} checklist items ticked", { done: countOn(all), total: all.length })), save.bar(done, chapters.length)];
     if (next) {
-      var link = make("a", "sm-button sm-button--primary", (done ? "Next: " : "Start with: ") + next.title);
+      var link = make("a", "sm-button sm-button--primary", done ? T("Next: {title}", { title: next.title }) : T("Start with: {title}", { title: next.title }));
       link.href = next.href;
       nodes.push(link);
     }
     overview.replaceChildren.apply(overview, nodes);
   }
 
-  var clearDevice = button("sm-tools__button", "Clear everything on this device", function () {
-    if (window.confirm("Clear all your ticks and read chapters from this device?")) save.clear();
+  var clearDevice = button("sm-tools__button", T("Clear everything on this device"), function () {
+    if (window.confirm(T("Clear all your ticks and read chapters from this device?"))) save.clear();
   });
   list.after(clearDevice);
 

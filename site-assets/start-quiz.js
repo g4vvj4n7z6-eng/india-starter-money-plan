@@ -3,7 +3,7 @@
    Nothing chosen here is saved or sent anywhere. */
 (function () {
   "use strict";
-  var rules = window.StarterStart;
+  var rules = window.StarterStart, T = window.StarterWords;
   var place = document.querySelector("[data-start-quiz]");
   if (!rules || !place) return;
   var FIRST = 4;
@@ -47,17 +47,17 @@
 
   function question(focus) {
     var q = rules.QUESTIONS[step], total = rules.QUESTIONS.length;
-    var progress = make("p", "sm-quiz__step", "Question " + (step + 1) + " of " + total);
+    var progress = make("p", "sm-quiz__step", T("Question {number} of {total}", { number: step + 1, total: total }));
     var bar = make("div", "sm-quiz__bar");
     bar.setAttribute("aria-hidden", "true");
     for (var i = 0; i < total; i += 1) bar.append(make("span", i <= step ? "is-done" : ""));
     var options = make("div", "sm-quiz__options"), foot = make("div", "sm-quiz__foot"), next = null;
     var picked = q.many ? answers[q.key] || [] : [];
 
-    function label() { next.textContent = picked.length ? "Next" : "None of these"; }
+    function label() { next.textContent = picked.length ? T("Next") : T("None of these"); }
 
     q.options.forEach(function (option) {
-      var node = button("sm-quiz__option", option[1], function () {
+      var node = button("sm-quiz__option", T(option[1]), function () {
         if (!q.many) {
           answers = Object.assign({}, answers, pair(q.key, option[0]));
           go(step + 1);
@@ -72,7 +72,7 @@
       else if (chosen) node.classList.add("is-chosen");
       options.append(node);
     });
-    if (step > 0) foot.append(button("sm-quiz__back", "Back", function () { go(step - 1); }));
+    if (step > 0) foot.append(button("sm-quiz__back", T("Back"), function () { go(step - 1); }));
     if (q.many) {
       next = button("sm-button sm-button--primary", "", function () {
         answers = Object.assign({}, answers, pair(q.key, picked));
@@ -81,8 +81,8 @@
       label();
       foot.append(next);
     }
-    var nodes = [progress, bar, heading(q.ask)];
-    if (q.hint) nodes.push(make("p", "sm-quiz__hint", q.hint));
+    var nodes = [progress, bar, heading(T(q.ask))];
+    if (q.hint) nodes.push(make("p", "sm-quiz__hint", T(q.hint)));
     show(nodes.concat(options, foot), focus);
   }
 
@@ -105,30 +105,30 @@
       var row = make("li"), link = make("a", "sm-quiz__pick " + item.card.tint), art = make("span", "sm-quiz__art"), words = make("span", "sm-quiz__words");
       link.href = item.card.href;
       if (item.card.art) art.append(item.card.art.cloneNode(true));
-      words.append(make("span", "sm-quiz__title", item.card.title), make("span", "sm-quiz__why", item.why));
+      words.append(make("span", "sm-quiz__title", item.card.title), make("span", "sm-quiz__why", T(item.why)));
       link.append(art, words);
       row.append(link);
       list.append(row);
     });
     var gentle = (answers.soon || []).indexOf("parent") >= 0;
     var nodes = [
-      heading(gentle ? "We are sorry for your loss. Start here." : "Start with these"),
-      make("p", "sm-quiz__hint", gentle ? "There is no rush. Read the first one now, and the rest when you are ready." : "Read them in this order. Each one opens with a short film."),
+      heading(gentle ? T("We are sorry for your loss. Start here.") : T("Start with these")),
+      make("p", "sm-quiz__hint", gentle ? T("There is no rush. Read the first one now, and the rest when you are ready.") : T("Read them in this order. Each one opens with a short film.")),
       list
     ];
     var rest = found.slice(FIRST);
     if (rest.length) {
-      var then = make("p", "sm-quiz__then", "Then, when you have time: ");
+      var then = make("p", "sm-quiz__then", T("Then, when you have time:") + " ");
       rest.forEach(function (item, i) {
         var link = make("a", "", item.card.title);
         link.href = item.card.href;
-        then.append(link, i < rest.length - 1 ? ", " : ".");
+        then.append(link, i < rest.length - 1 ? ", " : T("."));
       });
       nodes.push(then);
     }
     var foot = make("div", "sm-quiz__foot");
-    foot.append(button("sm-quiz__back", "Back", function () { go(rules.QUESTIONS.length - 1); }),
-      button("sm-quiz__back", "Start again", function () { answers = {}; go(0); }));
+    foot.append(button("sm-quiz__back", T("Back"), function () { go(rules.QUESTIONS.length - 1); }),
+      button("sm-quiz__back", T("Start again"), function () { answers = {}; go(0); }));
     show(nodes.concat(foot), true);
   }
 

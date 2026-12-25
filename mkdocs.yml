@@ -1,5 +1,7 @@
 # The site is built with Zensical, which reads this file:
 #   python tools/build_site.py && python -m zensical build --clean --strict
+# When hi/ holds the Hindi pages, build_site.py also writes mkdocs.hi.yml for the Hindi site:
+#   python -m zensical build --clean --strict -f mkdocs.hi.yml
 site_name: Starter Money
 site_description: A plain-English money guide for anyone in India, at any age. Educational only, not advice.
 site_url: !ENV [SITE_URL, ""]
@@ -43,6 +45,13 @@ theme:
 extra:
   generator: false
   accounts: !ENV [ACCOUNTS, "off"]
+  alternate:
+    - name: English
+      link: /
+      lang: en
+    - name: हिंदी
+      link: /hi/
+      lang: hi
 
 # Opened from the button at the right of the header, and from My progress.
 not_in_nav: |
@@ -56,6 +65,7 @@ extra_css:
   - assets/links.css
 
 extra_javascript:
+  - assets/words.js
   - assets/folds.js
   - assets/glossary.js
   - assets/hints.js
