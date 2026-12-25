@@ -63,13 +63,14 @@ def progress_data(pages: list[tuple[str, str, int, str]]) -> str:
     return json.dumps(rows, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 
 
+UNDER_18 = "Under 18?"
 KEPT = (
     ("What is kept", "A random account number, a scrambled fingerprint of your email that cannot be turned back into the address, the chapters and items you marked with the time of each, your sign-ins, and when you last used the account. One cookie keeps you signed in for up to 180 days, and another lasts ten minutes while you type the code."),
-    ("Your email address", "It is used to send you the code and is not stored in our database. The code is sent by Resend, an email company in the United States, which keeps its own record of emails sent. To stop misuse, a scrambled count of codes sent to your email and from your internet connection is kept and cleared after about two days."),
+    ("Your email address", "It is used to send you the code and is not stored in our database. The code is sent by Resend, an email company in the United States, which keeps its own record of emails sent for 30 days. To stop misuse, a scrambled count of codes sent to your email and from your internet connection is kept for about two days."),
     ("What is never asked", "Your name, phone number, or anything about your money. What you type in the calculators and the quiz is not saved."),
     ("Where", "In the database of Cloudflare, the company that hosts this site. It is used only to show you your own progress. It is not sold, and there is no newsletter."),
-    ("For how long", "Until you delete the account, which you can do here at any time. An account nobody uses for two years is deleted. Cloudflare can restore deleted data for up to seven days, in case of a fault."),
-    ("Under 18?", "Please keep your progress on this device only, or ask a parent first."),
+    ("For how long", "Until you delete the account, which you can do on the My progress page at any time. An account nobody uses for two years is deleted. Old details are cleared the first time anyone uses the account service each day. Cloudflare can restore deleted data for up to seven days, in case of a fault."),
+    (UNDER_18, "Accounts are for people aged 18 or over. Everything else works without one, and your ticks stay on this device."),
 )
 
 
@@ -98,6 +99,6 @@ def progress_page(pages: list[tuple[str, str, int, str]], has_accounts: bool = F
         f'---\ntitle: "My progress"\nhide:\n  - toc\n---\n\n{banner}\n\n'
         f"The chapters you have read and the checklist items you have ticked. They are saved on this device by themselves.{promise}\n\n"
         f'<div class="sm-mine" data-my-progress{switch}><p>This page needs JavaScript, which is switched off in your browser.</p></div>\n\n'
-        f'<section class="sm-kept" id="what-is-kept"><h2>{title}</h2><dl>{kept}</dl></section>\n\n'
+        f'<section class="sm-kept" id="what-is-kept"><h2>{title}</h2><dl>{kept}</dl><p><a href="../privacy/">Read the full privacy policy</a></p></section>\n\n'
         f'<script type="application/json" id="sm-progress-data">{progress_data(pages)}</script>\n'
     )

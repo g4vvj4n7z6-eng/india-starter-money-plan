@@ -153,13 +153,15 @@
     ({ out: emailForm, code: codeForm, "in": inPanel, unsaved: unsavedPanel, remove: removePanel })[name]();
   }
 
-  function form(label, input, submitText, others, onSubmit) {
+  function form(label, input, submitText, others, onSubmit, agreement) {
     var node = make("form", "sm-account__form"), name = make("label", "", label);
     name.htmlFor = input.id;
     var go = make("button", "sm-button sm-button--primary", submitText);
     go.type = "submit";
     node.noValidate = true;
-    node.append(name, input, row([go].concat(others)));
+    node.append(name, input);
+    if (agreement) node.append(agreement);
+    node.append(row([go].concat(others)));
     node.addEventListener("submit", function (event) {
       event.preventDefault();
       busy(onSubmit);
@@ -182,12 +184,16 @@
     input.value = email;
     link.href = "#what-is-kept";
     note.append(link);
+    var agree = make("p", "sm-account__small sm-account__agree", "By asking for a code, you confirm that you are 18 or over and agree to our "), policy = make("a", "", "privacy policy");
+    policy.href = new URL("privacy/", save.base).href;
+    policy.target = "_blank"; // so the email already typed is not lost
+    agree.append(policy, ".");
     fill("Keep it on all your devices", [
       make("p", "", "Type your email and we send you a six-digit code. The same email brings back your progress on your phone, tablet or computer. There is no password."),
       form("Your email", input, "Send me a code", [], function () {
         email = input.value.trim();
         return sendCode();
-      }),
+      }, agree),
       note
     ]);
   }

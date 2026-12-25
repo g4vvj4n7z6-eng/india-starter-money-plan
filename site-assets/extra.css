@@ -379,3 +379,4 @@ body {
   color: var(--md-default-fg-color--light);
 }
 .md-footer-meta .md-copyright { font-size: 0.68rem; line-height: 1.6; }
+.md-footer-meta.md-typeset .md-copyright a { color: var(--md-typeset-a-color); text-decoration: underline; text-underline-offset: 0.15em; }

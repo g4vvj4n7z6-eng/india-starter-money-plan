@@ -110,6 +110,7 @@
   function quietly(promise) { promise.catch(function () { tell(); }); }
 
   var save = window.StarterSave = {
+    base: base,
     items: items, isOn: isOn, set: set, sync: sync, api: api, signedIn: signedIn, setAccount: setAccount, leave: leave,
     /* A new sign-in replaces the old one, so there is nothing left to end. */
     arrived: function () { write(localStorage_(), LEAVING, null); },

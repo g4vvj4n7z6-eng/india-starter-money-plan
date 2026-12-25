@@ -35,7 +35,7 @@ h1 { font-size: var(--size); line-height: 1.04; letter-spacing: -0.035em; font-w
 
 def titles() -> dict[str, str]:
     """Each page's title, as with_meta gives it."""
-    found = {"index": site_share.HOME_TITLE, "calculators": "Calculators", "progress": "My progress", "links": "Do it now"}
+    found = {"index": site_share.HOME_TITLE, "calculators": "Calculators", "progress": "My progress", "links": "Do it now", "privacy": "Privacy policy"}
     for path in [ROOT / p for p in build_site.ROOT_PAGES if p != "README.md"] + sorted((ROOT / "docs").glob("[0-9][0-9]-*.md")):
         found[path.stem] = site_share.page_title(path.read_text(encoding="utf-8"))
     return found
@@ -46,8 +46,8 @@ def art(stem: str) -> str:
         return site_art.hero_scene()
     if stem[:2].isdigit():
         return site_art.scene(int(stem[:2]))
-    if stem in ("progress", "links"):
-        return site_art.scene({"progress": 24, "links": 4}[stem])
+    if stem in ("progress", "links", "privacy"):
+        return site_art.scene({"progress": 24, "links": 4, "privacy": 22}[stem])
     return site_art.calculator_scene() if stem in ("calculators", "NUMBERS") else site_art.glossary_scene()
 
 

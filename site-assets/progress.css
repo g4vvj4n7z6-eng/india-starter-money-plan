@@ -45,6 +45,7 @@
 .md-typeset :is(.sm-account, .sm-kept) h2::before { display: none; }
 .md-typeset .sm-account p { margin: 0 0 0.9rem; }
 .md-typeset .sm-account p.sm-account__small { font-size: 0.76rem; margin-bottom: 0.3rem; }
+.md-typeset .sm-account p.sm-account__agree { margin-bottom: 0.9rem; }
 .md-typeset .sm-account__message { font-weight: 700; font-size: 0.8rem; }
 .md-typeset .sm-account__message:empty { margin: 0; }
 .md-typeset .sm-account__message.is-bad { color: var(--sm-bad); }

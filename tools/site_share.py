@@ -46,6 +46,7 @@ DESCRIPTIONS: dict[str, str] = {
     "GLOSSARY": "Every money term and short form used in India, from AIS and CTC to ULIP and UAN, explained in plain English.",
     "NUMBERS": "The workings behind the guide's figures: PPF, funds, loans, tax, take-home pay, retirement and more, with the formulas.",
     "links": "Straight to the official page for each money job in India: open an account, check your credit report, file a return, claim, complain and more.",
+    "privacy": "What this site keeps about you, what it does not, who handles it and how to delete it. No adverts, no tracking and nothing sold.",
     "progress": "Mark the chapters you have read and tick off your money checklists. Saved on your device by itself, with nothing to sign up for.",
     "SELF-INTERVIEW": "The questions a wealth manager would ask you, to answer for yourself before deciding how much to save, insure and invest.",
     "SOURCES": "Where every figure in the guide comes from, with links to the official Indian bodies and the date it was checked.",
