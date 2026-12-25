@@ -209,7 +209,7 @@
     return node;
   }
 
-  /* At the right end of the header, only while someone is signed in. */
+  /* At the right end of the header: the way to sign in, or to the profile of whoever is signed in. */
   function profileLink() {
     var nav = document.querySelector(".md-header__inner");
     if (!nav || !document.querySelector('meta[name="sm-accounts"]')) return;
@@ -218,10 +218,10 @@
     if (link.pathname === location.pathname) link.setAttribute("aria-current", "page");
     nav.append(link);
     refreshers.push(function () {
-      link.hidden = !signedIn();
-      if (link.hidden) return;
-      link.title = save.email() ? "Signed in as " + save.email() : "You are signed in";
-      link.replaceChildren(avatar(), make("span", "sm-profile-link__name", "My profile"));
+      var isIn = signedIn();
+      link.title = !isIn ? "Sign in to keep your progress on all your devices" : save.email() ? "Signed in as " + save.email() : "You are signed in";
+      link.classList.toggle("is-out", !isIn);
+      link.replaceChildren(avatar(), make("span", "sm-profile-link__name", isIn ? "My profile" : "Sign in"));
     });
   }
 

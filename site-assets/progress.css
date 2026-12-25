@@ -59,7 +59,8 @@
 [data-md-color-scheme="slate"] .sm-avatar { background: #4fc3a1; color: #0e1714; }
 .sm-avatar svg { width: 70%; fill: currentColor; }
 .sm-profile-link { display: flex; align-items: center; gap: 0.4rem; flex: none; margin: 0 0.2rem 0 0.6rem; padding: 0.2rem; border-radius: 999px; background: var(--sm-soft); color: var(--md-primary-fg-color); font-size: 0.74rem; font-weight: 700; }
-.sm-profile-link[hidden] { display: none; }
+.sm-profile-link.is-out .sm-avatar { background: none; color: inherit; }
+.sm-profile-link.is-out svg { width: 1.3rem; }
 .sm-profile-link__name { padding-right: 0.5rem; }
 .sm-profile-link:focus-visible { outline: 2px solid var(--sm-marigold); outline-offset: 2px; }
 .md-typeset .sm-account__who { font-weight: 750; overflow-wrap: anywhere; }

@@ -41,7 +41,7 @@ extra:
   generator: false
   accounts: !ENV [ACCOUNTS, "off"]
 
-# Opened from the header and from My progress.
+# Opened from the button at the right of the header, and from My progress.
 not_in_nav: |
   /profile.md
 
