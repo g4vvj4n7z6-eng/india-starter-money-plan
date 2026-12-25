@@ -263,6 +263,7 @@ body {
 @media (hover: hover) and (pointer: fine) {
   .md-typeset .sm-button:hover { text-decoration: none; border-color: var(--md-primary-fg-color); }
   .md-typeset .sm-button--primary:hover { background: var(--sm-green-2); }
+  [data-md-color-scheme="slate"] .md-typeset .sm-button--primary:hover { background: #6fd3b5; }
 }
 
 .md-typeset .sm-stat {

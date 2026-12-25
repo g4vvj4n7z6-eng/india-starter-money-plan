@@ -130,8 +130,8 @@ def hero(chapter_count: int, checked: str) -> str:
         '<h1 class="sm-hero__title">Money, sorted at <span>any age</span>.</h1>'
         f'<p class="sm-hero__lead">{html.escape(HERO_LEAD)}</p>'
         '<div class="sm-hero__actions">'
-        '<a class="sm-button sm-button--primary" href="01-money-basics/">Start with chapter 1</a>'
-        '<a class="sm-button" href="03-first-salary/">My first job</a>'
+        '<a class="sm-button sm-button--primary" href="#where-to-start">Where should I start?</a>'
+        '<a class="sm-button" href="01-money-basics/">Chapter 1</a>'
         '<a class="sm-button" href="11-starting-later/">I am starting late</a>'
         '<a class="sm-button" href="calculators/">Calculators</a>'
         "</div>"
@@ -140,6 +140,15 @@ def hero(chapter_count: int, checked: str) -> str:
         f'<div class="sm-hero__art">{site_art.hero_scene()}</div>'
         "</section>"
         f'<div class="sm-stats" aria-label="Examples from the guide">{stats}</div>'
+    )
+
+
+def quiz_section() -> str:
+    """Five questions that lead to a short reading list. start-quiz.js builds it."""
+    return (
+        '<section class="sm-quiz" id="where-to-start"><h2>Where should I start?</h2>'
+        '<p class="sm-quiz__lead">Five quick questions, then the chapters to read first. Your answers are not saved.</p>'
+        '<div data-start-quiz><p>Read chapters 1 to 6 first, in order. They are the base for everything else.</p></div></section>'
     )
 
 
@@ -160,6 +169,7 @@ def build_home(readme: str, icons_dir: pathlib.Path) -> str:
             hero(len(chapters), checked),
             film_section(),
             note,
+            quiz_section(),
             '<div class="sm-stages">\n' + stage_sections(chapters, icons_dir) + "\n</div>",
             '<div class="sm-home-rest" markdown>\n\n' + rest + "\n\n</div>",
         ]

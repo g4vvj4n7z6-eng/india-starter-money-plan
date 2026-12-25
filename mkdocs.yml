@@ -51,6 +51,8 @@ extra_javascript:
   - assets/hints.js
   - assets/calc-sums.js
   - assets/calc.js
+  - assets/start-rules.js
+  - assets/start-quiz.js
 
 markdown_extensions:
   - tables
