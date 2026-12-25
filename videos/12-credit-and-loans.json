@@ -20,10 +20,10 @@
     {"kind": "versus", "say": "Kabir says no, so the friend looks at loan apps. Unregistered apps charge extreme rates, and some have harassed borrowers. Stick to lenders registered with the Reserve Bank.", "items": [
       {"prop": "phone_alert", "label": "Unregistered loan app", "sub": "Extreme rates", "mark": "cross", "at": "Unregistered apps"},
       {"prop": "bank", "label": "Registered lender", "sub": "On the Reserve Bank's register", "mark": "tick", "at": "lenders registered"}], "proof": ["Borrow only from banks and lenders registered with the Reserve Bank of India", "Unregistered loan apps charge extreme rates and have been known to harass borrowers"]},
-    {"kind": "bars", "title": "What borrowing can cost a year", "say": "Now he asks what loans cost a year. At one large public bank, home loans start from 7.5%. Personal loans run about 10 to 15%. An unpaid card can cost about 45%, and a few cost more.", "items": [
-      {"label": "Home loan", "value": "From 7.5%", "size": 7.5, "at": "home loans"},
+    {"kind": "bars", "title": "What borrowing can cost a year", "say": "Now he asks what loans cost a year. At one large public bank, home loans start from 8%. Personal loans run about 10 to 15%. An unpaid card can cost about 45%, and a few cost more.", "items": [
+      {"label": "Home loan", "value": "From 8%", "size": 8, "at": "home loans"},
       {"label": "Personal loan", "value": "10 to 15%", "size": 12.5, "at": "Personal loans"},
-      {"label": "Unpaid card", "value": "About 45%", "size": 45, "strong": true, "at": "An unpaid card"}], "proof": ["From 7.5% at the largest public bank", "About 10 to 15% at a large public bank", "Up to about 45% at a large issuer", "some cards charge less and a few charge more"]},
+      {"label": "Unpaid card", "value": "About 45%", "size": 45, "strong": true, "at": "An unpaid card"}], "proof": ["From 8% at the largest public bank", "About 10 to 15% at a large public bank", "Up to about 45% at a large issuer", "some cards charge less and a few charge more"]},
     {"kind": "close", "title": "Ask for your free credit report", "sub": "The full chapter is on this page", "say": "Today, ask a credit bureau for your free yearly report. Look for any loan or card you don't recognise."}
   ]
 }

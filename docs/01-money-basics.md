@@ -63,3 +63,19 @@ A goal without a date cannot be planned for, and money without a goal tends to g
 21. [Paperwork and safety](22-paperwork-and-safety.md).
 22. [Money traps](23-money-traps.md).
 23. [Yearly routine](24-yearly-routine.md).
+
+## Where to do this
+
+**Work out how much to save each month for a goal**
+
+Have the amount and the date of your goal ready. Free, no sign-up. These are the market regulator's own calculators.
+
+- [SEBI: goal calculator](https://investor.sebi.gov.in/calculators/goal_sip_calculator.html): Shows the monthly saving a goal needs. The return you type in is a guess, not a promise.
+- [SEBI: all calculators](https://investor.sebi.gov.in/calculators/index.html): Loan instalment, inflation, future value and more, in one list.
+
+**Find a course that could raise your income**
+
+Both are run or funded by the central government. Check the fee and exam dates on each course page.
+
+- [SWAYAM: college-level courses online](https://swayam.gov.in/): Central government site for online courses from Indian universities and institutes.
+- [Skill India Digital Hub: job skills](https://www.skillindiadigital.gov.in/courses): Central government list of skill courses you can search.

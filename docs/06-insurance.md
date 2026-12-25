@@ -13,7 +13,7 @@ Insurance moves a loss you could not absorb onto an insurer, for a yearly fee. I
 - There has been no GST on individual term premiums since 22 September 2025.
 - "Return of premium" variants give the premiums back if you outlive the term, and cost more for the same cover.
 - **Fill the proposal form truthfully**: smoking, alcohol, illnesses, family history, other policies. Hidden facts are a common reason claims are rejected.
-- Compare insurers on their claim settlement record, published in the IRDAI annual report and in each insurer's public disclosures, and on premium for the same cover and term. Insurers offer a discount for buying online; one large insurer gives 6% on the first year's premium.
+- Compare insurers on their claim settlement record, published in IRDAI's Handbook on Indian Insurance Statistics and in each insurer's public disclosures, and on premium for the same cover and term. Insurers offer a discount for buying online; one large insurer gives 6% on the first year's premium.
 - Name nominees with a percentage split, using names exactly as on Aadhaar. Parents, spouse and children are beneficial nominees, so the law generally treats the money as theirs.
 - You get 30 days after the policy arrives to cancel for a refund.
 - Tell your nominees the insurer's name and policy number. A claim can only be made if they know the policy exists.
@@ -38,7 +38,7 @@ Health insurance and medical insurance are the same thing; insurers and hospital
   - **Sub-limits** on particular illnesses or procedures.
   - Whether the cover is restored after a claim in the same year, and the no-claim bonus.
   - Cashless network hospitals near where you live.
-  - The insurer's claim settlement record, in the IRDAI annual report or the insurer's public disclosures.
+  - The insurer's claim settlement record, in IRDAI's Handbook on Indian Insurance Statistics or the insurer's public disclosures.
 - An individual policy covers one person. A family floater shares one sum between members and is priced on the oldest member, which is why parents are usually put on a separate policy.
 - A super top-up policy raises cover cheaply. It pays only the part of the year's bills above a threshold that you or your base policy bear.
 - For cashless claims, the insurer must decide the request within 1 hour and clear the final discharge within 3 hours.
@@ -142,3 +142,74 @@ What this looks like in real plans:
 ## When to review cover
 
 Review all cover at marriage, a birth, a home loan and each large rise in income. See [Life events](19-life-events.md) and [Having a baby](20-having-a-baby.md).
+
+## Where to do this
+
+**Check an insurer's claim record**
+
+The figures for each insurer are in IRDAI's Handbook. Open the 2024-25 file: Table 15 is life insurance, Table 53 is health and general insurance.
+
+- [IRDAI Handbook on Indian Insurance Statistics](https://irdai.gov.in/handbook-of-indian-insurance): Latest is 2024-25. It is a zip file of Excel sheets.
+
+**Buy term insurance directly**
+
+The five life insurers with the most individual death claims in 2024-25, in that order (IRDAI Handbook, Table 15). Keep PAN, Aadhaar, income proof and medical history ready. Choose a plain term plan, and compare the same cover and same end age.
+
+- [LIC: term plans](https://licindia.in/web/guest/term-assurance-plans): Individual death claims, 2024-25: 8,69,086 cases, 97.59% paid. Pick only a plain term plan here; its savings plans are the kind this chapter says to avoid.
+- [SBI Life: term plans](https://www.sbilife.co.in/en/life-insurance-plans/term-insurance): Individual death claims, 2024-25: 44,949 cases, 98.34% paid.
+- [Axis Max Life: term plans](https://www.axismaxlife.com/term-insurance-plans): Individual death claims, 2024-25: 20,225 cases, 99.70% paid.
+- [HDFC Life: term plans](https://www.hdfclife.com/term-insurance-plans): Individual death claims, 2024-25: 19,729 cases, 99.68% paid.
+- [Bajaj Life: term plans](https://www.bajajlifeinsurance.com/term-insurance-plans.html): Individual death claims, 2024-25: 14,094 cases, 99.29% paid.
+
+**Buy your own health insurance directly**
+
+The five health-only insurers with the most claims in 2024-25 (IRDAI Handbook, Table 53). General insurers sell health cover too. The percentage is claims paid out of claims paid plus refused, worked out from that table. It does not show bills paid only in part.
+
+- [Aditya Birla Health](https://www.adityabirlahealthinsurance.com/): Claims decided in 2024-25: about 23.8 lakh, 95.9% paid.
+- [Star Health: individual plans](https://www.starhealth.in/health-insurance/individuals/): Claims decided in 2024-25: about 23.4 lakh, 86.4% paid.
+- [Care Health: individual plans](https://www.careinsurance.com/health-insurance/individual-health-insurance): Claims decided in 2024-25: about 14.8 lakh, 96.9% paid.
+- [Niva Bupa: health plans](https://www.nivabupa.com/health-insurance): Claims decided in 2024-25: about 10.2 lakh, 92.5% paid.
+- [ManipalCigna: health plans](https://www.manipalcigna.com/health-insurance): Claims decided in 2024-25: about 4.9 lakh, 93.7% paid.
+
+**Check cashless hospitals and read the policy wording**
+
+Do this before you pay. Search your own area. In the wording, look for the room rent limit, co-payment and waiting periods.
+
+- [Aditya Birla Health: hospitals](https://www.adityabirlahealthinsurance.com/locate-care/hospital-listing): Hospital search.
+- [Star Health: hospitals](https://www.starhealth.in/lookup/hospital/): Hospital search. Plan brochures are at starhealth.in/downloads.
+- [Care Health: hospitals](https://www.careinsurance.com/health-plan-network-hospitals.html): Hospital search. Some plans use a smaller list, so check for your plan.
+- [Niva Bupa: hospitals](https://rules.nivabupa.com/hospital-network/): Hospital search.
+- [Niva Bupa: policy wordings](https://transactions.nivabupa.com/pages/downloads.aspx): Policy documents to download.
+- [ManipalCigna: hospitals](https://www.manipalcigna.com/network-hospitals): Hospital search.
+- [ManipalCigna: policy wordings](https://www.manipalcigna.com/downloads/products): Policy documents to download.
+
+**Insure a new car or two-wheeler: compare on Bima Sugam**
+
+Bima Sugam is the insurance marketplace set up under IRDAI's rules. Its motor section opened as a trial (beta) on 15 December 2026. Today it covers new private cars and new two-wheelers only. Health and life are marked coming soon.
+
+- [Bima Sugam: new car](https://www.bimasugam.co.in/car-insurance): See prices without giving your name, phone or email. Lowest price is shown first.
+- [Bima Sugam: new two-wheeler](https://www.bimasugam.co.in/bike-insurance): The same, for a new scooter or motorcycle.
+
+**Insure or renew a car you already own**
+
+Four of the five insurers that collected the most motor premium in 2024-25 (IRDAI Handbook, Table 41). Size is not a measure of claim service. Keep the registration number and old policy ready.
+
+- [ICICI Lombard: car](https://www.icicilombard.com/motor-insurance/car-insurance): Motor premium collected in 2024-25: ₹10,740 crore.
+- [New India Assurance: car](https://www.newindia.co.in/motor-insurance/car-insurance): Motor premium collected in 2024-25: ₹10,493 crore. Government-owned.
+- [Tata AIG: car](https://www.tataaig.com/motor-insurance/car-insurance): Motor premium collected in 2024-25: ₹9,085 crore.
+- [Bajaj General: car](https://www.bajajgeneralinsurance.com/motor-insurance/car-insurance-online.html): Motor premium collected in 2024-25: ₹6,340 crore (listed under its old name, Bajaj Allianz).
+
+**Get the low-cost government life and accident covers**
+
+Your bank can add both to your savings account. The yearly premium is taken from that account.
+
+- [PMJJBY: life cover](https://www.jansuraksha.in/pmjjbyScheme): ₹436 a year for ₹2 lakh of life cover. Join from age 18 to 50.
+- [PMSBY: accident cover](https://www.jansuraksha.in/pmsbyScheme): ₹20 a year for up to ₹2 lakh of accident cover. Join from age 18 to 70.
+
+**Complain about an insurer**
+
+Write to the insurer first and keep a copy. You can go to the Ombudsman if it refuses, or does not reply in one month.
+
+- [Bima Bharosa (IRDAI)](https://bimabharosa.irdai.gov.in/): Register a complaint and track it.
+- [Insurance Ombudsman: complain online](https://cioins.co.in/Complaint/Online): Free. Complain to the insurer first.
+- [Insurance Ombudsman: find your office](https://www.cioins.co.in/Ombudsman): Addresses of all offices.

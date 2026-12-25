@@ -79,3 +79,47 @@ ULIPs, endowment, money-back and "guaranteed" plans are the most commonly sold t
 4. **What happens in a bad year?** If the answer is "nothing can go wrong", walk away.
 5. **Who is paid when I say yes?** A seller paid on commission is selling, not advising.
 6. **Would I still do this if I waited a week?** Urgency is a sales tool.
+
+## Where to do this
+
+**Check an adviser, broker or tip-seller**
+
+Ask for their SEBI registration number, then look it up yourself. Do not trust a certificate sent on WhatsApp.
+
+- [SEBI list of registered people and firms](https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes): Pick the type, such as investment adviser or research analyst, then search the name.
+- [SEBI Check](https://siportal.sebi.gov.in/intermediary/sebi-check): Before paying: checks if a UPI ID or bank account belongs to a registered firm.
+- [SEBI: approved trading apps](https://investor.sebi.gov.in/Investor-support.html): Open 'Authorised Mobile Trading Apps' to see if an app is real.
+- [SEBI warnings](https://investor.sebi.gov.in/cautiontoinvestor.html): Plain notes on Ponzi schemes and other tricks.
+
+**Check a forex trading site**
+
+Not being on this list does not make a site safe.
+
+- [Reserve Bank Alert List](https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=4235): Names sites not allowed to deal in forex, including OctaFX, Exness, IQ Option, Olymp Trade and Quotex.
+
+**Check a loan app**
+
+Use the lender's own site as well. If the lender does not name the app, stop.
+
+- [Reserve Bank home page](https://www.rbi.org.in/): Go to Citizen's Corner, then 'DLA's deployed by Regulated Entities'. Being listed is not an approval.
+
+**Check that a company is real**
+
+A registered company can still cheat you. This only shows that it exists.
+
+- [Ministry of Corporate Affairs](https://www.mca.gov.in/content/mca/global/en/home.html): In the menu: MCA Services, then Master Data. Also look at 'Companies Under Alert' under Data & Reports.
+
+**Report a scheme that takes deposits**
+
+You can report it even if you have not lost money.
+
+- [Sachet](https://sachet.rbi.org.in/sachet/home): Choose 'File a Complaint'. You do not have to give your name.
+
+**Complain about a broker, a shop or a service**
+
+Write to the company first and keep the reply.
+
+- [SEBI SCORES](https://scores.sebi.gov.in/): For brokers, funds and listed companies.
+- [SMART ODR](https://smartodr.in/): The next step if SCORES does not settle a market dispute.
+- [National Consumer Helpline](https://consumerhelpline.gov.in/public/): Call 1915, 8 am to 8 pm, or WhatsApp 8800001915.
+- [Consumer court (e-Jagriti)](https://e-jagriti.gov.in/): File a case online. No fee up to ₹5 lakh; ₹200 up to ₹10 lakh.

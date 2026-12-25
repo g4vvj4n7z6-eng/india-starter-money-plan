@@ -35,7 +35,7 @@ That is all you need for now. The sections below are for when you are ready.
 
 - **Start with one year of bank statements.** They show premiums, instalments, pensions, dividends and lockers. Two small yearly payments matter: ₹436 and ₹20 are the government's life and accident covers, worth ₹2 lakh each.
 - **Look at** the tax return and Annual Information Statement, email, post, the phone, the locker, and any [master list](22-paperwork-and-safety.md#one-master-list).
-- **Old, forgotten accounts.** A government search site, [unclaimedassetsportal.in](https://unclaimedassetsportal.in), looks for unclaimed deposits, shares, funds and insurance in one place. The Reserve Bank's UDGAM site covers bank deposits. They show only money that has lain unclaimed for years, about ten for bank deposits, so your parent's recent accounts will not be there. They only search. You then claim from each institution.
+- **Old, forgotten accounts.** A government site, [www.unclaimedassetsportal.in](https://www.unclaimedassetsportal.in/public/), sends you to the right official search for unclaimed deposits, shares, funds and insurance. Type the www, because the address without it opens a different page. The Reserve Bank's UDGAM site covers bank deposits. They show only money that has lain unclaimed for years, about ten for bank deposits, so your parent's recent accounts will not be there. They only search. You then claim from each institution.
 - **You do not need an agent** to search or to claim. Be careful with anyone who offers to do it for a share.
 
 ## Claiming each thing
@@ -110,7 +110,7 @@ Ask each institution what it needs before you go to court. A succession certific
 - **You do not inherit debt beyond what you inherit.** Heirs have to pay the person's debts only out of what they received, and only up to its value. A loan secured on a house or car is different: the lender can still claim that asset if it is not repaid, so talk to the lender early.
 - **Two people still owe:** anyone who borrowed jointly with them, and anyone who signed as guarantor.
 - **Tell the lenders** and ask for the balance in writing. You do not have to pay from your own savings. If you choose to keep a home loan going to protect the house, keep a record of what you paid. Get legal help before signing anything that makes the loan yours.
-- **Collection calls.** Lenders and their agents are not allowed to harass you or your family, or to call before 8 am or after 7 pm. More detailed rules for banks start on 1 January 2027. Complain to the lender in writing first. If it does not put things right within 30 days, go to the Reserve Bank's Ombudsman, which is free.
+- **Collection calls.** Lenders and their agents are not allowed to harass you or your family, or to call before 8 am or after 7 pm. More detailed rules for banks start on 1 January 2027. Complain to the lender in writing first. If it does not put things right within 30 days, go to the Reserve Bank's Ombudsman, which is free. You have 90 days from then to do it.
 
 ## Tax
 
@@ -135,6 +135,116 @@ Ask each institution what it needs before you go to court. A succession certific
 - **Online accounts.** Google and Apple each have a process for families. They work best when the person set them up in advance.
 - **Watch for fraud.** Be careful with calls that come after a death notice. Never read out an OTP to someone who calls you, and never pay a caller to release a claim. You may type an OTP yourself on an official site you opened. If unsure, call back on the number printed on the policy or on the bank's own site. If money is taken, call **1930** at once.
 
+## A list to tick, when you are ready
+
+Skip anything that does not apply. Other people can take some of these off your hands.
+
+**The first days**
+
+- [ ] Medical certificate of the cause of death
+- [ ] Death registered, within 21 days
+
+**The first few weeks**
+
+- [ ] Death certificate, with extra copies
+- [ ] House, papers and phone kept safe
+- [ ] Looked for a will
+
+**The first month or two**
+
+- [ ] Bank and pension office told
+- [ ] Life insurance claimed
+- [ ] Health cover checked for the parent who is left
+- [ ] Transport office told, if there is a vehicle
+
+**Two to six months**
+
+- [ ] List made of what they had and owed
+- [ ] Employer dues and provident fund claimed, with its insurance
+- [ ] Deposits, shares and funds claimed
+- [ ] Lenders told, and balances asked for in writing
+- [ ] Who inherits agreed as a family, and written down
+
+**Within the year**
+
+- [ ] Their last income tax return filed
+- [ ] House and utility bills in the right names
+- [ ] Old, forgotten accounts searched for
+- [ ] Aadhaar and the voter roll told
+
 ## Make it easier for your own family
 
 When you are ready, an hour spent on your own papers can save your family months: one [master list](22-paperwork-and-safety.md#one-master-list), a nominee on every account, a [will](22-paperwork-and-safety.md#nominees-and-a-will), and one person who knows where they are.
+
+## Where to do this
+
+**Register the death and get the certificate**
+
+The hospital usually does this for you. If it happened at home, a family member tells the local registrar within 21 days. Ask for a few extra copies.
+
+- [National births and deaths site](https://dc.crsorgi.gov.in/crs/): Used by many states, including Maharashtra, Gujarat, UP, Bihar, MP, Haryana and Assam.
+- [Karnataka (eJanMa)](https://ejanma.karnataka.gov.in/): Download the certificate or check on an application.
+- [Tamil Nadu](https://www.crstn.org/birth_death_tn/): Free download for deaths registered from 1 January 2018. The state's own district sites link here.
+- [Kerala (K-SMART)](https://ksmart.lsgkerala.gov.in/ui/web-portal): Opens in Malayalam.
+
+**Claim from the bank and the insurer**
+
+One at a time is fine. Take the death certificate, your own ID and, if you have them, the passbook or policy. These are large institutions; any other bank or insurer has the same kind of page.
+
+- [State Bank of India](https://sbi.bank.in/web/personal-banking/information-services/deceased-settlement): With a nominee: a form, the death certificate and ID. Without one: simpler papers up to ₹15 lakh. Any branch will take a deposit claim.
+- [ICICI Bank forms](https://www.icici.bank.in/deceased-claim-policy-and-forms): One form for each case: with a nominee, without one, or with a will.
+- [LIC](https://licindia.in/web/guest/claims-settlement-requirements): Tell the branch that looks after the policy. It will ask for claim form A, the death record and the policy.
+- [₹2 lakh life cover (PMJJBY)](https://jansuraksha.gov.in/Forms-PMJJBY.aspx): If ₹436 left the account each year. The form asks for a claim within 30 days if you can. Hand it to the bank.
+- [₹2 lakh accident cover (PMSBY)](https://jansuraksha.gov.in/Forms-PMSBY.aspx): If ₹20 left the account each year, and it was an accident. Hand the form to the bank.
+
+**Claim the provident fund and pension**
+
+You will need the UAN from an old payslip, the death certificate and the nominee's Aadhaar and bank details. The employer can help.
+
+- [Provident fund claim](https://unifiedportal-mem.epfindia.gov.in/memberinterface/): Use 'Death Claim filing by Nominee'. There is one link for the fund and one for the pension. You do not need their password.
+- [National Pension System claim](https://npstrust.org.in/unfortunate-death-subscriber): Explains who can claim and the papers to send.
+
+**Tell their broker or fund house**
+
+You only need to tell one of them. The news is passed on to the others.
+
+- [SEBI's rule on reporting a death](https://www.sebi.gov.in/legal/circulars/oct-2023/centralized-mechanism-for-reporting-the-demise-of-an-investor-through-kras_77534.html): Give any one broker or fund house the death certificate and PAN. You can show them this page if they are unsure.
+
+**Show who the heirs are**
+
+Only if an office asks for it. The name differs: legal heir, surviving member or family member certificate. Your local revenue office (tehsildar) gives it. Two states' pages are here.
+
+- [Delhi: surviving member certificate](https://revenue.delhi.gov.in/revenue/surviving-member): No fee. Given in 14 days. Apply online through e-District.
+- [Tamil Nadu: legal heir certificate](https://www.tnesevai.tn.gov.in/citizen/Pages/ServiceList.aspx): ₹60 at an e-Sevai centre. The page lists the papers.
+
+**File their last tax return, and tell the other offices**
+
+None of this is urgent, except the vehicle. Tick them off as you feel able.
+
+- [Income tax: register as the heir](https://www.incometax.gov.in/iec/foportal/help/RegisterasLegalHeirUserManual): Step by step. Needs their PAN, the death certificate and proof you are an heir. Usually decided in 7 days.
+- [Vehicle: change the owner](https://parivahan.gov.in/en/content/ownership-transfer): Tell the transport office within 30 days. Apply in Form 31 within three months.
+- [Aadhaar: report the death](https://myaadhaar.uidai.gov.in/): Sign in with your own Aadhaar, then 'Report Death of a Family Member'. Needs the death registration number. Works for most states.
+- [Voter list: Form 7](https://voters.eci.gov.in/): Choose 'Fill Form 7'. You sign in with your own phone number.
+
+**Look for old, forgotten money**
+
+This can wait. Every search here is free, and you do not need an agent.
+
+- [One starting point](https://www.unclaimedassetsportal.in/public/): A government page that sends you to the right search for each kind of money. Keep the www: without it, a different, unofficial page opens.
+- [Bank deposits (UDGAM)](https://udgam.rbi.org.in/unclaimed-deposits/#/login): Run by the Reserve Bank. Covers 30 banks. Sign up with your phone number.
+- [Insurance](https://bimabharosa.irdai.gov.in/Home/UnclaimedAmountsQuery): Run by the insurance regulator. Points you to each insurer's own search.
+- [Mutual funds (MITRA)](https://app.mfcentral.com/links/mitra): Asks for the person's PAN.
+- [Shares and dividends (IEPF)](https://www.iepf.gov.in/content/iepf/global/master/Home/Home.html): Under Services, use the search first, then 'Claim Refund'. The claim is Form IEPF-5.
+
+**If an insurer refuses or goes quiet**
+
+Write to the insurer first and wait a month. Keep a copy of what you send.
+
+- [Insurance Ombudsman](https://www.cioins.co.in/Complaint/Online): Free. Within one year, for claims up to ₹50 lakh.
+- [Bima Bharosa](https://bimabharosa.irdai.gov.in/): The regulator's own complaint site. The insurer should respond in 14 days.
+
+**Talk to someone**
+
+Any time, for any reason, for you or for someone in the family.
+
+- [Tele-MANAS](https://telemanas.mohfw.gov.in/): Call 14416 or 1-800 891 4416. Free.

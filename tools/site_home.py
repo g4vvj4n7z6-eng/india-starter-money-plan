@@ -13,6 +13,7 @@ from dataclasses import dataclass
 
 import site_art
 import site_films
+import site_progress
 
 ROW = re.compile(r"^\| (\d+) \| \[(.+?)\]\(docs/([^)]+)\.md\) \| (.+?) \|\s*$")
 
@@ -132,7 +133,7 @@ def hero(chapter_count: int, checked: str) -> str:
         '<div class="sm-hero__actions">'
         '<a class="sm-button sm-button--primary" href="#where-to-start">Where should I start?</a>'
         '<a class="sm-button" href="01-money-basics/">Chapter 1</a>'
-        '<a class="sm-button" href="11-starting-later/">I am starting late</a>'
+        '<a class="sm-button" href="links/">Do it now: official links</a>'
         '<a class="sm-button" href="calculators/">Calculators</a>'
         "</div>"
         f'<p class="sm-hero__meta">{html.escape(checked)} · every figure has a listed source</p>'
@@ -167,6 +168,7 @@ def build_home(readme: str, icons_dir: pathlib.Path) -> str:
         [
             "---\ntitle: Home\nhide:\n  - navigation\n  - toc\n---",
             hero(len(chapters), checked),
+            site_progress.home_strip(),
             film_section(),
             note,
             quiz_section(),

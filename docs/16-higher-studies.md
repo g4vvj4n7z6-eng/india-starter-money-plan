@@ -35,17 +35,17 @@ The terms below are those of large public-sector banks. Other lenders differ, so
 
 ## What it costs
 
-Rates at one large public bank, as listed in October 2026:
+Rates at one large public bank, in force since 15 December 2026:
 
 | Loan | Yearly rate |
 |---|---|
-| Up to ₹7.5 lakh, no collateral | 10.15% |
-| Above ₹7.5 lakh, with collateral | 9.65% |
-| Listed premier institutions in India | 7.15 to 7.90% |
-| Study abroad | 9.15 to 9.65% |
+| Up to ₹7.5 lakh, no collateral | 10.65% |
+| Above ₹7.5 lakh, with collateral | 10.15% |
+| Listed premier institutions in India | 7.65 to 8.40% |
+| Study abroad | 9.65 to 10.15% |
 
 - Women students get 0.50% off that bank's standard student loan and standard study-abroad loan, but not its premier-institution rates.
-- These rates float. They were set when the repo rate was 5.5%. It rose to 6% on 4 December 2026, and the bank had not changed them by 11 December, so expect them to rise.
+- These rates float. They went up by half a point after the repo rate rose to 6% on 4 December 2026, and they will move again when it does.
 - A specialist education lender lists rates from 9.95% with collateral and from 11.25% without, with a processing fee of up to 1.25% plus GST.
 - At the public bank the processing fee is nil up to ₹10 lakh and ₹5,000 plus GST from ₹10 lakh to ₹20 lakh. Its study-abroad loan charges 0.5%, between ₹10,000 and ₹50,000, plus GST.
 
@@ -125,3 +125,34 @@ Ask each lender:
 
 - It is not free money for the course years. Interest is running the whole time.
 - It is not the student's risk alone. The parent who signs carries it too.
+
+## Where to do this
+
+**Look for a scholarship**
+
+Do this before a loan. Last dates differ by scheme, so look early.
+
+- [National Scholarship Portal: check what fits you](https://scholarships.gov.in/scholarshipEligibility): Filter by state, course and family income.
+- [National Scholarship Portal: get your one-time number](https://scholarships.gov.in/otrapplication/#/login-page): You need this number before you can apply. Uses Aadhaar.
+
+**Apply for an education loan through the government portal**
+
+Have your admission letter, fee sheet, marksheets and family income proof ready. One form can go to several banks.
+
+- [PM-Vidyalaxmi: apply](https://pmvidyalaxmi.co.in/): For study in India and abroad. The interest help is only for listed colleges in India.
+
+**Compare education loans at banks**
+
+Ask about interest during the course and when repayment starts. Listed: two large public banks, the largest private bank and one specialist lender.
+
+- [SBI: student loan](https://sbi.bank.in/web/personal-banking/loans/education-loans/student-loan-scheme): Women pay 0.50% less. No security up to ₹7.5 lakh.
+- [SBI: study-abroad loan](https://sbi.bank.in/web/personal-banking/loans/education-loans/global-ed-vantage-scheme): Up to ₹3 crore. No security up to ₹50 lakh for listed colleges.
+- [Bank of Baroda: education loans](https://bankofbaroda.bank.in/loans/education-loan): Schemes for India, abroad and listed top colleges.
+- [HDFC Bank: education loan](https://www.hdfc.bank.in/education-loan): Up to ₹50 lakh without security for some institutes.
+- [Credila: specialist lender](https://www.credila.com/): Start-up fee up to 1.25% plus GST.
+
+**Register with the Indian embassy when you study abroad**
+
+Free. It helps the embassy reach you in an emergency.
+
+- [MADAD: student registration](https://www.madad.gov.in/madad/): Choose 'Registration of Indian Students Abroad'.

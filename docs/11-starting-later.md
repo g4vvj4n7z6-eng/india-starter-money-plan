@@ -82,3 +82,37 @@ Compare both regimes each year. See [Tax planning](09-tax.md).
 ## Starting again
 
 After a business failure, a divorce, a long illness or years of caring for someone, the first year is about safety, not growth: a bank account in your own name, health cover, the emergency fund, and a list of what you own and owe. The same steps work at any age. [Life events](19-life-events.md) covers career breaks and separation, and [Starting a business](18-starting-a-business.md) covers working for yourself.
+
+## Where to do this
+
+**Find old accounts and forgotten money**
+
+Search under every name and address you have used. All of these are free. Never pay an agent who claims to have found your money.
+
+- [UDGAM (RBI): old bank deposits](https://udgam.rbi.org.in/unclaimed-deposits/#/register): One search across 30 banks. You sign up with a mobile number.
+- [MITRA: lost mutual funds](https://app.mfcentral.com/links/mitra): Searches old folios across fund houses.
+- [Bima Bharosa: unclaimed insurance money](https://bimabharosa.irdai.gov.in/): Use the unclaimed amount link on the page.
+- [IEPF: old shares and dividends](https://www.iepf.gov.in/): Use Services, then New Search Facility. It now asks you to log in at the company affairs ministry's site (MCA) first.
+
+**Open a Senior Citizens' Savings Scheme account**
+
+Open it at a bank or post office. Take PAN, Aadhaar, proof of age and photos. If you are 55 to 60, also take proof of your retirement and its date.
+
+- [SBI: SCSS](https://sbi.bank.in/web/personal-banking/investments-deposits/govt-schemes/senior-citizens-savings-scheme): Rules and forms are on the page.
+- [National Savings Institute: SCSS rules](https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=62): The government's own summary. Limit ₹30 lakh.
+- [National Savings Institute: Monthly Income rules](https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=57): For the Post Office Monthly Income Scheme. Open it at a post office.
+- [Post office internet banking](https://ebanking.indiapost.gov.in/): For people who already have a post office savings account. New users activate it first.
+
+**Get the Ayushman card at 70 or older**
+
+You need your Aadhaar and a mobile number. The card for people aged 70 or more is called Ayushman Vay Vandana.
+
+- [Apply for the card](https://beneficiary.nha.gov.in/): The National Health Authority's own site. A family member can help with the steps.
+- [Find a listed hospital](https://hospitals.pmjay.gov.in/Search/empnlWorkFlow.htm?actionFlag=ViewRegisteredHosptlsNew): Search by state, district and speciality.
+
+**Join the Atal Pension Yojana (age 18 to 40)**
+
+You need a savings account and Aadhaar. People who pay income tax, or have paid it, cannot join.
+
+- [How to join](https://npstrust.org.in/open-apy-account): Online or at your bank or post office.
+- [Join online](https://enps.nps-proteantech.in/eNPS/ApySubRegistration.html): Only for the banks named in the form's list. Others: ask your branch.

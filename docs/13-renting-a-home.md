@@ -18,7 +18,7 @@ The advertised rent is not the amount you need on the first day. For a home at �
 - **Then add** the agreement's stamp duty and registration, movers, and basics such as a fridge or curtains.
 - **Every month:** society maintenance if the agreement puts it on you, electricity, water, gas, internet and parking. Ask which of these are inside the rent.
 - **How much rent is too much?** A common rule of thumb is that housing, including maintenance and utilities, should take no more than about 30% of income. On rent alone, ₹30,000 is 30% of ₹1 lakh a month. In costly cities many people pay more, and it comes out of saving.
-- **The deposit earns you nothing.** ₹2 lakh left with a landlord would earn about ₹12,500 a year, before tax, in a fixed deposit at 6.25%. A higher deposit for a lower rent is a trade, so do the sum.
+- **The deposit earns you nothing.** ₹2 lakh left with a landlord would earn about ₹13,000 a year, before tax, in a fixed deposit at 6.5%. A higher deposit for a lower rent is a trade, so do the sum.
 - **Raise the emergency fund.** It is sized on spending, and rent is now part of it. See [Emergency fund](05-emergency-fund.md).
 - **Renting or buying?** The comparison is in [Buying a home](14-buying-a-home.md#rent-or-buy).
 
@@ -114,3 +114,32 @@ If the deposit is not returned, send a written demand first. A lawyer's notice i
 - **Tell the society.** In Maharashtra a housing society can charge an owner who lets out the flat no more than 10% of its service charges for that.
 - **Plan for returning the deposit.** You will have to pay it back when the tenant leaves, less anything owed, so spending it can leave you short.
 - **Do not cut services or change the locks** to remove a tenant, even one who has stopped paying. Forcing out someone in settled possession is against the law, and several state laws also ban cutting water or power. You can send a written notice for the unpaid rent and apply to the court or rent authority. In Maharashtra, once a leave and licence period has ended, you apply to the Competent Authority to get the home back, and can claim double the licence fee for the extra time.
+
+## Where to do this
+
+**Register a rent agreement online in Maharashtra**
+
+Keep both sides' Aadhaar, PAN and the property details ready. Registration needs an approved fingerprint or eye scanner, so many people use an agent for that step.
+
+- [Maharashtra: Leave and License 2.0](https://leaveandlicense.igrmaharashtra.gov.in/): The state's current online system. New users register first.
+- [Maharashtra: stamp duty calculator for rent](https://leaveandlicense.igrmaharashtra.gov.in/Fees/calculator_sd): Type the months, rent and deposit to see the duty.
+
+**Buy stamp paper online for an agreement**
+
+Each state decides what it allows. Check your state on the page before you pay.
+
+- [StockHolding: e-stamping](https://www.shcilestamp.com/): Pay and print at home in Delhi, Karnataka, Uttar Pradesh, Punjab and some other states.
+- [Karnataka: Kaveri online services](https://kaveri.karnataka.gov.in/landing-page): Has a button to buy a digital e-stamp. You register first.
+
+**Tell the police about a new tenant (Mumbai)**
+
+The landlord fills this. Outside Mumbai, ask your local police station or look on your state police site.
+
+- [Mumbai Police: tenant information form](https://mumbaipolice.gov.in/TenantForm?ps_id=0): No police permission is needed to rent. Only for homes in the Mumbai police area.
+
+**Pay the tax you cut from rent or from a home purchase**
+
+For rent above ₹50,000 a month, or a home of ₹50 lakh or more. You need the other person's PAN. File within 30 days of the end of the month.
+
+- [Income Tax: how to file Form 141](https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/form-141-challan-cum-statement-deduction-tax-us-3931-UM): Step-by-step guide. Form 141 replaced Forms 26QB and 26QC.
+- [Income Tax: e-Pay Tax](https://eportal.incometax.gov.in/iec/foservices/#/e-pay-tax-prelogin/user-details): The payment page. For Form 141, log in first and choose e-File, then e-Pay Tax.

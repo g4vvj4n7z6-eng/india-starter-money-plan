@@ -54,3 +54,32 @@ Most of this guide applies to everyone. This page covers what differs depending 
 - Growing past a one-person income: [Starting a business](18-starting-a-business.md) covers structures, registration, funding and getting paid.
 - Leaving a job for self-employment: keep the provident fund account rather than cashing it out, buy your own health cover before the group policy ends, and build the larger emergency fund first if you can.
 - Taking a job after self-employment: keep filing returns for any side income, and keep the insurance you bought yourself.
+
+## Where to do this
+
+**Register for GST as a freelancer**
+
+Only needed once your yearly receipts cross the limit in this chapter. Keep PAN, mobile, email, address proof and bank details ready.
+
+- [GST portal: new registration](https://reg.gst.gov.in/registration/): The government's own registration form.
+
+**Enrol for professional tax if you work for yourself**
+
+A state tax, so use your own state's site. These are the two states this guide gives figures for. Some states do not charge it.
+
+- [Maharashtra: PTEC enrolment](https://www.mahagst.gov.in/user-registration/pt): PTEC is for your own tax; PTRC is for employers with staff. The page opens in Marathi, with a switch to English.
+- [Karnataka: e-Prerana enrolment](https://ptax.karnataka.gov.in/RegisterPAN): Self-employed people enrol with their PAN.
+
+**File a return under the presumptive scheme**
+
+ITR-4 (Sugam) is the form most people on the presumptive scheme use. Read the steps, then log in to file.
+
+- [ITR-4 (Sugam): step-by-step manual](https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/itr-4/itr-4-UM): The tax department's own guide to filling the form.
+- [ITR-4: common questions](https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/itr%204-faqs): Who can use it: a resident with total income up to ₹50 lakh, among other conditions.
+- [Which form for business or professional income](https://www.incometax.gov.in/iec/foportal/help/individual-business-profession): Lists the forms, slabs and deductions for people with business or professional income.
+
+**Get a small business number (Udyam) as a freelancer**
+
+Optional for a freelancer. You need your Aadhaar and PAN. It is free; ignore sites that charge a fee.
+
+- [Udyam registration](https://udyamregistration.gov.in/UdyamRegistration.aspx): Free. The site says it is the only government portal for this.

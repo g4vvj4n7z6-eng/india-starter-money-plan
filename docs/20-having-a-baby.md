@@ -63,7 +63,7 @@ Take the cost you expect, subtract what your insurer will pay, and divide by the
 - **It is now the main proof of age.** For anyone born on or after 1 October 2023, the birth certificate is needed for school admission, a passport, an Aadhaar number, a driving licence and more.
 - **No name yet? Register anyway.** The name can be added free within 12 months, and for a fee up to 15 years.
 - **Check every spelling** before you leave, including both parents' names. They should match your Aadhaar.
-- **Aadhaar for a baby** needs the birth certificate and one parent's Aadhaar. Only a photo is taken under five. Fingerprints and eye scans are added at 5 and updated at 15, and these updates are free if done between 5 and 7, and between 15 and 17.
+- **Aadhaar for a baby** needs the birth certificate and one parent's Aadhaar. Only a photo is taken under five. Fingerprints and eye scans are added at 5 and updated at 15, and these updates are free if done between 5 and 7, and between 15 and 17. Until 30 September 2027 they are also free from 7 to 15.
 - **A PAN is needed only if** you invest in the child's name or an office asks for it.
 
 ## Protecting the baby if something happens to you
@@ -107,3 +107,51 @@ Put these first: expensive debt cleared, emergency fund full, term and health co
 - [ ] Aadhaar done
 - [ ] Guardian named in a will
 - [ ] Emergency fund topped up
+
+## Where to do this
+
+**Register the birth and get the certificate**
+
+Do it within 21 days. The hospital reports a hospital birth, so ask there first. Many states share the national site; some have their own.
+
+- [National births and deaths site](https://dc.crsorgi.gov.in/crs/): Used by many states, including Maharashtra, Gujarat, UP, Bihar, MP, Haryana and Assam. Check that your state is listed.
+- [Karnataka (eJanMa)](https://ejanma.karnataka.gov.in/): Download a certificate or check an application. To add the baby's name, go to the local registrar. Help: 1800-425-6578.
+- [Tamil Nadu](https://www.crstn.org/birth_death_tn/): Free download for births registered from 1 January 2018. The address is not .gov.in, but the state's own district sites link to it.
+- [Kerala (K-SMART)](https://ksmart.lsgkerala.gov.in/ui/web-portal): Opens in Malayalam. Look for Birth Registration.
+
+**Get the baby's Aadhaar**
+
+Take the birth certificate and one parent's Aadhaar.
+
+- [Book a visit](https://bookappointment.uidai.gov.in/): Booking is free.
+- [Form for a child under 5](https://uidai.gov.in/en/enrolment-and-updates): Print and fill it before you go.
+- [What it costs](https://uidai.gov.in/en/aadhaar-seva-kendra): A new Aadhaar is free. So is the fingerprint and eye update at 5 to 7 and 15 to 17, and from 7 to 15 until 30 September 2027.
+
+**Keep the vaccination record**
+
+Use the same phone number each time, so all the records stay together.
+
+- [U-WIN: sign in](https://uwinselfregistration.mohfw.gov.in/): Sign in with your phone number to book a slot or get the certificate.
+- [U-WIN: vaccine chart](https://uwin.mohfw.gov.in/home): Shows which vaccine is due and when. Vaccines on the national schedule are free.
+
+**Claim maternity money and check your leave**
+
+The easiest way to apply for the scheme money is at an Anganwadi centre.
+
+- [PM Matru Vandana Yojana](https://pmmvy.wcd.gov.in/): Track an application or make a complaint here.
+- [PM Matru Vandana: questions](https://pmmvy.wcd.gov.in/Home/FrequentlyAskedQuestions): Covers who can get it, the papers needed and how to apply.
+- [Maternity leave rules](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2195247): Up to 26 weeks, after 80 days of work in the past 12 months. Useful to show an employer.
+
+**Open a Sukanya Samriddhi account for a girl**
+
+For a girl under 10. Take her birth certificate and your own ID. Post offices and authorised banks both open it.
+
+- [The scheme rules](https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=89): ₹250 to ₹1.5 lakh a year. Ends 21 years after opening. Has links to forms and today's rate.
+- [State Bank of India](https://sbi.bank.in/web/personal-banking/investments-deposits/govt-schemes/sukanya-samriddhi-yojana): Opened at any branch. Missed a year? There is a ₹50 penalty. The rate on this page is from 2024, so check it elsewhere.
+
+**Open NPS Vatsalya for a child**
+
+Only if you want retirement saving for the child. Have your PAN and the child's birth proof ready.
+
+- [NPS Trust: where to open it](https://npstrust.org.in/open-nps-vatsalya): Links to the three official record-keepers: Protean, KFintech and CAMS. Pick any one.
+- [NPS Trust: charges](https://npstrust.org.in/charges-under-nps-vatsalya): ₹250 to open, and at least ₹250 a year. Compare the yearly fee here.

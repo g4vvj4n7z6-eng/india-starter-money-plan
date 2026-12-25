@@ -72,3 +72,55 @@ The exchange rate is only part of the price. Each way of paying adds its own fee
 - **Gifts and support for relatives abroad** attract 20% TCS on the amount above ₹10 lakh in a year.
 - **UPI transfers to Singapore** through its PayNow system fall under the scheme, up to ₹60,000 a day, and only person to person, for gifts or support of relatives.
 - Fees for a course abroad, and education loans, are covered in [Higher studies](16-higher-studies.md#studying-abroad).
+
+## Where to do this
+
+**Apply for or renew a passport**
+
+Use only this site. Look-alike sites charge extra. Pay the fee and book the visit here.
+
+- [Passport Seva: apply](https://www.passportindia.gov.in/): New, renewal, urgent (Tatkaal) and police certificate.
+- [Passport Seva: fee calculator](https://www.passportindia.gov.in/psp/FeeCalculator): See the exact fee before you start.
+
+**Get a travel (forex) card**
+
+You need your passport and PAN. Load only the currencies you will spend. Listed: four large banks whose official page shows the charge for spending a currency not on the card.
+
+- [SBI: foreign travel card](https://sbi.bank.in/web/personal-banking/state-bank-foreign-travel-card): ₹100 to issue. $1.75 for each cash withdrawal. 3% for a currency not on the card. GST extra.
+- [HDFC Bank: multicurrency card](https://www.hdfc.bank.in/forex-cards/multicurrency-platinum-forexplus-chip-forex-card): ₹500 to issue, ₹75 to reload. $2 for each cash withdrawal. 2% for a currency not on the card. GST extra.
+- [ICICI Bank: forex card](https://www.icici.bank.in/personal-banking/cards/forex-cards): About 3.5% plus GST for a currency not on the card. Has issue and reload fees too.
+- [Axis Bank: forex card](https://www.axis.bank.in/forex/forex-card): 3.5% for a currency not on the card.
+
+**Get a credit card with no foreign spending charge**
+
+Most cards add up to 3.5% plus GST abroad. Listed: cards whose official page says zero markup and no yearly fee.
+
+- [IDFC FIRST Bank: Classic card](https://www.idfcfirst.bank.in/credit-card/classic): No markup, no joining or yearly fee. Income of ₹3 lakh a year or more.
+- [Bank of Baroda group: BOBCARD Scapia](https://www.bobcard.co.in/credit-card-types/bobcard-scapia-credit-card): No markup, no joining or yearly fee. You apply in the Scapia app.
+- [IDFC FIRST Bank: WOW card](https://www.idfcfirst.bank.in/credit-card/wow): No markup or yearly fee. Needs a fixed deposit of ₹20,000 or more, not income proof.
+
+**Send money abroad**
+
+You need PAN, the receiver's bank details and the reason for sending. Compare the exchange rate as well as the fee. Tax may be collected above ₹10 lakh a year.
+
+- [HDFC Bank: RemitNow](https://www.hdfc.bank.in/remitnow): For its own customers. $100 to $50,000 for each transfer, and $50,000 a day.
+- [ICICI Bank: Money2World](https://www.icici.bank.in/personal-banking/payments/money-transfer/outward-remittance/money2world): Can pay fees straight to selected universities abroad.
+- [IDFC FIRST Bank: send money abroad](https://www.idfcfirst.bank.in/personal-banking/forex/outward-remittance): No bank processing fee. The receiving bank may still charge. GST applies.
+- [Axis Bank: send money abroad](https://www.axis.bank.in/forex/send-money-abroad): Explains limits and allowed reasons, and starts a transfer.
+- [Benchmark exchange rate (FBIL)](https://www.fbil.org.in/): Check the day's dollar, euro and pound rate before you accept a quote.
+
+**Buy travel insurance**
+
+Buy before you leave India. For Europe, first check the insurer is on the consulate's approved list. Listed: one government-owned insurer and three private ones that sell trip cover directly.
+
+- [New India Assurance: overseas travel](https://www.newindia.co.in/travel-insurance/overseas-travel-ease-policy): Government-owned. Cover from $25,000 to $500,000. Ages 6 months to 80 years.
+- [HDFC ERGO: international travel](https://www.hdfcergo.com/travel-insurance/international-travel-insurance): Private. Single trip and other plans, bought online.
+- [Tata AIG: travel insurance](https://www.tataaig.com/travel-insurance): Private. Has €30,000 medical cover for Schengen countries.
+- [Bajaj General: travel insurance](https://www.bajajgeneralinsurance.com/travel-insurance-online.html): Private. Schengen cover is offered as an option.
+
+**Get help from an Indian embassy abroad**
+
+Save the emergency number of the embassy before you travel.
+
+- [Foreign Ministry: embassy emergency numbers](https://www.mea.gov.in/emergency-no-missionspost): Phone and email for each Indian embassy and consulate.
+- [MADAD: file a complaint](https://www.madad.gov.in/madad/): For problems with passport or other embassy services. You can track it online.

@@ -36,7 +36,7 @@
   headings.forEach(function (heading) {
     var panel = document.createElement("div");
     panel.className = "sm-fold__panel";
-    while (heading.nextElementSibling && heading.nextElementSibling.tagName !== "H2") {
+    while (heading.nextElementSibling && heading.nextElementSibling.tagName !== "H2" && !heading.nextElementSibling.hasAttribute("data-after-sections")) {
       panel.appendChild(heading.nextElementSibling);
     }
     heading.after(panel);
@@ -52,7 +52,7 @@
     heading.classList.add("sm-fold");
     button.addEventListener("click", function () { setOpen(heading, !isOpen(heading)); });
     panel.addEventListener("beforematch", function () { setOpen(heading, true); });
-    setOpen(heading, Boolean(panel.querySelector(".sm-timeline")));
+    setOpen(heading, Boolean(panel.querySelector(".sm-timeline, [data-tick], .sm-do")));
   });
 
   headings[0].before(toggleAll);

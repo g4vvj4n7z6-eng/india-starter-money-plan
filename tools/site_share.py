@@ -45,6 +45,8 @@ DESCRIPTIONS: dict[str, str] = {
     "calculators": "Free money calculators for India: take-home pay from CTC, emergency fund, life cover, monthly investing and loan EMI. Nothing you type is saved.",
     "GLOSSARY": "Every money term and short form used in India, from AIS and CTC to ULIP and UAN, explained in plain English.",
     "NUMBERS": "The workings behind the guide's figures: PPF, funds, loans, tax, take-home pay, retirement and more, with the formulas.",
+    "links": "Straight to the official page for each money job in India: open an account, check your credit report, file a return, claim, complain and more.",
+    "progress": "Mark the chapters you have read and tick off your money checklists. Saved on your device by itself, with nothing to sign up for.",
     "SELF-INTERVIEW": "The questions a wealth manager would ask you, to answer for yourself before deciding how much to save, insure and invest.",
     "SOURCES": "Where every figure in the guide comes from, with links to the official Indian bodies and the date it was checked.",
 }

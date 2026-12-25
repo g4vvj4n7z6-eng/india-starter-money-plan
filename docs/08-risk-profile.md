@@ -38,3 +38,35 @@ Your risk profile decides the part of this guide that is left open: how much goe
 - The real test is your own behaviour in the first serious fall. Many people begin with a smaller equity share and raise it once they have seen one.
 
 Review the profile when something changes: a new job, marriage, a dependant, a loan, or a goal coming within five years.
+
+## Where to do this
+
+**Answer a risk questionnaire**
+
+Free, on the fund houses' own sites. The result is a rough guide, not advice. These sites sell funds, so ignore any fund they suggest. Try two and see if they agree.
+
+- [ICICI Prudential Mutual Fund](https://www.icicipruamc.com/calculators/risk-profiling): 7 questions.
+- [UTI Mutual Fund](https://www.utimf.com/risk-analyser-calculator): 6 questions.
+- [Nippon India Mutual Fund](https://mf.nipponindiaim.com/knowledge-center/tools/risk-analyzer): Asks about time, age, income and losses.
+
+**See what your mix could lose**
+
+Type in a mix of shares and safer money before you decide on it.
+
+- [SEBI: asset allocation calculator](https://investor.sebi.gov.in/calculators/Assets_Allocations.html): From the market regulator. Its rule of thumb: with X% in shares, be ready for a fall of about X%.
+- [SEBI: understanding the riskometer](https://investor.sebi.gov.in/riskometer.html): Explains the risk label that every mutual fund carries.
+
+**Check an adviser or broker is registered**
+
+Do this before you pay anyone. Search the name or registration number, and match it with what they told you.
+
+- [SEBI: registered investment advisers](https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=13): The official list, searchable.
+- [SEBI: all registered firms](https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes): Lists for brokers, advisers, mutual funds and others.
+- [SEBI Check: before you send money](https://siportal.sebi.gov.in/intermediary/sebi-check): Checks that a UPI ID or bank account really belongs to a registered firm.
+
+**Complain about a broker, fund or adviser**
+
+Complain to the firm first and keep the reference number. SCORES is SEBI's complaint site. SMART ODR is the next step if you are not satisfied.
+
+- [SEBI SCORES](https://scores.sebi.gov.in/scores-home): Register a complaint and track it.
+- [SMART ODR](https://smartodr.in/login): Online settlement of disputes in the securities market.

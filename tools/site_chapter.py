@@ -14,6 +14,8 @@ import site_calc
 import site_figures
 import site_films
 import site_glossary
+import site_links
+import site_progress
 
 CHAPTER_FILE = re.compile(r"^(\d\d)-")
 BACK_LINK = "[Back to the guide](index.md)\n\n"
@@ -89,6 +91,7 @@ def chapter_page(name: str, text: str, total: int, numbers: str = "", hints: dic
         f"# {title}\n\n</div>\n\n{film or site_art.scene(number)}\n\n</div>\n\n"
     )
     extras = "\n\n".join(p for p in (site_figures.facts_html(number), site_calc.chapter_calculator(number), site_figures.chart_html(number)) if p)
-    body = site_glossary.add_hints(body, hints or {})
+    body = site_glossary.add_hints(site_progress.mark_items(site_links.show_section(body)), hints or {})
     intro, marker, rest = body.partition("\n## ")
-    return front + banner + intro.strip() + "\n\n" + extras + "\n" + (f"\n## {rest}" if marker else "") + "\n"
+    sections = f"\n## {rest}" if marker else ""
+    return front + banner + site_progress.page_marker(name) + intro.strip() + "\n\n" + extras + "\n" + sections + site_progress.read_button(name)

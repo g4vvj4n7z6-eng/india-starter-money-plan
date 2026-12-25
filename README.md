@@ -57,6 +57,7 @@ Supporting pages:
 
 ## How to use it
 
+- Ready to act? Most chapters end with "Where to do this": links to the official page for each job, such as opening an account or checking a credit report.
 - Look up any term or short form in the [glossary](GLOSSARY.md).
 - Read chapters 1 to 6 in order and act on them first. They are the base.
 - Chapters 7 to 11 are the long-term part. If you are starting after 35, read chapter 11 early. Answer the [self-interview](SELF-INTERVIEW.md) before deciding amounts.

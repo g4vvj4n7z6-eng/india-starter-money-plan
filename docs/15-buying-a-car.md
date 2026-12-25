@@ -47,7 +47,7 @@ The showroom quotes an ex-showroom price. What you pay is the on-road price.
 
 ## The car loan
 
-- **Rates.** One large public bank listed new car loans at 8.55 to 9.50% in October 2026, electric car loans from 8.45%, and used car loans at 10.60 to 15.75%. These were still its rates on 11 December, a week after the repo rate rose to 6% on 4 December 2026.
+- **Rates.** One large public bank lists new car loans at 8.65 to 9.60%, electric car loans from 8.55%, and used car loans at 10.70 to 15.85%. These are its rates in late December 2026, after the repo rate rose to 6% on 4 December.
 - **Many car loans are fixed-rate,** including that bank's. The rate at the start stays for the whole loan, so a later change in the repo rate does not move your instalment. It does change what new borrowers are offered.
 - **Term and amount.** Lenders offer terms up to seven or eight years and advertise up to 100% of the on-road price.
 - **Fees.** A processing fee is charged at the start. It ranges from a small flat amount at some banks to about 0.5 to 1% of the loan at others.
@@ -92,7 +92,7 @@ That is about ₹16,100 a month, or ₹19 for every kilometre driven. Insurance 
 ## New or used
 
 - **A used car has already taken the steepest fall.** The first year alone takes about a fifth of a new car's value.
-- **Used car loans cost more.** The same bank that listed new car loans at 8.55 to 9.50% listed used car loans at 10.60 to 15.75%. Terms are shorter, and many banks will not finance a car more than five years old.
+- **Used car loans cost more.** The same bank that lists new car loans at 8.65 to 9.60% lists used car loans at 10.70 to 15.85%. Terms are shorter, and many banks will not finance a car more than five years old.
 - **Check the car's record** on the government's Vahan portal: the registered owner, any loan still recorded against it, and unpaid traffic fines, which can block the transfer.
 - **If the seller had a loan,** ask for the lender's no-objection letter and Form 35.
 - **The transfer has deadlines:**
@@ -125,3 +125,52 @@ That is about ₹16,100 a month, or ₹19 for every kilometre driven. Insurance 
 
 - It is not an investment. Every year it is worth less than the year before.
 - The instalment is not the cost. It is one part of it, and usually not the largest.
+
+## Where to do this
+
+**Check a used car before you pay**
+
+You need the registration number. Log in with your own mobile. Match the owner's name and look for a loan on the record.
+
+- [Transport Ministry: vehicle details](https://services.parivahan.gov.in/ntr/#/knowurdetails/login): Look up a vehicle's record. Logs in with a mobile code.
+- [Transport Ministry: unpaid traffic fines](https://echallan.parivahan.gov.in/index/accused-challan): See and pay fines on a vehicle. Delhi has its own link on the page.
+
+**Transfer ownership, or remove a loan from the RC**
+
+Keep the RC, insurance and the lender's no-objection letter ready. Some states still need an RTO visit.
+
+- [VAHAN: vehicle services](https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml): Enter the vehicle number or choose your state.
+
+**Get or renew a driving licence**
+
+Choose your state first. Services differ a little by state.
+
+- [Sarathi: driving licence services](https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do): Learner's licence, new licence, renewal and test booking.
+
+**Compare and start a car loan**
+
+Compare the total cost, not just the monthly amount. Listed: the largest public bank, a second public bank and the two largest private banks.
+
+- [SBI: car loan](https://sbi.bank.in/web/personal-banking/loans/auto-loans/sbi-new-car-loan-scheme): Fixed rate. Up to 7 years. No charge for closing after 2 years.
+- [Bank of Baroda: car loan](https://bankofbaroda.bank.in/loans/vehicle-loan/baroda-car-loan): Up to 90% of the cost.
+- [HDFC Bank: car loan](https://www.hdfc.bank.in/car-loan): Up to 100% of the on-road price on some models.
+- [ICICI Bank: car loan](https://www.icici.bank.in/personal-banking/loans/car-loan): Up to 100% of the on-road price.
+
+**Get a FASTag or the yearly toll pass**
+
+Keep the RC and your identity proof ready. One tag for one vehicle.
+
+- [National highways: FASTag guide and bank helplines](https://ihmcl.co.in/fastag-user/): Tells you where to buy, the papers needed and each bank's help number.
+- [Rajmargyatra: FASTag yearly pass](https://rajmargyatra.nhai.gov.in/annual-pass): ₹3,075 for 200 toll crossings or 1 year, whichever ends first. National highways only.
+
+**Check a new car's crash safety rating**
+
+Free. Look up the exact model and year.
+
+- [Bharat NCAP: safety ratings](https://www.bncap.in/vehicle-safety-ratings/): Official star ratings for adults and children.
+
+**Scrap an old car legally**
+
+Use a registered scrapping centre so your car is taken off the records.
+
+- [Transport Ministry: scrap your vehicle](https://vscrap.parivahan.gov.in/vehiclescrap/vahan/welcome.xhtml): Vehicle owners log in and apply. Also lists registered centres.

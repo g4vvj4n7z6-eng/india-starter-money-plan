@@ -51,7 +51,7 @@ What a lender will give and what is comfortable to repay are different numbers. 
 ## How a home loan works
 
 - **Floating rate.** Most home loans float. Banks link them to an outside benchmark, usually the Reserve Bank's repo rate, plus a spread. When the repo rate moves, your rate follows at the next reset, which comes at least once in three months.
-- **The repo rate rose by half a point to 6% on 4 December 2026.** Repo-linked loans rise by the same amount at their next reset. By 11 December one large private bank had already priced its home loans at the repo rate plus 2.6% and up, which is 8.6% and up; the largest public bank had not yet changed its rates.
+- **The repo rate rose by half a point to 6% on 4 December 2026.** Repo-linked loans rise by the same amount at their next reset. By late December the largest public bank listed home loans at 8% to 9.3%, and one large private bank at the repo rate plus 2.6% and up, which is 8.6% and up.
 - **When the rate rises,** the lender has to tell you and offer a choice: a higher instalment, a longer term or a mix. Lenders can also offer a switch to a fixed rate, for a fee.
 - **Fixed rate.** The rate is set for a period or for the full term, and is usually higher than the floating rate on offer the same day. Fixed-rate loans can carry a prepayment charge.
 - **The spread matters more than today's rate.** Two loans at the same rate today can differ for 20 years if one has a larger spread over the benchmark.
@@ -156,3 +156,51 @@ The real estate law, RERA, protects buyers of homes still being built:
 - It is not quick to sell. Money in a home cannot be reached in an emergency.
 - It is one asset in one place, which is the opposite of spreading risk.
 - A home you live in pays no income. Its return is the rent you no longer pay.
+
+## Where to do this
+
+**Compare and start a home loan**
+
+Keep salary slips or tax returns, bank statements and your credit score ready. Ask each lender for the key facts statement. Listed: the three banks RBI names as too important to fail, plus a second public bank.
+
+- [SBI: home loan rates](https://sbi.bank.in/web/interest-rates/interest-rates/loan-schemes-interest-rates/home-loans-interest-rates-current): The current range, set by your credit score. All its home loans follow the repo rate.
+- [SBI: home loan apply page](https://sbi.bank.in/web/yono/home-loan): Start an SBI home loan here.
+- [Bank of Baroda: home loan](https://bankofbaroda.bank.in/loans/home-loan): Follows the repo rate. Ask for the spread and every fee in writing.
+- [HDFC Bank: home loan](https://homeloans.hdfc.bank.in/housing-loans/home-loans): Follows the repo rate. Ask for the spread and every fee in writing.
+- [ICICI Bank: home loan](https://www.icici.bank.in/personal-banking/loans/home-loan): Fee up to 2% of the loan plus tax. Up to 30 years.
+
+**Check a project on your state's RERA site**
+
+Take the registration number from the brochure. Check the finish date, approvals and complaints before paying. Listed: large states with a public search that opened.
+
+- [Maharashtra: MahaRERA project search](https://maharera.maharashtra.gov.in/projects-search-result): Search by project, builder or number.
+- [Karnataka: RERA projects](https://rera.karnataka.gov.in/viewAllProjects?language=en): Search registered projects.
+- [Uttar Pradesh: UP RERA projects](https://www.up-rera.in/View_projects.aspx): Search by district, builder, name or number. Covers Noida, Greater Noida and Ghaziabad.
+- [Tamil Nadu: registered buildings](https://www.rera.tn.gov.in/building/list-project): Lists of registered building projects by year.
+- [Telangana: project search](https://rerait.telangana.gov.in/SearchList/Search): Choose Registered Projects, then type the code shown.
+- [Gujarat: registered projects](https://gujrera.gujarat.gov.in/#/home-p/registered-project-listing): Search without logging in.
+- [Haryana: registered projects](https://haryanarera.gov.in/admincontrol/registered_projects/1): List for the Panchkula authority. For Gurugram, choose HRERA Gurugram on the same site.
+
+**Search past sales and loans on a property**
+
+Have the flat, plot or survey number and the village or office name. This does not replace a lawyer's title check.
+
+- [Maharashtra: free Index II search](https://freesearchigrservice.maharashtra.gov.in/): Free. Search by property or document number.
+- [Karnataka: Kaveri encumbrance search](https://kaveri.karnataka.gov.in/landing-page): Register or log in, then apply for the encumbrance certificate (EC).
+- [Tamil Nadu: TNREGINET](https://tnreginet.gov.in/portal/): Free view of the encumbrance certificate. Click English at the top; close the pop-up.
+- [Telangana: encumbrance search](https://registration.telangana.gov.in/ec.htm): Covers sales after 1 January 1983. Pick the district and office.
+- [Gujarat: Garvi](https://garvi.gujarat.gov.in/): Links for property search and Index 2 copies.
+- [Delhi: registered deed search](https://ngdrs.delhi.gov.in/NGDRS_DL/): Two searches: one for deeds before January 2024, one for after.
+
+**Find the government value of a home, for stamp duty**
+
+Stamp duty is charged on the higher of your price and this value.
+
+- [Maharashtra: property valuation](https://efilingigr.maharashtra.gov.in/evaluation/): Pick the district, taluka and village. Logs in with a mobile code.
+- [Karnataka: Kaveri guideline value](https://kaveri.karnataka.gov.in/landing-page): Use the Guideline Value button at the top.
+
+**Check if you can get the government home subsidy**
+
+For homes in towns and cities. Read the income limits first. You need Aadhaar.
+
+- [PMAY-U 2.0: check and apply](https://pmaymis.gov.in/PMAYMIS2_2024/PMAY_SURVEY/EligiblityCheck.aspx): Official form. Starts with instructions and an eligibility check.

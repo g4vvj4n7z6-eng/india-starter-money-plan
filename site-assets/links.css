@@ -1,0 +1,19 @@
+/* "Where to do this": one card per job, with the site's real address under each link. */
+.md-typeset .sm-do__promise { color: var(--md-default-fg-color--light); font-size: 0.8rem; }
+.md-typeset .sm-do { margin: 0 0 1.1rem; padding: 1.2rem 1.3rem 0.5rem; border-radius: 20px; border: 1px solid var(--sm-border); background: var(--sm-surface); scroll-margin-top: 3.6rem; }
+.md-typeset .sm-do__job { margin: 0; font-size: 1rem; font-weight: 800; line-height: 1.3; }
+.md-typeset .sm-do__note { margin: 0.25rem 0 0; font-size: 0.8rem; color: var(--md-default-fg-color--light); }
+.md-typeset .sm-do ul { margin: 0.7rem 0 0; padding: 0; list-style: none; }
+.md-typeset .sm-do ul li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 0.2rem 1.2rem; margin: 0 !important; padding: 0.7rem 0; border-top: 1px solid var(--sm-border); }
+.md-typeset .sm-do a { display: block; text-decoration: none; }
+.sm-do__name { display: block; font-weight: 700; line-height: 1.35; }
+.sm-do__name::after { content: " ↗"; content: " ↗" / " (opens a new tab)"; }
+.sm-do__site { display: block; margin-top: 0.1rem; font-size: 0.7rem; color: var(--md-default-fg-color--light); overflow-wrap: anywhere; }
+.sm-do__facts { font-size: 0.8rem; line-height: 1.5; }
+.md-typeset .sm-do a:focus-visible { outline: 2px solid var(--sm-marigold); outline-offset: 3px; border-radius: 6px; }
+@media (hover: hover) and (pointer: fine) { .md-typeset .sm-do a:hover .sm-do__name { text-decoration: underline; } }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .sm-do { padding: 1rem 1rem 0.4rem; }
+  .md-typeset .sm-do ul li { grid-template-columns: 1fr; }
+}
+@media print { .sm-do { break-inside: avoid; } }

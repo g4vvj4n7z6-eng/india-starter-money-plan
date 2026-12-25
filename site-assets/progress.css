@@ -1,0 +1,82 @@
+/* Tickable checklists, "mark as read" and the My progress page. */
+.sm-meter { height: 0.45rem; border-radius: 999px; background: var(--sm-soft); overflow: hidden; }
+.sm-meter span { display: block; height: 100%; border-radius: inherit; background: var(--chart-main); transition: width 240ms var(--sm-ease-out); }
+
+.md-typeset .sm-strip { display: flex; align-items: center; gap: 1rem; margin: -0.6rem 0 1.6rem; padding: 0.75rem 1.2rem; border-radius: 16px; border: 1px solid var(--sm-border); background: var(--sm-surface); font-size: 0.8rem; }
+.md-typeset .sm-strip p { margin: 0; }
+.md-typeset .sm-strip a { font-weight: 700; }
+.sm-strip .sm-meter { flex: 0 0 8rem; }
+.sm-chip { margin-left: 0.5rem; padding: 0.1rem 0.5rem; border-radius: 999px; background: var(--sm-soft); color: var(--md-primary-fg-color); font-weight: 800; letter-spacing: 0; text-transform: none; }
+
+.md-typeset .sm-read { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin: 2rem 0 0.5rem; }
+.md-typeset .sm-read p { margin: 0; font-size: 0.8rem; color: var(--md-default-fg-color--light); }
+.md-typeset .sm-read .sm-button, .md-typeset .sm-account .sm-button { cursor: pointer; }
+.md-typeset .sm-jump-list { display: inline-block; margin: 0 0.5rem 1.2rem 0; padding: 0.5rem 1rem; border-radius: 999px; background: var(--sm-soft); color: var(--md-primary-fg-color); font-size: 0.78rem; font-weight: 700; text-decoration: none; }
+
+.md-typeset .sm-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.9rem; margin: 0.6rem 0 1.2rem; padding: 0.8rem 1rem; border-radius: 16px; background: var(--sm-surface); border: 1px solid var(--sm-border); }
+.md-typeset .sm-tools p { margin: 0; }
+.md-typeset .sm-tools__count { font-size: 0.8rem; font-weight: 750; }
+.sm-tools > div { flex: 1 1 8rem; }
+.md-typeset .sm-tools__button { padding: 0.4rem 0.85rem; border-radius: 999px; background: var(--sm-soft); color: var(--md-primary-fg-color); font-size: 0.74rem; font-weight: 700; cursor: pointer; }
+.md-typeset .sm-tools .sm-tools__note { flex-basis: 100%; font-size: 0.72rem; color: var(--md-default-fg-color--light); }
+
+.md-typeset .sm-tick-row { min-height: 1.8rem; }
+.sm-tick-row .sm-tick { cursor: pointer; }
+.md-typeset .sm-tick-row .task-list-control { cursor: pointer; }
+/* An empty box until it is ticked. */
+.md-typeset .sm-tick-row .task-list-indicator::before { box-sizing: border-box; border: 2px solid var(--md-default-fg-color--lighter); border-radius: 6px; background: var(--sm-surface); -webkit-mask-image: none; mask-image: none; cursor: pointer; transition: background-color 140ms ease, border-color 140ms ease; }
+.md-typeset .sm-tick-row [type="checkbox"]:checked + .task-list-indicator::before { -webkit-mask-image: none; mask-image: none; border-color: var(--chart-main); background: var(--chart-main) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' d='M5 13l4.5 4.5L19 7'/%3E%3C/svg%3E") center / 85% no-repeat; }
+.md-typeset .sm-tick-row [type="checkbox"]:focus-visible + .task-list-indicator::before { outline: 2px solid var(--sm-marigold); outline-offset: 3px; border-radius: 4px; }
+.sm-tick-row.is-ticked .sm-tick { color: var(--md-default-fg-color--light); }
+
+.md-typeset .sm-mine__top { margin: 1.2rem 0; padding: 1.5rem 1.6rem; border-radius: 24px; background: var(--sm-surface); box-shadow: var(--sm-shadow); }
+.md-typeset .sm-mine__big { margin: 0; font-family: var(--sm-display-font); font-size: 2.2rem; font-weight: 800; line-height: 1.1; color: var(--md-primary-fg-color); }
+.md-typeset .sm-mine__label { margin: 0.2rem 0 0.9rem; color: var(--md-default-fg-color--light); }
+.md-typeset .sm-mine__top .sm-button { margin-top: 1.1rem; }
+.md-typeset ol.sm-mine__list:not([hidden]) { display: block; margin: 1.6rem 0 1rem; padding: 0; list-style: none; border-top: 1px solid var(--sm-border); }
+.md-typeset .sm-mine__list li.sm-mine__row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 1rem; margin: 0; padding: 0.55rem 0; border-bottom: 1px solid var(--sm-border); }
+.md-typeset .sm-mine__name { flex: 1 1 12rem; font-weight: 650; }
+.sm-mine__ticks { font-size: 0.74rem; color: var(--md-default-fg-color--light); }
+.md-typeset .sm-mine__read { min-width: 7.2rem; padding: 0.4rem 0.8rem; border-radius: 999px; border: 1px solid var(--sm-border); background: var(--sm-surface); font-size: 0.74rem; font-weight: 700; cursor: pointer; }
+.md-typeset .sm-mine__read[aria-pressed="true"] { border-color: transparent; background: var(--sm-soft); color: var(--md-primary-fg-color); }
+
+.md-typeset .sm-account { margin: 1.2rem 0; padding: 1.5rem 1.6rem 1.2rem; border-radius: 24px; background: var(--tint-1); scroll-margin-top: 3.4rem; }
+.md-typeset :is(.sm-account, .sm-kept) h2 { margin: 0 0 0.5rem; padding: 0; font-size: 1.25rem; outline: 0; }
+.md-typeset :is(.sm-account, .sm-kept) h2::before { display: none; }
+.md-typeset .sm-account p { margin: 0 0 0.9rem; }
+.md-typeset .sm-account p.sm-account__small { font-size: 0.76rem; margin-bottom: 0.3rem; }
+.md-typeset .sm-account__message { font-weight: 700; font-size: 0.8rem; }
+.md-typeset .sm-account__message:empty { margin: 0; }
+.md-typeset .sm-account__message.is-bad { color: var(--sm-bad); }
+.sm-account__row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 0.9rem; }
+.md-typeset .sm-button:disabled { opacity: 0.6; cursor: default; }
+.md-typeset .sm-button--danger { color: var(--sm-bad); }
+.md-typeset .sm-account__form input.sm-account__digits { max-width: 12rem; font-size: 1.3rem; font-weight: 700; letter-spacing: 0.2em; }
+.sm-account__form label { display: block; margin-bottom: 0.3rem; font-size: 0.8rem; font-weight: 700; }
+.md-typeset .sm-account__form input { width: 100%; max-width: 22rem; margin-bottom: 0.9rem; padding: 0.65rem 0.9rem; border-radius: 12px; border: 1px solid var(--sm-border); background: var(--sm-surface); color: var(--md-default-fg-color); font-family: var(--md-code-font-family); font-size: 16px; }
+.md-typeset .sm-kept { margin: 2.2rem 0 0; }
+.md-typeset .sm-kept dl { margin: 0; }
+.md-typeset .sm-kept dt { margin-top: 0.8rem; font-weight: 750; }
+.md-typeset .sm-kept dd { margin: 0.1rem 0 0; color: var(--md-default-fg-color--light); }
+[data-md-color-scheme="default"] { --sm-bad: #b3261e; }
+[data-md-color-scheme="slate"] { --sm-bad: #ff9d8f; }
+
+.md-typeset :is(.sm-mine, .sm-account, .sm-tools, .sm-read) :is(a, button, input):focus-visible { outline: 2px solid var(--sm-marigold); outline-offset: 2px; }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .sm-strip { flex-direction: column; align-items: stretch; gap: 0.5rem; }
+  .sm-strip .sm-meter { flex: none; }
+  .md-typeset :is(.sm-account, .sm-mine__top) { padding: 1.2rem 1.1rem; }
+  .md-typeset .sm-mine__list li.sm-mine__row { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+  .md-typeset .sm-mine__name { grid-area: 1 / 1; }
+  .sm-mine__ticks { grid-area: 2 / 1; }
+  .sm-mine__ticks:empty { display: none; }
+  .md-typeset .sm-mine__read { grid-column: 2; grid-row: 1 / span 2; }
+}
+@media (prefers-reduced-motion: reduce) { .sm-meter span { transition: none; } }
+@media print {
+  .sm-tick-row { break-inside: avoid; }
+  .sm-fold__panel p:has(+ .task-list) { break-after: avoid; }
+  .sm-tick-row .task-list-indicator::before { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .sm-tools__button, .sm-tools__note, .sm-read, .sm-jump-list, .sm-strip, .sm-mine-link { display: none !important; }
+  .sm-print-list .sm-keep-path > :not(.sm-keep):not(.sm-keep-path) { display: none !important; }
+}

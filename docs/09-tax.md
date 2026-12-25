@@ -49,3 +49,40 @@ A 4% cess is added to every tax figure.
 - **Keep the paperwork:** metal invoices, the broker's and fund house's capital gains statements, premium receipts and the PPF passbook.
 
 Anything outside this, such as property, foreign income or a business, is a question for a chartered accountant.
+
+## Where to do this
+
+**Compare the two tax regimes**
+
+Have your yearly salary, other income and deductions ready. No login is needed.
+
+- [Income tax calculator](https://eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calculator): Shows tax under both regimes. Choose the 2025 Act for tax year 2026-27.
+
+**File your return and check it**
+
+Log in with your PAN. Check the Annual Information Statement first, then file, then verify. An unverified return does not count.
+
+- [Log in to file](https://eportal.incometax.gov.in/iec/foservices/#/login): File the return, see the Annual Information Statement and track your refund, all after login.
+- [Which form to use: salaried](https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1): Forms, slabs and deductions for returns filed in 2026.
+- [Which form to use: aged 60 or more](https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-2): The same, for senior citizens.
+- [What the Annual Information Statement shows](https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/ais%20-%20annual%20information%20statement-faqs): Common questions, answered by the department.
+- [Verify your return](https://eportal.incometax.gov.in/iec/foservices/#/pre-login/eVerifyReturn-bl): Use this once the return is filed.
+
+**See your tax deducted (Form 168, earlier 26AS)**
+
+Log in, then open e-File, Income Tax Returns, and 'View ATS (TDS/TCS) From TY 2026-27'.
+
+- [Steps to view Form 168](https://www.incometaxindia.gov.in/tax-services/process-annual-tax-statement-e-filing-form-26as-form-168): Form 168 is for tax year 2026-27 onwards; Form 26AS is for earlier years.
+
+**Pay advance tax or tax due**
+
+You need your PAN and mobile. Choose the 2025 Act for tax year 2026-27, including advance tax. Choose the 1961 Act for AY 2026-27 or earlier.
+
+- [e-Pay Tax](https://eportal.incometax.gov.in/iec/foservices/#/e-pay-tax-prelogin/user-details): Pay without logging in.
+
+**Stop tax being cut from deposit interest**
+
+Only if your tax for the year will be nil. You give Form 121 to your bank or whoever pays you. It replaced Forms 15G and 15H.
+
+- [Form 121: the department's guide](https://www.incometaxindia.gov.in/documents/d/guest/fn-121): One form for all ages. A PDF of 4 pages.
+- [Form 121: common questions](https://www.incometaxindia.gov.in/documents/d/guest/form-121-faqs): A PDF of 6 pages.

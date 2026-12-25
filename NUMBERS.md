@@ -181,7 +181,7 @@ Individual plans for a 25-year-old with ₹10 lakh of cover, as published in 202
 - Plans with more features cost more, which is why the plan figures run above the general range.
 - No GST applies to individual policies.
 - Unlike a term premium, this figure rises as you move up age bands.
-- Published claim settlement figures for the same insurer differ widely between sites. Use the IRDAI annual report or the insurer's own public disclosures.
+- Published claim settlement figures for the same insurer differ widely between sites. Use IRDAI's Handbook on Indian Insurance Statistics or the insurer's own public disclosures.
 
 ## ULIP against an index fund
 
@@ -400,7 +400,7 @@ Cash needed on the first day for a home at ₹30,000 a month:
 
 - With a two-month deposit the total is ₹1,20,000. With six months it is ₹2,40,000.
 - At 30% of income, ₹30,000 of rent goes with ₹30,000 ÷ 0.30 = ₹1,00,000 a month.
-- A ₹2,00,000 deposit at 6.25% a year would earn ₹12,500 before tax.
+- A ₹2,00,000 deposit at 6.5% a year would earn ₹13,000 before tax.
 - Maharashtra stamp duty on an 11-month leave and licence at ₹30,000 a month with a ₹90,000 refundable deposit: ₹3,30,000 of rent plus ₹8,250 (10% a year on the deposit for 11 months) is ₹3,38,250, and 0.25% of that is about ₹846.
 - Tax to deduct on rent of ₹60,000 a month for 12 months: 2% of ₹7,20,000 = ₹14,400.
 

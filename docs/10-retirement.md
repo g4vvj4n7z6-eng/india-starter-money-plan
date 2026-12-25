@@ -59,3 +59,43 @@ On those assumptions, ₹30,000 a month today needs roughly ₹6.5 to ₹8.6 cro
 ## If you are self-employed
 
 Nothing is deducted for you. PPF, NPS and your own long-term investing take the place of the provident fund, funded as a fixed share of every payment you receive. See [Salaried or self-employed](02-salaried-or-self-employed.md).
+
+## Where to do this
+
+**Open an NPS account online**
+
+Three record-keeping agencies run NPS accounts. You pick one; the pension funds are the same kind of choice in each. Keep PAN, Aadhaar, a bank account and a photo ready.
+
+- [Protean](https://enps.nps-proteantech.in/eNPS/NationalPensionSystem.html): Opening ₹18 with an e-card or ₹40 with a plastic card, plus tax.
+- [KFintech](https://nps.kfintech.in/registration/subscriberregistration/): Registration is online, using your PAN.
+- [CAMS](https://www.camsnps.in/): Opening ₹18 with an e-card or ₹40 with a plastic card, plus GST. Yearly ₹100 on up to ₹2 lakh, more on bigger balances.
+- [NPS Trust: all three on one page](https://npstrust.org.in/open-an-nps-account): The official page that links to each agency.
+
+**Open NPS at a bank or other branch instead**
+
+Useful if you want help in person. These offices are called Points of Presence (PoP). They charge ₹200 to sign you up, or ₹100 if fully online, plus 0.20% of the fund each year.
+
+- [Find a branch near you](https://www.npscra.proteantech.in/pop-sp.php): Search by place.
+- [NPS Trust: list of PoPs](https://npstrust.org.in/list-of-pop-registered-under-nps): The full official list, dated 15 April 2026.
+- [Full list of NPS charges](https://www.npscra.proteantech.in/nps-charges/index.php): What each party takes.
+
+**Pay into NPS, or compare the pension funds**
+
+You need your PRAN, the account number on your NPS card.
+
+- [Pay in](https://npstrust.org.in/contribute-to-pran): Choose your record-keeping agency, then pay.
+- [Compare pension fund returns](https://www.pfrda.org.in/pride-calculator): From the pension regulator, PFRDA. Past returns do not promise future ones.
+
+**Work out what you may need**
+
+Try a few rates and ages. The answers are estimates.
+
+- [SEBI: retirement calculator](https://investor.sebi.gov.in/calc/retirement.html): From the market regulator. No login.
+- [NPS Trust: pension calculator](https://npstrust.org.in/nps-calculator): Estimates the lump sum and pension from NPS.
+
+**Compare annuity (pension) quotes at retirement**
+
+You need your date of birth and the amount you will use. An annuity usually cannot be undone, so compare first.
+
+- [Annuity quotes](https://cra.nps-proteantech.in/CRAOnline/aspQuote.html): Choose several insurers in one form.
+- [NPS: rules for taking money out](https://npstrust.org.in/normal-exit): The limits by fund size and by how you joined.

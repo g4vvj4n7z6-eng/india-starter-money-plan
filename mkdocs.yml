@@ -44,6 +44,8 @@ extra_css:
   - assets/extra.css
   - assets/visuals.css
   - assets/calc.css
+  - assets/progress.css
+  - assets/links.css
 
 extra_javascript:
   - assets/folds.js
@@ -53,6 +55,9 @@ extra_javascript:
   - assets/calc.js
   - assets/start-rules.js
   - assets/start-quiz.js
+  - assets/progress-rules.js
+  - assets/progress.js
+  - assets/my-progress.js
 
 markdown_extensions:
   - tables
@@ -92,6 +97,8 @@ nav:
     - 23-money-traps.md
     - 24-yearly-routine.md
   - Supporting pages:
+    - links.md
+    - progress.md
     - calculators.md
     - GLOSSARY.md
     - NUMBERS.md

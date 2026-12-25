@@ -121,3 +121,64 @@ Under the Code on Wages and its central rules, the employer gives a wage slip, o
 - **Collect the papers:** the relieving letter, the experience letter, the last payslips and Form 130.
 - **Gratuity** applies in workplaces with 10 or more employees and is paid after five years with the employer, or earlier on death or disablement. It is 15 days' wages for each completed year, counting a part-year of more than six months as a year, with the last monthly wage divided by 26 to get a day's wage. It is capped at ₹20 lakh.
 - **Health cover:** check for a gap between the old group policy ending and the new one starting. See [Life events](19-life-events.md#changing-jobs).
+
+## A short checklist
+
+**Before you accept**
+
+- [ ] Full salary breakdown received in writing
+- [ ] Fixed monthly pay after deductions worked out
+- [ ] Bond, notice period and joining bonus terms read
+- [ ] Offer checked against the company's own site and email address
+
+**In the first month**
+
+- [ ] Offer letter and appointment letter saved
+- [ ] Bank account and PAN given to the employer
+- [ ] UAN activated, with a nominee
+- [ ] Tax regime chosen
+- [ ] Group health cover noted: the amount, who is covered and when it ends
+- [ ] Savings moved out on payday
+
+**When you leave**
+
+- [ ] Relieving letter, experience letter, payslips and Form 130 collected
+- [ ] Unpaid wages received
+- [ ] Provident fund transferred
+- [ ] No gap in health cover
+
+## Where to do this
+
+**Check an employer before you accept**
+
+Search the company name. Provident fund cover generally starts at 20 employees, so a small firm may not be listed. Being listed does not prove the offer is real.
+
+- [EPFO: establishment search](https://unifiedportal-emp.epfindia.gov.in/publicPortal/no-auth/misReport/home/loadEstSearchHome): Shows whether an employer is registered with the provident fund. No login; there is a picture code to type.
+- [eMigrate: check a recruiter for a job abroad](https://emigrate.gov.in/#/emigrate): The government's site for registered overseas recruiting agents.
+- [Report a fake job offer](https://cybercrime.gov.in/): National Cyber Crime Reporting Portal. Lost money? Call 1930 at once.
+
+**Activate your UAN and add a nominee**
+
+You need your Aadhaar and the mobile number linked to it. Activate in the UMANG app, then log in to add a nominee.
+
+- [UMANG: provident fund services](https://web.umang.gov.in/landing/department/epfo.html): Apply for a UAN, link Aadhaar, see your balance, raise a claim. UAN activation is done in the UMANG phone app.
+- [EPFO member portal](https://unifiedportal-mem.epfindia.gov.in/memberinterface/): Log in with your UAN to add a nominee (e-nomination), complete KYC or ask for a transfer.
+
+**Check your provident fund passbook**
+
+Log in with your UAN and password. Look for both shares, yours and the employer's.
+
+- [EPFO passbook](https://passbook.epfindia.gov.in/MemberPassBook/login): Shows every deposit into your account.
+
+**Transfer an old provident fund, or complain**
+
+Log in to the member portal for the transfer. If money is missing or stuck, file a complaint.
+
+- [EPFO member portal: transfer request](https://unifiedportal-mem.epfindia.gov.in/memberinterface/): The transfer request is inside, after login.
+- [EPFiGMS: provident fund complaints](https://epfigms.gov.in/): Register a complaint and track it.
+
+**Claim unpaid wages or gratuity**
+
+Try the employer in writing first. Keep payslips and the appointment letter ready. The site is run by the central labour ministry; a state labour office may handle some employers.
+
+- [SAMADHAN labour portal](https://samadhan.labour.gov.in/): File and track claims on wages, gratuity, delayed pay and other disputes.

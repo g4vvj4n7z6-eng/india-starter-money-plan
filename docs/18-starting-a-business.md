@@ -108,3 +108,79 @@ Your own savings and customers' advances are the cheapest money there is. After 
 - **Set the test in advance:** a date, and the monthly profit it must reach by then.
 - **Close it properly.** File the last returns, cancel GST and file the final GST return within three months, cancel other registrations, pay staff and suppliers, and close the current account. A company or LLP goes on needing filings until it is formally closed.
 - **Closing is not a verdict on you.** Clear what you owe, rebuild the emergency fund, and start again if you want to. See [Starting later](11-starting-later.md#starting-again).
+
+## Where to do this
+
+**Register as a small business (Udyam)**
+
+Have your Aadhaar number ready. There is only one official site, and it is free.
+
+- [Udyam registration](https://udyamregistration.gov.in/UdyamRegistration.aspx): Free and paperless. No agent or private site is authorised to do it. Sites that charge a fee are not the government's.
+
+**Register for GST**
+
+Only needed once you cross the turnover limits in this chapter, or if one of the first-sale rules applies to you.
+
+- [GST new registration](https://reg.gst.gov.in/registration/): Two steps to begin: your details, then a code sent to your phone and email.
+
+**Check a company name, or form a company or LLP**
+
+The ministry's inner pages open only from its own menu, so start at the home page. Look under MCA Services.
+
+- [Ministry of Corporate Affairs](https://www.mca.gov.in/content/mca/global/en/home.html): In the menu: 'Check Company/LLP Name' to test a name, 'SPICe+' to form a company, 'FiLLiP' to form an LLP.
+
+**Get a shop and establishment registration**
+
+Each state has its own site. These are large states. Elsewhere, search for your state's labour department on a .gov.in address.
+
+- [Maharashtra (Aaple Sarkar)](https://aaplesarkar.mahaonline.gov.in/en/): Look for 'Shop and Establishment Registration' under the Labour Department. Renewal is there too.
+- [Karnataka (e-Karmika)](https://www.ekarmika.karnataka.gov.in/ekarmika/Static/Home.aspx): Fee shown: ₹405 with no employees, ₹810 for 1 to 9, ₹5,400 for 10 to 19. Paid online. Needs address proof and the owner's ID.
+- [Gujarat (eNagar)](https://enagar.gujarat.gov.in/DIGIGOV/): For shops inside a municipality. New, change, renew or cancel.
+- [Tamil Nadu (Labour Department)](https://labour.tn.gov.in/services/users/login): Make a login first. The site has a user guide and an application status page.
+
+**Get a food licence (FSSAI)**
+
+For anyone making, storing or selling food, even from home.
+
+- [FoSCoS, the food licence site](https://foscos.fssai.gov.in/apply-for-lic-and-reg): For most food makers: ₹100 a year up to ₹1.5 crore turnover, ₹5,000 up to ₹50 crore, ₹7,500 above that. Pay only on this site.
+
+**Apply for a government-backed business loan**
+
+Applying is free on these sites. Have your Udyam number, bank statements and a short plan ready.
+
+- [JanSamarth](https://www.jansamarth.in/home): Compare and apply under 17 government schemes in one place. It does not ask applicants for any payment.
+- [Mudra](https://www.mudra.org.in/): Mudra does not lend to you itself. Apply at a bank, or online through Udyamimitra. It has no agents.
+- [PMEGP](https://pmegp.msme.gov.in/Home/HomePage): The new address for PMEGP. The old kviconline address no longer opens.
+- [Stand-Up India](https://www.standupmitra.in/): Loans of ₹10 lakh to ₹1 crore for women and for SC or ST founders.
+- [PM Vishwakarma, for craft workers](https://pmvishwakarma.gov.in/Home/HowToRegister): The site says its target of 30 lakh people was reached in September 2025. Ask if new registration is open before you travel.
+- [CGTMSE, the loan guarantee](https://www.cgtmse.in/Home/VS/95): For reading only. You ask your bank for a loan under this guarantee; you do not apply here.
+
+**Get startup recognition**
+
+For companies, LLPs, registered partnerships and co-operatives only.
+
+- [Startup India: recognition](https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html): Free, and no agents are appointed. Under 10 years old and under ₹200 crore turnover. Help: 1800 115 565.
+- [National Single Window: apply](https://www.nsws.gov.in/portal/approval-details/ministry-of-commerce-and-industry/dpiit/registration-as-a-startup): This is where the form is filled in, after you make a login.
+
+**Search for and file a trademark**
+
+Search first. If a similar name is already there, choose another before you print anything.
+
+- [Trademark search](https://tmrsearch.ipindia.gov.in/tmrpublicsearch/): Free. Asks for a code sent to your email or phone.
+- [Trademark filing](https://ipindiaonline.gov.in/trademarkefiling/user/frmLoginNew.aspx): New users sign up first. You need a digital signature or Aadhaar e-sign. Payments are closed from 11 pm to 12:30 am.
+
+**Open a current account**
+
+The four are large banks, listed by name, not ranked. Compare the balance you must keep. Sole owners are usually asked for two proofs of business.
+
+- [Axis Bank](https://www.axis.bank.in/business-banking/current-account): One digital account for sole owners asks for a ₹15,000 monthly average balance.
+- [HDFC Bank](https://www.hdfc.bank.in/current-accounts): The balance is not on this page. Open 'Know More' on each account and look for AMB.
+- [ICICI Bank](https://www.icici.bank.in/business-banking/accounts/current-account): The balance is not on this page. Ask for it in writing.
+- [State Bank of India](https://sbi.bank.in/web/business/sme/current-accounts): Regular account: ₹5,000 monthly average balance. Silver: ₹50,000. Gold: ₹1 lakh.
+
+**Complain about a buyer who has not paid**
+
+You need a Udyam registration. Keep the invoice, proof of delivery and your reminders ready.
+
+- [MSME dispute portal (ODR)](https://odr.msme.gov.in/): This is where new cases go. Help: 1800-123-1901.
+- [MSME Samadhaan (older cases)](https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_Welcome.aspx): The page itself says new applications must be filed on the ODR portal.

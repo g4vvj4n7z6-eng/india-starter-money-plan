@@ -61,3 +61,22 @@ Once everything is set up, the whole system needs a few fixed dates a year. The 
 - [ ] Retirement saving running and rising every year
 - [ ] A will written
 - [ ] Cover reviewed for marriage, children or a home loan
+
+## Where to do this
+
+**Check this year's credit reports**
+
+Each bureau gives one full report free every calendar year. You need PAN and the mobile number your bank has. Skip any paid plan that is offered.
+
+- [CIBIL](https://www.cibil.com/freecibilscore): One free report each calendar year.
+- [Experian](https://consumer.experian.in/ECV-OLN/view/angular/#/): Starts with your mobile number.
+- [Equifax](https://www.equifax.co.in/support/free-credit-report/): Shows the 4 steps, and how to ask by post if online fails.
+- [CRIF High Mark](https://cir.crifhighmark.com/free-credit-report/freeflow): The form shows the FREE plan as selected.
+
+**Get one statement of all your funds and shares**
+
+This is the consolidated account statement (CAS). You need your PAN and the email registered with your funds. It is sent by email.
+
+- [CAMS and KFintech: mutual funds](https://www.camsonline.com/Investors/Statements/Consolidated-Account-Statement): One request covers fund houses served by both registrars.
+- [KFintech: the same statement](https://mfs.kfintech.com/investor/General/ConsolidatedAccountStatement): Use this if the first is busy.
+- [CDSL: shares and funds together](https://www.cdslindia.com/CAS/LoginCAS.aspx): If your demat account is with CDSL.

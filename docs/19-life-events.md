@@ -158,3 +158,53 @@ This section covers the money side only. It is not legal advice, and the rules d
 - Tell your banks, fund houses and broker. Resident accounts have to be converted once you become a non-resident.
 - An existing PPF account can run to maturity but cannot be extended, and a non-resident cannot open a new one.
 - Tax residency decides where your income is taxed. Get advice in the year you move.
+
+## Where to do this
+
+**Move your provident fund and find a new job**
+
+Keep your UAN, the number on your payslip, and the phone linked to Aadhaar.
+
+- [EPF member portal](https://unifiedportal-mem.epfindia.gov.in/memberinterface/): Sign in with your UAN to manage your fund, including a transfer. New UANs are now activated in the UMANG app.
+- [National Career Service](https://ncs.gov.in/): The government's job site. Helpline 1514.
+
+**Check what ESI pays after a job loss or for maternity**
+
+Only if ESI was deducted from your pay.
+
+- [ESIC benefits](https://esic.gov.in/information-benefits): Job-loss allowance needs a year of insured work and 78 days of contributions. You cannot claim maternity pay from both ESIC and the employer.
+
+**Register a marriage**
+
+Usually needed: both people's ID, proof of age and address, photos, and witnesses. These are large states. Elsewhere, look for your state's registration department on a .gov.in address.
+
+- [Maharashtra](https://marriage.igrmaharashtra.gov.in/eMarriage2.0/): Make a login, fill in the form, then visit the office.
+- [Delhi](https://revenue.delhi.gov.in/revenue/registration-marriage): Certificate in 14 days. Apply at the office for the area where either of you lives.
+- [Uttar Pradesh](https://igrsup.gov.in/igrsupMarriageRegistration/mr_homePage): In Hindi. Upload a photo under 40 KB, and proofs as PDFs up to 70 KB.
+- [Karnataka (Kaveri)](https://kaveri.karnataka.gov.in/landing-page): Make a login, then choose Marriage Registration.
+- [Tamil Nadu](https://tnreginet.gov.in/portal/): Opens in Tamil. There is an English button at the top.
+- [Gujarat (eNagar)](https://enagar.gujarat.gov.in/DIGIGOV/): For marriages registered with a municipality.
+
+**Change your name officially**
+
+Ask each office first what it needs. A gazette notice is the formal proof, and it costs money.
+
+- [Central gazette: name change rules](https://deptpub.gov.in/document-category/con-guidelines/): Separate guidelines for adults, for children and for going back to a maiden name.
+- [Maharashtra gazette](https://dgps.maharashtra.gov.in/1035/Home): In Marathi. Its name-change link opens Aaple Sarkar, where you apply.
+- [Check a published notice](https://egazette.gov.in): The official site for reading the central gazette.
+
+**Get free legal help, or help with violence at home**
+
+In danger now, call 112. The other numbers here are free to call.
+
+- [Legal aid (NALSA)](https://nalsa.gov.in/legal-aid/#Apply): Call 15100, or go to your district legal services authority.
+- [Women's helpline and One Stop Centres](https://missionshakti.wcd.gov.in/): Call 181, day or night. 'Find Nearest Institute' shows the centre near you.
+- [Book a One Stop Centre visit](https://missionshakti.wcd.gov.in/appointmentBooking): Booking is for working hours, but the centres are open all day and night. You can go without booking.
+
+**Change your bank account when you move abroad**
+
+A resident account becomes an NRO account. Have your passport, visa and foreign address ready. These are three large banks, listed by name.
+
+- [HDFC Bank forms](https://www.hdfc.bank.in/nri-banking/forms-centre): Look for the Resident to NRO conversion form.
+- [ICICI Bank](https://www.icici.bank.in/nri-banking/accounts/new-nri-resident-account-conversion-faqs): Can be asked for in net banking. Your account number stays the same.
+- [State Bank of India form](https://sbi.bank.in/documents/21077/23246/RI_to_NRO_SB_Form.pdf): A 9-page form. Attach attested copies of your ID papers.

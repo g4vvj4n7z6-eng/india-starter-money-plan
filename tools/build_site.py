@@ -23,6 +23,8 @@ import site_chapter  # noqa: E402
 import site_films  # noqa: E402
 import site_glossary  # noqa: E402
 import site_home  # noqa: E402
+import site_links  # noqa: E402
+import site_progress  # noqa: E402
 import site_share  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -84,6 +86,16 @@ def missing_from_nav(names: list[str]) -> list[str]:
     return [n for n in names if n not in config]
 
 
+def progress_pages() -> list[tuple[str, str, int, str]]:
+    """Every page a reader can mark or tick: (file name, title, chapter number or 0, text)."""
+    files = sorted((ROOT / "docs").glob("[0-9][0-9]-*.md")) + [ROOT / site_progress.SELF_INTERVIEW]
+    pages = []
+    for file in files:
+        text = file.read_text(encoding="utf-8")
+        pages.append((file.name, site_share.page_title(text), int(file.name[:2]) if file.name[:2].isdigit() else 0, text))
+    return pages
+
+
 def main() -> int:
     chapters = sorted((ROOT / "docs").glob("[0-9][0-9]-*.md"))
     if not chapters:
@@ -105,22 +117,26 @@ def main() -> int:
             text = site_home.build_home(text, material_icons())
         text = site_only_edits(name, rewrite_links(text))
         text = site_chapter.chapter_page(name, text, len(chapters), numbers, hints)
+        if name == site_progress.SELF_INTERVIEW:
+            text = site_progress.page_marker(name) + site_progress.mark_items(text)
         if name == "GLOSSARY.md":
             text = site_chapter.glossary_page(text)
         if name == "NUMBERS.md":
             text = text.replace("\n\n", '\n\n<span data-foldable></span>\n\n', 1)
         (OUT / name).write_text(site_share.with_meta(name, text), encoding="utf-8", newline="\n")
     (OUT / site_calc.PAGE).write_text(site_share.with_meta(site_calc.PAGE, site_calc.calculators_page()), encoding="utf-8", newline="\n")
+    (OUT / site_progress.PAGE).write_text(site_share.with_meta(site_progress.PAGE, site_progress.progress_page(progress_pages(), site_progress.accounts_are_open())), encoding="utf-8", newline="\n")
+    (OUT / site_links.PAGE).write_text(site_share.with_meta(site_links.PAGE, site_links.links_page(progress_pages())), encoding="utf-8", newline="\n")
     if ASSETS.is_dir():
         shutil.copytree(ASSETS, OUT / "assets", ignore=shutil.ignore_patterns("_redirects", "_headers", "made-from.json"))
         for name in ("_redirects", "_headers"):
             shutil.copy(ASSETS / name, OUT / name)
     films = site_films.copy_films(OUT)
-    missing = missing_from_nav([target_name(s.name) for s in sources] + [site_calc.PAGE])
+    missing = missing_from_nav([target_name(s.name) for s in sources] + [site_calc.PAGE, site_progress.PAGE, site_links.PAGE])
     if missing:
         print("Add these pages to the nav in mkdocs.yml: " + ", ".join(missing), file=sys.stderr)
         return 1
-    print(f"Wrote {len(sources) + 1} pages and {films} films to {OUT.name}/")
+    print(f"Wrote {len(sources) + 3} pages and {films} films to {OUT.name}/")
     return 0
 
 
