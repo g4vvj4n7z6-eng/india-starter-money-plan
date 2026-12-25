@@ -99,6 +99,6 @@ def progress_page(pages: list[tuple[str, str, int, str]], has_accounts: bool = F
         f'---\ntitle: "My progress"\nhide:\n  - toc\n---\n\n{banner}\n\n'
         f"The chapters you have read and the checklist items you have ticked. They are saved on this device by themselves.{promise}\n\n"
         f'<div class="sm-mine" data-my-progress{switch}><p>This page needs JavaScript, which is switched off in your browser.</p></div>\n\n'
-        f'<section class="sm-kept" id="what-is-kept"><h2>{title}</h2><dl>{kept}</dl><p><a href="../privacy/">Read the full privacy policy</a></p></section>\n\n'
+        f'<section class="sm-kept" id="what-is-kept"><h2>{title}</h2><dl>{kept}</dl><p><a href="privacy.md">Read the full privacy policy</a></p></section>\n\n'
         f'<script type="application/json" id="sm-progress-data">{progress_data(pages)}</script>\n'
     )

@@ -190,7 +190,7 @@
   refresh();
 
   function headerLink() {
-    var search = document.querySelector('.md-header label[for="__search"]');
+    var search = document.querySelector(".md-header .md-search");
     if (!search) return;
     var link = make("a", "md-header__button md-icon sm-mine-link");
     link.href = new URL("progress/", base).href;

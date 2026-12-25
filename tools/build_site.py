@@ -1,13 +1,16 @@
-"""Assemble the guide's Markdown into one flat folder for MkDocs.
+"""Assemble the guide's Markdown into one flat folder for Zensical, the site builder.
 
 The repository keeps README.md and the supporting pages at the root and the
-chapters in docs/. MkDocs needs them in one folder, so this script copies them
+chapters in docs/. Zensical needs them in one folder, so this script copies them
 into site_src/ and rewrites the internal links to match:
 
 - README.md becomes index.md (the home page);
 - "docs/NN-name.md" links on root pages lose the "docs/" prefix;
 - "../X.md" links in chapters lose the "../" prefix;
 - the LICENSE link points at the licence's own page.
+
+Links in the HTML these tools write are relative to site_src/, like Markdown links
+("NUMBERS.md#tax"). Zensical turns them into the right address for each page.
 
 Run from the repository root:  python tools/build_site.py
 """
@@ -74,12 +77,12 @@ def site_only_edits(name: str, text: str) -> str:
 
 
 def material_icons() -> pathlib.Path:
-    """Folder of Material Design icons that ships with mkdocs-material."""
+    """Folder of Material Design icons that ships with Zensical."""
     try:
-        import material
+        import zensical_ui
     except ImportError:
         return pathlib.Path("missing")
-    return pathlib.Path(material.__file__).parent / "templates" / ".icons" / "material"
+    return pathlib.Path(zensical_ui.__file__).parent / "templates" / ".icons" / "material"
 
 
 def missing_from_nav(names: list[str]) -> list[str]:
@@ -103,8 +106,9 @@ def main() -> int:
     if not chapters:
         print("No chapters found in docs/", file=sys.stderr)
         return 1
-    if OUT.exists():
-        shutil.rmtree(OUT)
+    for old in (OUT, ROOT / "site"):  # the builder does not remove pages that no longer exist
+        if old.exists():
+            shutil.rmtree(old)
     OUT.mkdir()
     sources = [ROOT / p for p in ROOT_PAGES] + chapters
     numbers = (ROOT / "NUMBERS.md").read_text(encoding="utf-8")

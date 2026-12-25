@@ -14,7 +14,7 @@ from dataclasses import dataclass, field
 import site_art
 
 PAGE = "calculators.md"
-WORKINGS = "../NUMBERS/#the-calculators"
+WORKINGS = "NUMBERS.md#the-calculators"
 
 
 @dataclass(frozen=True)
@@ -77,7 +77,7 @@ IN_CHAPTERS: dict[int, Placing] = {
 
 def calculator_html(kind: str, start: dict[str, float] | None = None, chapter_link: bool = False) -> str:
     calc = CALCULATORS[kind]
-    more = f' <a href="../{calc.chapter}/">Read the chapter: {html.escape(calc.chapter_title)}</a>.' if chapter_link else ""
+    more = f' <a href="{calc.chapter}.md">Read the chapter: {html.escape(calc.chapter_title)}</a>.' if chapter_link else ""
     return (
         f'<section class="sm-calc" id="calculator-{kind}" aria-labelledby="calculator-{kind}-title">'
         f'<p class="sm-calc__tag">Calculator</p><h2 class="sm-calc__title" id="calculator-{kind}-title">{html.escape(calc.title)}</h2>'

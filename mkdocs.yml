@@ -1,3 +1,5 @@
+# The site is built with Zensical, which reads this file:
+#   python tools/build_site.py && python -m zensical build --clean --strict
 site_name: Starter Money
 site_description: A plain-English money guide for anyone in India, at any age. Educational only, not advice.
 site_url: !ENV [SITE_URL, ""]
@@ -8,6 +10,7 @@ copyright: Educational only. Not investment, tax, insurance or legal advice. Tex
 
 theme:
   name: material
+  variant: classic
   custom_dir: site-overrides
   language: en
   font: false

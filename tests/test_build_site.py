@@ -89,3 +89,17 @@ def test_glossary_covers_short_forms_used_in_chapters():
     used = {"AIS", "CTC", "EMI", "EPF", "EPFO", "ESI", "FSSAI", "GST", "HRA", "HUID", "IPO", "IRDAI", "KYC", "LLP", "LRS",
             "NPS", "PAN", "PMEGP", "PPF", "RERA", "SEBI", "TCS", "TDS", "UAN", "ULIP", "UPI", "F&O", "EDLI", "RBI", "OTP", "BIS"}
     assert used - set(hints) == set()
+
+
+def test_pages_the_tools_write_link_to_files_so_the_site_builder_can_check_them():
+    import site_calc
+    import site_links
+    import site_privacy
+    import site_profile
+    import site_progress
+
+    pages = build_site.progress_pages()
+    written = [site_calc.calculators_page(), site_links.links_page(pages), site_privacy.privacy_page("A Books", True),
+               site_profile.profile_page(pages), site_progress.progress_page(pages, has_accounts=True).split('<script type="application/json"')[0]]
+    for page in written:
+        assert 'href="../' not in page and 'src="../' not in page

@@ -155,7 +155,7 @@ def quiz_section() -> str:
 
 def film_section() -> str:
     """The overview film, when it has been made."""
-    return site_films.film_html("00-start-here", "Where to start", base="")
+    return site_films.film_html("00-start-here", "Where to start")
 
 
 def build_home(readme: str, icons_dir: pathlib.Path) -> str:

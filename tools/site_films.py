@@ -37,13 +37,13 @@ def length_words(captions: str) -> str:
     return f"{minutes} min {seconds} s" if minutes else f"{seconds} s"
 
 
-def film_html(stem: str, title: str, base: str = "../") -> str:
+def film_html(stem: str, title: str) -> str:
     """The player for one page, or nothing when the film has not been made."""
     if not has_film(stem):
         return ""
     captions = (films_folder() / f"{stem}.vtt").read_text(encoding="utf-8")
     name = html.escape(title, quote=True)
-    root = f"{base}films/{stem}"
+    root = f"films/{stem}"
     return (
         '<figure class="sm-film">'
         f'<video controls playsinline preload="none" poster="{root}.webp" width="1920" height="1080" aria-label="Film: {name}">'

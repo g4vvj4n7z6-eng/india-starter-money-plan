@@ -105,7 +105,7 @@ def links_page(chapters: list[tuple[str, str, int, str]]) -> str:
         total += len(jobs)
         jumps.append(f'<li><a href="#from-{stem}">{html.escape(title)}</a></li>')
         cards = "\n\n".join(job_html(job) for job in jobs)
-        blocks.append(f'<h2 id="from-{stem}">{html.escape(title)}</h2>\n\n{cards}\n\n<p class="sm-do__more"><a href="../{stem}/">Read the chapter: {html.escape(title)}</a></p>')
+        blocks.append(f'<h2 id="from-{stem}">{html.escape(title)}</h2>\n\n{cards}\n\n<p class="sm-do__more"><a href="{stem}.md">Read the chapter: {html.escape(title)}</a></p>')
     banner = (
         '<div class="sm-banner sm-tint-3" markdown>\n\n<div class="sm-banner__text" markdown>\n\n'
         f'<p class="sm-eyebrow">{total} jobs, with the page for each</p>\n\n# Do it now\n\n</div>\n\n{site_art.scene(4)}\n\n</div>'

@@ -388,7 +388,7 @@ def facts_html(number: int) -> str:
 
 
 def _figure(title: str, note: str, body: str, anchor: str) -> str:
-    link = f' <a href="../NUMBERS/#{anchor}">See the workings</a>' if anchor else ""
+    link = f' <a href="NUMBERS.md#{anchor}">See the workings</a>' if anchor else ""
     return (
         f'<figure class="sm-chart"><figcaption><strong>{html.escape(title)}</strong></figcaption>'
         f'{body}<p class="sm-chart__note">{html.escape(note)}{link}</p></figure>'

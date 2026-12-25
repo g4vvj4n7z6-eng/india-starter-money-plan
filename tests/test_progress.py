@@ -61,7 +61,7 @@ def test_the_page_only_mentions_accounts_when_they_are_open():
 
 def test_the_profile_page_has_every_way_to_take_or_delete_the_data():
     page = site_profile.profile_page(build_site.progress_pages())
-    assert 'data-account="full"' in page and "../privacy/" in page
+    assert 'data-account="full"' in page and "privacy.md" in page
     panel = (ROOT / "site-assets" / "account.js").read_text(encoding="utf-8")
     for button in ("Sign out", "Sign out my other devices", "Download my data", "Delete my progress", "Delete my account"):
         assert f'"{button}"' in panel, button

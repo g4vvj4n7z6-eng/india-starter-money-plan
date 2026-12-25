@@ -20,6 +20,6 @@ def profile_page(pages: list[tuple[str, str, int, str]]) -> str:
     return (
         f'---\ntitle: "My profile"\nhide:\n  - toc\n---\n\n{banner}\n\n'
         '<section class="sm-account" id="account" data-account="full"><p>This page needs JavaScript, which is switched off in your browser.</p></section>\n\n'
-        '<p class="sm-account__more"><a href="../progress/#what-is-kept">What an account keeps</a> · <a href="../privacy/">Privacy policy</a></p>\n\n'
+        '<p class="sm-account__more"><a href="progress.md#what-is-kept">What an account keeps</a> · <a href="privacy.md">Privacy policy</a></p>\n\n'
         f'<script type="application/json" id="sm-progress-data">{site_progress.progress_data(pages)}</script>\n'
     )

@@ -1,6 +1,7 @@
 .venv/
 site/
 site_src/
+.cache/
 __pycache__/
 .pytest_cache/
 films/
