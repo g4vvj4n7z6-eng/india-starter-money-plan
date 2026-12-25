@@ -24,12 +24,18 @@ CUE_END = re.compile(r"--> (\d\d):(\d\d):(\d\d)\.\d+")
 FILM_FILES = (".mp4", ".webp", ".vtt")
 
 
-def films_folder() -> Path:
-    return Path(os.environ.get("FILMS") or ROOT / "films")
+LABELS = {"en": "English", "hi": "हिंदी"}
 
 
-def has_film(stem: str) -> bool:
-    folder = films_folder()
+def films_folder(lang: str = "") -> Path:
+    """Where a language's films are kept. English ones are in the folder itself, another language's in a folder named after it."""
+    home = Path(os.environ.get("FILMS") or ROOT / "films")
+    lang = lang or site_words.lang
+    return home if lang == "en" else home / lang
+
+
+def has_film(stem: str, lang: str = "") -> bool:
+    folder = films_folder(lang)
     return all((folder / f"{stem}{end}").is_file() for end in FILM_FILES) and (folder / stem / "play.m3u8").is_file()
 
 
@@ -41,25 +47,30 @@ def length_words(captions: str) -> str:
 
 
 def film_html(stem: str, title: str) -> str:
-    """The player for one page, or nothing when the film has not been made."""
-    if not has_film(stem):
+    """The player for one page, or nothing when the film has not been made.
+
+    A page in another language shows the film in that language when there is one, and the English film, with a note, when there is not.
+    """
+    lang = site_words.lang if has_film(stem) else "en"
+    if not has_film(stem, lang):
         return ""
-    captions = (films_folder() / f"{stem}.vtt").read_text(encoding="utf-8")
+    captions = (films_folder(lang) / f"{stem}.vtt").read_text(encoding="utf-8")
     name = html.escape(title, quote=True)
-    root = f"films/{stem}" if site_words.lang == "en" else f"../films/{stem}"  # one copy of the films serves every language
+    root = f"films/{stem}" if lang == site_words.lang else f"../films/{stem}"  # the English films sit one folder above another language's pages
+    note = "" if lang == site_words.lang else " " + t("The film and its captions are in English.")
     return (
         '<figure class="sm-film">'
         f'<video controls playsinline preload="none" poster="{root}.webp" width="1920" height="1080" aria-label="{t("Film: {name}").format(name=name)}">'
         f'<source src="{root}/play.m3u8" type="application/vnd.apple.mpegurl">'
         f'<source src="{root}.mp4" type="video/mp4">'
-        f'<track kind="captions" src="{root}.vtt" srclang="en" label="English" default>'
+        f'<track kind="captions" src="{root}.vtt" srclang="{lang}" label="{LABELS[lang]}" default>'
         "</video>"
-        "<figcaption>" + t("<strong>Watch instead of reading.</strong> {length}, with captions. The voice is computer-made.").format(length=length_words(captions)) + "</figcaption></figure>"
+        "<figcaption>" + t("<strong>Watch instead of reading.</strong> {length}, with captions. The voice is computer-made.").format(length=length_words(captions)) + note + "</figcaption></figure>"
     )
 
 
 def copy_films(out: Path) -> int:
-    """Copy every finished film into the site. Returns how many there were."""
+    """Copy every finished film of the language being built into the site. Returns how many there were."""
     folder = films_folder()
     stems = [p.stem for p in sorted(folder.glob("*.vtt")) if has_film(p.stem)] if folder.is_dir() else []
     for stem in stems:

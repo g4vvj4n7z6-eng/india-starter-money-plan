@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import re
 
+from . import hindi
+
 ONES = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen "
         "fifteen sixteen seventeen eighteen nineteen").split()
 TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
@@ -84,6 +86,8 @@ RULES: tuple[tuple[re.Pattern, object], ...] = (
 
 def spoken(text: str) -> str:
     """The line as the voice should say it, always ending in punctuation."""
+    if hindi.is_hindi(text):
+        return hindi.spoken(text)
     said = " ".join(text.replace("“", "").replace("”", "").replace("’", "'").split())
     for pattern, replacement in RULES:
         said = pattern.sub(replacement, said)
@@ -92,6 +96,8 @@ def spoken(text: str) -> str:
 
 def sentences(text: str) -> list[str]:
     """Split narration into the pieces that are recorded one at a time."""
+    if hindi.is_hindi(text):
+        return hindi.sentences(text)
     return [s.strip() for s in re.split(r"(?<=[.?!])\s+(?=[A-Z₹0-9“])", text.strip()) if s.strip()]
 
 

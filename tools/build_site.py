@@ -251,7 +251,7 @@ def main() -> int:
         return 1
     HINDI_CONFIG.write_text(hindi_config(), encoding="utf-8", newline="\n")
     late = check_hindi.behind()
-    print(f"Wrote the Hindi pages to {HINDI_OUT.name}/" + (f". Behind the English text, and marked so: {', '.join(late)}" if late else ""))
+    print(f"Wrote the Hindi pages and {site_films.copy_films(HINDI_OUT)} Hindi films to {HINDI_OUT.name}/" + (f". Behind the English text, and marked so: {', '.join(late)}" if late else ""))
     site_words.use("en")
     return 0
 

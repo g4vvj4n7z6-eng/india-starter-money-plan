@@ -1,5 +1,8 @@
 # Film scripts
 
+The films are also made in Hindi. `hi/videos/` holds the Hindi script of each film, which mirrors the script here scene by scene.
+When you change a script here, change the same scene there, and run `python tools/check_hindi_films.py`.
+
 One short film per chapter. Each file here is the script of one film: `NN-same-name-as-the-chapter.json`.
 `tools/video/` turns a script and its narration into an animated page, which is then rendered to a video.
 A test checks every script against its chapter, so when a figure in the guide changes, the test names the film to make again.

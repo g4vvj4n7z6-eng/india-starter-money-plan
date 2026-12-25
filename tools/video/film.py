@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import site_art  # noqa: E402
 
+from . import hindi  # noqa: E402
 from .props import PEOPLE, prop  # noqa: E402
 from .script import anchor_time  # noqa: E402
 
@@ -52,12 +53,29 @@ svg.prop, svg.art { display: block; width: 100%; height: 100%; overflow: visible
 """
 
 
+# Hindi letters hang from a top line and carry signs above and below, so lines need more room and no squeezing.
+HINDI_CSS = """
+/* The taller lines push the first line down by half the extra height: the margins put it back where an English line sits. */
+.t { letter-spacing: 0; line-height: 1.34; margin-top: -0.11em; }
+.val { letter-spacing: 0; line-height: 1.3; margin-top: -0.125em; }
+.lab { line-height: 1.4; margin-top: -0.09em; }
+.sub { line-height: 1.45; margin-top: -0.075em; }
+.bubble { line-height: 1.45; margin-top: 0; }
+"""
+HINDI_WIDER = 1.2  # a Hindi letter takes about this much more room than an English one
+
+
+def span(text: str) -> int:
+    """How long a line is, in English letter-widths."""
+    return round(hindi.width(text) * HINDI_WIDER) if hindi.is_hindi(text) else len(text)
+
+
 def fitted(text: str, width: float, largest: int, smallest: int = 44) -> int:
     """The largest type size at which a line of heavy text fits a width."""
-    return int(max(smallest, min(largest, width / (max(len(text), 1) * LETTER))))
+    return int(max(smallest, min(largest, width / (max(span(text), 1) * LETTER))))
 
 
-AMOUNT = re.compile(r"(₹[\d,.]+) (lakh|crore)")
+AMOUNT = re.compile(r"(₹[\d,.]+) (lakh|crore|लाख|करोड़)")
 
 
 def esc(text: str) -> str:
@@ -170,7 +188,7 @@ def _open(s: Scene, chapter: int) -> None:
                    'const g=n.getAttribute("transform");if(!g)tl.fromTo(n,{y:34,scale:0.8,transformOrigin:"50% 100%"},{y:0,scale:1,duration:0.6,ease:"back.out(1.5)"},t);});')
     s.focus.add(f"#pic{s.index}")
     s.arrivals.append((s.start + 0.2, f"#pic{s.index}"))
-    size = 104 if len(s.data["title"]) <= 34 else 86
+    size = 104 if span(s.data["title"]) <= 34 else 86
     s.wipe(s.add(esc(s.data["title"]), "t", f"left:120px;top:290px;width:760px;font-size:{size}px"), s.start + 0.05, 0.6)
     if s.data.get("sub"):
         s.wipe(s.add(esc(s.data["sub"]), "abs sub", "left:124px;top:720px;width:660px;font-size:44px"), s.when(None, 0.4))
@@ -183,7 +201,7 @@ def _talk(s: Scene) -> None:
         s.wipe(s.add(esc(s.data["name"]), "abs lab", "left:120px;top:90px;width:700px;font-size:52px;color:#0f5c4d"), s.when(None, 0.05))
     at = s.when(s.data.get("at"), 0.3)
     text = s.data["bubble"]
-    size = 84 if len(text) < 34 else 68 if len(text) < 58 else 58
+    size = 84 if span(text) < 34 else 68 if span(text) < 58 else 58
     has_prop = bool(s.data.get("prop"))
     bubble = s.add(f'<div class="tail" style="left:-24px;top:58%"></div><div style="position:relative">{esc(text)}</div>', "bubble",
                    f"left:860px;top:{130 if has_prop else 250}px;width:930px;font-size:{size}px;transform-origin:0% 60%")
@@ -203,9 +221,11 @@ def _big(s: Scene) -> None:
     size = fitted(value, 930, 290)
     at = s.when(s.data.get("at") or (value if value.lower() in s.data["say"].lower() else None), 0.3)
     s.rise(s.focus_on(esc(value), "abs val", f"left:{text_x}px;top:{470 - size * 0.8:.0f}px;font-size:{size}px"), at)
-    s.wipe(s.add(esc(s.data["label"]), "abs lab", f"left:{text_x + 6}px;top:536px;width:940px;font-size:62px"), at + 0.45)
+    # Hindi letters carry signs above the line, so the label sits a little lower and smaller under the figure.
+    label_top, label_size, sub_top, sub_size = (552, 56, 716, 44) if hindi.is_hindi(s.data["label"]) else (536, 62, 710, 46)
+    s.wipe(s.add(esc(s.data["label"]), "abs lab", f"left:{text_x + 6}px;top:{label_top}px;width:940px;font-size:{label_size}px"), at + 0.45)
     if s.data.get("sub"):
-        s.wipe(s.add(esc(s.data["sub"]), "abs sub", f"left:{text_x + 6}px;top:710px;width:900px;font-size:46px"), s.when(s.data.get("sub_at"), 0.7))
+        s.wipe(s.add(esc(s.data["sub"]), "abs sub", f"left:{text_x + 6}px;top:{sub_top}px;width:900px;font-size:{sub_size}px"), s.when(s.data.get("sub_at"), 0.7))
 
 
 def _bars(s: Scene) -> None:
@@ -300,7 +320,7 @@ def _grow(s: Scene) -> None:
 
 def _myth(s: Scene) -> None:
     wrong_at, right_at = s.when(s.data.get("wrong_at"), 0.05), s.when(s.data.get("at"), 0.55)
-    size = 78 if len(s.data["wrong"]) < 42 else 64
+    size = 78 if span(s.data["wrong"]) < 42 else 64
     bubble = s.add(f'“{esc(s.data["wrong"])}”', "bubble", f"left:130px;top:120px;width:1280px;font-size:{size}px;color:#56696d;transform-origin:0% 100%")
     s.move(bubble, "opacity:0", "opacity:1", wrong_at, 0.12, "none")
     s.move(bubble, "scale:0.7", "scale:1", wrong_at, 0.6, "back.out(1.4)")
@@ -381,7 +401,7 @@ def _close(s: Scene) -> None:
     cast = s.data.get("cast") or ["joseph", "asha", "arjun"]
     for n, name in enumerate(cast):
         s.pop(s.picture(name, 1190 + n * 250, 822, 400 + 40 * (n % 2)), s.start + 0.25 + n * 0.14, 0.7)
-    size = 104 if len(s.data["title"]) < 36 else 84
+    size = 104 if span(s.data["title"]) < 36 else 84
     s.wipe(s.add(esc(s.data["title"]), "t", f"left:130px;top:150px;width:{1000}px;font-size:{size}px;color:#fff"), s.when(s.data.get("at"), 0.1), 0.9)
     if s.data.get("sub"):
         s.wipe(s.add(esc(s.data["sub"]), "abs lab", "left:134px;top:860px;width:1500px;font-size:44px;color:#ffd384"), s.when(None, 0.6))
@@ -423,12 +443,13 @@ def composition(script: dict, timing: dict) -> str:
             f'<div id="p{i}" class="panel" style="--sm-panel:{tint}"><div id="c{i}" class="cam">{"".join(s.parts)}</div></div></section>')
         moves += [_enter(i, starts[i]), *s.moves]
     joined = "\n".join(blocks)
+    in_hindi = hindi.is_hindi(script["title"])
     return f"""<!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><title>{esc(script['title'])}</title>
+<html lang="{'hi' if in_hindi else 'en'}"><head><meta charset="UTF-8"><title>{esc(script['title'])}</title>
 <script src="assets/gsap.min.js"></script>
 <style>{ART_CSS}
 {ART_CLASSES}
-{CSS}</style></head><body>
+{CSS}{HINDI_CSS if in_hindi else ""}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{total:.3f}" data-width="{WIDTH}" data-height="{HEIGHT}">
 {joined}
 <audio id="voice" src="assets/voice.wav" data-start="0" data-duration="{total:.3f}" data-track-index="9" data-volume="1"></audio>

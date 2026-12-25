@@ -4,7 +4,7 @@
   "Glossary": "शब्दावली",
   "Sources": "स्रोत",
   "Self-interview": "अपने आप से सवाल",
-  "Rather watch than read? Each chapter opens with a short film, one to two minutes long.": "पढ़ने के बजाय देखना चाहेंगे? हर अध्याय की शुरुआत एक छोटी फ़िल्म से होती है, एक से दो मिनट लंबी। फ़िल्में अंग्रेज़ी में हैं।",
+  "Rather watch than read? Each chapter opens with a short film, one to two minutes long.": "पढ़ने के बजाय देखना चाहेंगे? हर अध्याय की शुरुआत एक छोटी फ़िल्म से होती है, एक से दो मिनट लंबी।",
   "Home": "होम",
   "a month in hand from a ₹9 lakh CTC, in the guide's worked example": "महीने में हाथ में, ₹9 लाख के CTC से, गाइड के उदाहरण में",
   "extra on spending abroad with a standard credit card": "ज़्यादा, आम क्रेडिट कार्ड से विदेश में खर्च करने पर",
@@ -22,7 +22,7 @@
   "Keep track of what you have read and done": "आपने क्या पढ़ा और क्या किया, इसका हिसाब रखें",
   "Where to start": "कहाँ से शुरू करें",
   "Film: {name}": "फ़िल्म: {name}",
-  "<strong>Watch instead of reading.</strong> {length}, with captions. The voice is computer-made.": "<strong>पढ़ने के बजाय देखें।</strong> {length}। फ़िल्म और उसके कैप्शन अंग्रेज़ी में हैं। आवाज़ कंप्यूटर की है।",
+  "<strong>Watch instead of reading.</strong> {length}, with captions. The voice is computer-made.": "<strong>पढ़ने के बजाय देखें।</strong> {length}, कैप्शन के साथ। आवाज़ कंप्यूटर की है।",
   "{minutes} min {seconds} s": "{minutes} मिनट {seconds} सेकंड",
   "Five quick questions, then the chapters to read first. Your answers are not saved.": "पाँच छोटे सवाल, फिर वे अध्याय जो पहले पढ़ने हैं। आपके जवाब सेव नहीं होते।",
   "Read chapters 1 to 6 first, in order. They are the base for everything else.": "पहले अध्याय 1 से 6 क्रम से पढ़ें। बाकी सब कुछ इन्हीं की बुनियाद पर टिका है।",
@@ -380,7 +380,8 @@
   "Investing": "निवेश",
   "Credit and loans": "क्रेडिट और लोन",
   "A free money guide for India": "भारत के लिए पैसों की मुफ़्त गाइड",
-  "{seconds} s": "{seconds} सेकंड"
+  "{seconds} s": "{seconds} सेकंड",
+  "The film and its captions are in English.": "यह फ़िल्म और इसके कैप्शन अंग्रेज़ी में हैं।"
  },
  "scripts": {
   "That does not look like an email address. Please check it.": "यह ईमेल पते जैसा नहीं लग रहा। कृपया इसे जाँच लें।",

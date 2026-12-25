@@ -116,3 +116,101 @@ def test_calculators_name_chapters_by_their_hindi_titles():
 def test_every_hindi_page_has_its_share_picture():
     site_words.use("hi")
     assert site_share.missing_pictures(share_cards.titles()) == []
+
+
+# ---- the films ----
+
+import check_hindi_films  # noqa: E402
+import site_films  # noqa: E402
+from video import captions, film, hindi, script, speech  # noqa: E402
+
+
+@pytest.mark.parametrize("written, said", [
+    ("₹12.75 लाख तक टैक्स नहीं लगता।", "बारह दशमलव सात पाँच लाख रुपये तक टैक्स नहीं लगता।"),
+    ("इसकी कीमत ₹1,92,400 है, यानी 4.13%।", "इसकी कीमत एक लाख बानवे हज़ार चार सौ रुपये है, यानी चार दशमलव एक तीन प्रतिशत।"),
+    ("31 जुलाई तक भरें। 1930 पर कॉल करें।", "इकतीस जुलाई तक भरें। एक नौ तीन शून्य पर कॉल करें।"),
+    ("₹10-15 लाख के बीच, 181 दिन में", "दस से पंद्रह लाख रुपये के बीच, एक सौ इक्यासी दिन में।"),
+    ("2026-27 में EMI घटती है और ULIP नहीं", "दो हज़ार छब्बीस सत्ताईस में ई एम आई घटती है और यूलिप नहीं।"),
+])
+def test_hindi_speech_says_figures_in_hindi_words(written, said):
+    assert speech.spoken(written) == said
+
+
+def test_hindi_narration_splits_into_sentences_and_finds_a_phrase():
+    line = "उसकी सैलरी ₹12.75 लाख है। क्या टैक्स लगेगा? नहीं!"
+    assert speech.sentences(line) == ["उसकी सैलरी ₹12.75 लाख है।", "क्या टैक्स लगेगा?", "नहीं!"]
+    assert 0.2 < speech.point_in("उसकी सैलरी ₹12.75 लाख है।", "₹12.75 लाख") < 0.5
+
+
+@pytest.mark.parametrize("written, heard", [
+    ("₹12.75 लाख तक, 2026-27 के लिए", "12 .75 लाख रुपए तक 2026 -27 के लिए"),
+    ("कीमत ₹1,92,400 है, यानी 4.13%", "कीमत एक लाख 92 हजार 400 रुपए है यानी 4 .13 प्रतिशत"),
+    ("1930 पर कॉल करें", "एक 930 पर कॉल करें"),
+    ("3 से 6 महीने और 150 दिन", "तीन से छे महीने और एक सौ पचास दिन"),
+])
+def test_a_figure_is_the_same_however_the_listener_writes_it(written, heard):
+    assert hindi.figures_heard(speech.spoken(written)) == hindi.figures_heard(heard)
+    assert hindi.figures_heard(speech.spoken(written)) != hindi.figures_heard(heard.replace("4 .13", "4 .31").replace("12 .75", "12 .57").replace("930", "390").replace("छे", "सात"))
+
+
+def test_every_film_has_a_hindi_script_that_mirrors_the_english_one():
+    assert check_hindi_films.is_complete()
+    assert check_hindi_films.check() == {}
+
+
+def test_a_changed_figure_in_a_hindi_script_is_reported():
+    english = script.load(script.SCRIPTS / "09-tax.json")
+    ours = json.loads((check_hindi_films.HINDI_SCRIPTS / "09-tax.json").read_text(encoding="utf-8"))
+    assert hindi.problems(ours, english) == []
+    ours["scenes"][2]["say"] = ours["scenes"][2]["say"].replace("12.75", "12.57")
+    assert any("figures in 'say' differ" in p for p in hindi.problems(ours, english))
+    ours["scenes"] = ours["scenes"][:-1]
+    assert any("scenes" in p for p in hindi.problems(ours, english))
+
+
+def _timing(data):
+    at, scenes = 0.5, []
+    for scene in data["scenes"]:
+        rows = []
+        for text in speech.sentences(scene["say"]):
+            rows.append({"text": text, "start": at, "duration": 3.0})
+            at += 3.3
+        scenes.append(rows)
+    return {"duration": at + 1, "scenes": scenes}
+
+
+@pytest.mark.parametrize("path", sorted(check_hindi_films.HINDI_SCRIPTS.glob("[0-9][0-9]-*.json")), ids=lambda p: p.stem)
+def test_every_hindi_script_draws_and_captions(path):
+    data = json.loads(path.read_text(encoding="utf-8"))
+    page = film.composition(data, _timing(data))
+    assert page.count('class="scene clip"') == len(data["scenes"]) and '<html lang="hi">' in page
+    cues = captions.cues(_timing(data))
+    assert " ".join(text for _, _, text in cues).split() == " ".join(s["say"] for s in data["scenes"]).split()
+
+
+def _put_film(folder, stem):
+    folder.mkdir(parents=True, exist_ok=True)
+    for end in site_films.FILM_FILES:
+        (folder / f"{stem}{end}").write_text("WEBVTT\n\n00:00:00.500 --> 00:01:41.200 line:88%\nHi\n", encoding="utf-8")
+    (folder / stem).mkdir()
+    (folder / stem / "play.m3u8").write_text("#EXTM3U", encoding="utf-8")
+
+
+def test_a_hindi_page_plays_the_hindi_film_and_falls_back_to_english(tmp_path, monkeypatch):
+    monkeypatch.setenv("FILMS", str(tmp_path))
+    _put_film(tmp_path, "01-x")
+    site_words.use("hi")
+    english_only = site_films.film_html("01-x", "X")
+    assert 'src="../films/01-x.vtt" srclang="en"' in english_only and "अंग्रेज़ी में हैं" in english_only
+    _put_film(tmp_path / "hi", "01-x")
+    own = site_films.film_html("01-x", "X")
+    assert 'src="films/01-x.vtt" srclang="hi" label="हिंदी"' in own and "अंग्रेज़ी" not in own
+    assert site_films.copy_films(tmp_path / "out") == 1 and (tmp_path / "out" / "films" / "01-x" / "play.m3u8").is_file()
+    site_words.use("en")
+    assert 'src="films/01-x.vtt" srclang="en" label="English"' in site_films.film_html("01-x", "X")
+
+
+def test_only_the_listeners_known_slip_is_let_through():
+    assert hindi.same_figures("6056979", "6056989") and hindi.same_figures("59117", "69117") and hindi.same_figures("39000", "49000")
+    for wanted, heard in (("59117", "59118"), ("59117", "79117"), ("58117", "68117"), ("59117", "49117"), ("59117", "591170"), ("12.75", "12.57"), ("75000", "85000")):
+        assert not hindi.same_figures(wanted, heard), (wanted, heard)
