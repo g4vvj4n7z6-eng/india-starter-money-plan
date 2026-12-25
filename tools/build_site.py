@@ -18,10 +18,12 @@ import shutil
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import site_calc  # noqa: E402
 import site_chapter  # noqa: E402
 import site_films  # noqa: E402
 import site_glossary  # noqa: E402
 import site_home  # noqa: E402
+import site_share  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "site_src"
@@ -107,17 +109,18 @@ def main() -> int:
             text = site_chapter.glossary_page(text)
         if name == "NUMBERS.md":
             text = text.replace("\n\n", '\n\n<span data-foldable></span>\n\n', 1)
-        (OUT / name).write_text(text, encoding="utf-8", newline="\n")
+        (OUT / name).write_text(site_share.with_meta(name, text), encoding="utf-8", newline="\n")
+    (OUT / site_calc.PAGE).write_text(site_share.with_meta(site_calc.PAGE, site_calc.calculators_page()), encoding="utf-8", newline="\n")
     if ASSETS.is_dir():
-        shutil.copytree(ASSETS, OUT / "assets", ignore=shutil.ignore_patterns("_redirects", "_headers"))
+        shutil.copytree(ASSETS, OUT / "assets", ignore=shutil.ignore_patterns("_redirects", "_headers", "made-from.json"))
         for name in ("_redirects", "_headers"):
             shutil.copy(ASSETS / name, OUT / name)
     films = site_films.copy_films(OUT)
-    missing = missing_from_nav([target_name(s.name) for s in sources])
+    missing = missing_from_nav([target_name(s.name) for s in sources] + [site_calc.PAGE])
     if missing:
         print("Add these pages to the nav in mkdocs.yml: " + ", ".join(missing), file=sys.stderr)
         return 1
-    print(f"Wrote {len(sources)} pages and {films} films to {OUT.name}/")
+    print(f"Wrote {len(sources) + 1} pages and {films} films to {OUT.name}/")
     return 0
 
 

@@ -4,7 +4,7 @@ A money guide for anyone in India who is setting up their financial life from ze
 
 > **Educational only.** This is not investment, tax, insurance or legal advice, and the author is not a licensed adviser. The guide explains how things work and what they cost. It does not say how much to put where, or which fund, share, insurer, bank or broker to choose. Those decisions are yours.
 
-**Figures last checked: 11 December 2026.** Rates, premiums, fees and tax rules change. See [SOURCES.md](SOURCES.md) before acting on any number.
+**Figures last checked: 11 to 25 December 2026.** Rates, premiums, fees and tax rules change. See [SOURCES.md](SOURCES.md) before acting on any number.
 
 ## The guide
 

@@ -8,6 +8,7 @@ copyright: Educational only. Not investment, tax, insurance or legal advice. Tex
 
 theme:
   name: material
+  custom_dir: site-overrides
   language: en
   font: false
   logo: assets/logo.svg
@@ -42,11 +43,14 @@ extra:
 extra_css:
   - assets/extra.css
   - assets/visuals.css
+  - assets/calc.css
 
 extra_javascript:
   - assets/folds.js
   - assets/glossary.js
   - assets/hints.js
+  - assets/calc-sums.js
+  - assets/calc.js
 
 markdown_extensions:
   - tables
@@ -86,6 +90,7 @@ nav:
     - 23-money-traps.md
     - 24-yearly-routine.md
   - Supporting pages:
+    - calculators.md
     - GLOSSARY.md
     - NUMBERS.md
     - SELF-INTERVIEW.md

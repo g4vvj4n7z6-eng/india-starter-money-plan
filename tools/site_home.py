@@ -25,8 +25,9 @@ STAGES: tuple[tuple[str, str, range], ...] = (
 )
 
 EXTRA_CARDS: tuple[tuple[str, str, str, str], ...] = (
+    ("calculators", "Calculators", "Take-home pay, loans, life cover and more, with your own numbers.", "calculator-variant-outline"),
     ("GLOSSARY", "Glossary", "Every term and short form in plain English.", "book-alphabet"),
-    ("NUMBERS", "The numbers", "Every worked figure, with the formulas.", "calculator-variant-outline"),
+    ("NUMBERS", "The numbers", "Every worked figure, with the formulas.", "table-large"),
     ("SELF-INTERVIEW", "Self-interview", "The questions a wealth manager would ask you.", "account-question-outline"),
     ("SOURCES", "Sources", "Where every figure comes from.", "bookshelf"),
 )
@@ -132,6 +133,7 @@ def hero(chapter_count: int, checked: str) -> str:
         '<a class="sm-button sm-button--primary" href="01-money-basics/">Start with chapter 1</a>'
         '<a class="sm-button" href="03-first-salary/">My first job</a>'
         '<a class="sm-button" href="11-starting-later/">I am starting late</a>'
+        '<a class="sm-button" href="calculators/">Calculators</a>'
         "</div>"
         f'<p class="sm-hero__meta">{html.escape(checked)} · every figure has a listed source</p>'
         "</div>"

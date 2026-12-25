@@ -308,6 +308,15 @@ def scene_glossary() -> str:
     return ground() + cover + left + right + words + lens + bubbles
 
 
+def scene_calculator() -> str:
+    body = rect(136, 44, 128, 178, "a-green", 20) + rect(152, 62, 96, 34, "a-mint", 8) + rect(204, 74, 32, 10, "a-green2", 4)
+    keys = "".join(
+        rect(152 + 34 * col, 110 + 26 * row, 28, 18, "a-gold" if (row, col) == (3, 2) else "a-coral" if col == 2 else "a-white", 6)
+        for row in range(4) for col in range(3)
+    )
+    return ground() + coin_stack(84, 222, 5) + plant(84, 172, 58) + body + keys + coin_stack(318, 222, 3) + coin(318, 150, 20) + coin(292, 62, 13) + tick(262, 48, 17)
+
+
 SCENES = {
     1: scene_basics, 2: scene_two_paths, 3: scene_salary, 4: scene_accounts, 5: scene_umbrella,
     6: scene_shield, 7: scene_growth, 8: scene_balance, 9: scene_tax, 10: scene_beach, 11: scene_later, 18: scene_business,
@@ -327,6 +336,11 @@ def scene(number: int) -> str:
 def glossary_scene() -> str:
     """Illustration for the glossary page."""
     return f'<svg class="sm-art" viewBox="0 0 {W} {H}" aria-hidden="true" focusable="false">{scene_glossary()}</svg>'
+
+
+def calculator_scene() -> str:
+    """Illustration for the calculators page."""
+    return f'<svg class="sm-art" viewBox="0 0 {W} {H}" aria-hidden="true" focusable="false">{scene_calculator()}</svg>'
 
 
 def hero_scene() -> str:

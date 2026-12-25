@@ -1,6 +1,6 @@
 # Sources
 
-Figures in this guide were last checked on 11 December 2026. Rates, premiums, fees and tax rules change, so check the source before acting on a number.
+Figures in this guide were last checked between 11 and 25 December 2026. Rates, premiums, fees and tax rules change, so check the source before acting on a number.
 
 The Reserve Bank raised its repo rate from 5.5% to 6% on 4 December 2026. By 11 December 2026 the largest public bank had not changed its loan or deposit rates, while one large private bank had raised its deposit rates and moved its home loans to the new repo rate. Loan and deposit rates quoted in this guide will move as other banks follow.
 

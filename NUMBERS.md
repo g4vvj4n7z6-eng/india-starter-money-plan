@@ -508,4 +508,14 @@ Simple interest is charged during the course and the repayment holiday, then equ
 
 See [Higher studies and education loans](docs/16-higher-studies.md).
 
+## The calculators
+
+The website version of this guide has five calculators. They use the formulas and rates on this page. What you type is not saved or sent anywhere.
+
+- **Take-home pay.** From the CTC it takes off variable pay, insurance, the employer's 12% provident fund share and gratuity at 15/26 of a month's basic pay. One twelfth of the rest is the monthly pay before deductions. Your provident fund share, professional tax and income tax then come off. Income tax uses the new regime for tax year 2026-27, with no other income, and the monthly figure leaves out the tax on variable pay. An employer may instead spread that tax over the year. When monthly pay is ₹21,000 or less, it also counts Employees' State Insurance, 0.75% from you and 3.25% from the employer, inside the CTC. It stops at ₹50 lakh of taxable pay, where a surcharge begins.
+- **Emergency fund.** Monthly spending times the number of months, less what is set aside. The time left is that gap divided by what you add each month.
+- **Life cover.** Yearly living costs times the years needed, plus loans and goals, less savings and existing cover. It assumes savings grow only as fast as prices.
+- **Monthly investing.** Paid in at the start of each month, with the yearly rate divided by 12. A yearly raise applies from the 13th month. The figure in today's money divides by (1 + inflation) for each year.
+- **Loan.** The usual equal instalment formula, `EMI = P × r / (1 − (1 + r)^−n)`, where `r` is the yearly rate divided by 12 and `n` is the number of months.
+
 Sources are listed in [SOURCES.md](SOURCES.md).
