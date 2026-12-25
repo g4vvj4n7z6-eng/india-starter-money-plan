@@ -1,5 +1,28 @@
 {% extends "base.html" %}
 
+{# The theme's own block, kept as it is except for its language links. Those point every page at the
+   other language's home page; the right ones, page to page, are in extrahead below. #}
+{% block site_meta %}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  {% if page.meta and page.meta.description %}
+    <meta name="description" content="{{ page.meta.description | e }}">
+  {% elif config.site_description %}
+    <meta name="description" content="{{ config.site_description | e }}">
+  {% endif %}
+  {% if page.canonical_url %}
+    <link rel="canonical" href="{{ page.canonical_url }}">
+  {% endif %}
+  {% if page.previous_page %}
+    <link rel="prev" href="{{ page.previous_page.url | url }}">
+  {% endif %}
+  {% if page.next_page %}
+    <link rel="next" href="{{ page.next_page.url | url }}">
+  {% endif %}
+  {% set href = config.theme.favicon | d("assets/images/favicon.png") %}
+  <link rel="icon" href="{{ href | url }}">
+{% endblock %}
+
 {% block extrahead %}
   {% if config.extra.accounts in ("on", true) %}<meta name="sm-accounts" content="on">{% endif %}
   {% if config.site_url and page and config.extra.alternate %}
