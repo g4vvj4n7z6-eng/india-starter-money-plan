@@ -12,6 +12,7 @@ import pytest
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import build_site  # noqa: E402
+import site_profile  # noqa: E402
 import site_progress  # noqa: E402
 
 RULES = (ROOT / "site-assets" / "progress-rules.js").read_text(encoding="utf-8")
@@ -56,6 +57,19 @@ def test_the_page_only_mentions_accounts_when_they_are_open():
     closed, opened = site_progress.progress_page(pages), site_progress.progress_page(pages, has_accounts=True)
     assert "account" not in closed.split('<script type="application/json"')[0].lower()
     assert 'data-accounts="on"' in opened and "What an account keeps" in opened
+
+
+def test_the_profile_page_has_every_way_to_take_or_delete_the_data():
+    page = site_profile.profile_page(build_site.progress_pages())
+    assert 'data-account="full"' in page and "../privacy/" in page
+    panel = (ROOT / "site-assets" / "account.js").read_text(encoding="utf-8")
+    for button in ("Sign out", "Sign out my other devices", "Download my data", "Delete my progress", "Delete my account"):
+        assert f'"{button}"' in panel, button
+
+
+def test_the_email_is_forgotten_on_sign_out():
+    script = (ROOT / "site-assets" / "progress.js").read_text(encoding="utf-8")
+    assert re.search(r"if \(!on\) \[[^\]]*EMAIL[^\]]*\]\.forEach", script)
 
 
 @pytest.mark.skipif(not shutil.which("node"), reason="needs Node 24")

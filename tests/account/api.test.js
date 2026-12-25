@@ -184,7 +184,7 @@ test("when the mail service fails the reader is told, and the address is not log
 
 test("nothing works without signing in, or from another site", async () => {
   const { cookie } = await signIn("asha@example.com");
-  for (const [method, path] of [["POST", "progress"], ["DELETE", "account"], ["DELETE", "sessions/others"]]) {
+  for (const [method, path] of [["POST", "progress"], ["DELETE", "progress"], ["DELETE", "account"], ["DELETE", "sessions/others"]]) {
     const body = method === "POST" ? {} : undefined;
     assert.equal((await call(method, path, { body })).status, 401, path);
     assert.equal((await call(method, path, { body, cookie: "__Host-sm_session=guess" })).status, 401, path);
@@ -230,6 +230,28 @@ test("junk is dropped, sizes are limited, and a clock set to the future cannot w
   assert.equal((await send({ a: "x".repeat(70000) })).status, 413);
   assert.equal((await send({}, { type: "text/plain" })).status, 415);
   assert.equal(Object.keys((await send(Object.fromEntries(Array.from({ length: 900 }, (_, i) => [`done:c${i}`, { v: 1, t: 1 }])))).json.items).length, 400);
+});
+
+test("deleting saved progress empties the account, and another device cannot bring it back", async () => {
+  const a = await signIn("asha@example.com"), b = await signIn("asha@example.com");
+  const save = (cookie, items, now) => call("POST", "progress", { cookie, body: { items }, now });
+  const old = { "done:tax": { v: 1, t: NOW - 100 }, "tick:tax:0a1b2c3d": { v: 1, t: NOW + 60000 } }; // one clock runs a minute fast
+  await save(a.cookie, old);
+  const gone = await call("DELETE", "progress", { cookie: a.cookie });
+  assert.deepEqual([gone.status, gone.json], [200, { cleared: NOW + 60000 }]);
+  assert.equal(db.raw.prepare("SELECT data FROM accounts").get().data, "{}");
+  assert.deepEqual((await save(b.cookie, old)).json, { items: {}, cleared: NOW + 60000 });
+  const later = { "done:tax": { v: 1, t: NOW + 70000 } };
+  assert.deepEqual((await save(b.cookie, later, NOW + 70000)).json.items, later);
+  assert.equal((await signIn("asha@example.com")).cleared, NOW + 60000);
+  assert.equal((await signIn("ravi@example.com")).cleared, 0);
+});
+
+test("a save at the same moment as a delete cannot undo it", async () => {
+  const { cookie } = await signIn("asha@example.com");
+  const old = { "done:tax": { v: 1, t: NOW - 1 } };
+  await Promise.all([call("POST", "progress", { cookie, body: { items: old } }), call("DELETE", "progress", { cookie }), call("POST", "progress", { cookie, body: { items: old } })]);
+  assert.deepEqual((await call("POST", "progress", { cookie, body: { items: old } })).json.items, {});
 });
 
 test("deleting an account leaves nothing of it behind", async () => {

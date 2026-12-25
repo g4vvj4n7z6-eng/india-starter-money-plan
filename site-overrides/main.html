@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 
 {% block extrahead %}
+  {% if config.extra.accounts in ("on", true) %}<meta name="sm-accounts" content="on">{% endif %}
   {% if config.site_url and page and page.meta and page.meta.share %}
     {% set picture = config.site_url ~ "assets/share/" ~ page.meta.share ~ ".jpg" %}
     <meta property="og:type" content="{{ 'website' if page.is_homepage else 'article' }}">

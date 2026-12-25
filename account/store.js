@@ -55,8 +55,8 @@ export function openStore(db, now) {
 
     async findOrMakeAccount(emailMark) {
       const { meta } = await run("INSERT OR IGNORE INTO accounts (id, email_mark, seen, data, version) VALUES (?, ?, ?, '{}', 0)", randomId(), emailMark, now);
-      const { id } = await first("SELECT id FROM accounts WHERE email_mark = ?", emailMark);
-      return { id, isNew: meta.changes === 1 };
+      const { id, cleared } = await first("SELECT id, cleared FROM accounts WHERE email_mark = ?", emailMark);
+      return { id, cleared, isNew: meta.changes === 1 };
     },
 
     async openSession(accountId) {
@@ -71,10 +71,15 @@ export function openStore(db, now) {
     closeSession: async (id) => run("DELETE FROM sessions WHERE id_hash = ?", await hash(id)),
     closeOtherSessions: async (accountId, id) => run("DELETE FROM sessions WHERE account_id = ? AND id_hash <> ?", accountId, await hash(id)),
 
-    progress: (accountId) => first("SELECT data, version FROM accounts WHERE id = ?", accountId),
+    progress: (accountId) => first("SELECT data, version, cleared FROM accounts WHERE id = ?", accountId),
     /* Saves only if nobody else saved since we read it. */
     async saveProgress(accountId, data, version) {
       const done = await run("UPDATE accounts SET data = ?, version = version + 1 WHERE id = ? AND version = ?", data, accountId, version);
+      return done.meta.changes === 1;
+    },
+    /* Empties the saved progress, only if nobody saved since we read it. */
+    async clearProgress(accountId, moment, version) {
+      const done = await run("UPDATE accounts SET data = '{}', cleared = ?, version = version + 1 WHERE id = ? AND version = ?", moment, accountId, version);
       return done.meta.changes === 1;
     },
     markSeen: (accountId) => run("UPDATE accounts SET seen = ? WHERE id = ? AND seen < ?", now, accountId, now - DAY),

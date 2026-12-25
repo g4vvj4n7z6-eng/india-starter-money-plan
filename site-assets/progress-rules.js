@@ -36,6 +36,13 @@
     return made;
   }
 
+  /* Drops everything marked up to a moment: the time the reader deleted their saved progress. */
+  function after(items, moment) {
+    var made = {};
+    Object.keys(items).forEach(function (key) { if (items[key].t > moment) made[key] = items[key]; });
+    return made;
+  }
+
   function same(a, b) {
     var keys = Object.keys(a);
     return keys.length === Object.keys(b).length && keys.every(function (key) {
@@ -43,5 +50,5 @@
     });
   }
 
-  return Object.freeze({ MAX_ITEMS: MAX_ITEMS, clean: clean, merge: merge, same: same });
+  return Object.freeze({ MAX_ITEMS: MAX_ITEMS, clean: clean, merge: merge, after: after, same: same });
 });

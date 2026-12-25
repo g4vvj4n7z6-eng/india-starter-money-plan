@@ -5,7 +5,7 @@
   "use strict";
   var rules = window.StarterProgress;
   if (!rules) return;
-  var ITEMS = "sm-progress", ACCOUNT = "sm-account", SYNCED = "sm-synced", OWNER = "sm-owner", LEAVING = "sm-leaving";
+  var ITEMS = "sm-progress", ACCOUNT = "sm-account", SYNCED = "sm-synced", OWNER = "sm-owner", LEAVING = "sm-leaving", EMAIL = "sm-email", CLEARED = "sm-cleared";
   var WAIT = 1500, FRESH = 60000;
   var listeners = [], timer = null, sending = null;
   var canSave = true, inMemory = {};
@@ -43,9 +43,13 @@
   function isOn(key) { var item = items()[key]; return Boolean(item && item.v); }
   function signedIn() { return read(localStorage_(), ACCOUNT) === "1"; }
 
+  /* When this account's saved progress was last deleted, or 0. Anything marked before then is gone. */
+  function cleared() { return Number(read(localStorage_(), CLEARED)) || 0; }
+  function learn(moment) { if (moment > cleared()) write(localStorage_(), CLEARED, String(moment)); }
+
   /* Turns several keys on or off together. */
   function set(keys, on) {
-    var changed = {}, now = Date.now(), before = items();
+    var changed = {}, now = Math.max(Date.now(), cleared() + 1), before = items();
     keys.forEach(function (key) {
       var t = before[key] ? Math.max(now, before[key].t + 1) : now;
       changed[key] = { v: on ? 1 : 0, t: t };
@@ -75,9 +79,11 @@
     });
   }
 
-  function setAccount(on) {
+  /* The email stays on this device only, to show who is signed in, and goes when they sign out. */
+  function setAccount(on, email) {
     write(localStorage_(), ACCOUNT, on ? "1" : null);
-    if (!on) write(localStorage_(), SYNCED, null);
+    if (on && email) write(localStorage_(), EMAIL, email);
+    if (!on) [SYNCED, EMAIL, CLEARED].forEach(function (name) { write(localStorage_(), name, null); });
     tell();
   }
 
@@ -91,7 +97,8 @@
       sending = null;
       if (!signedIn()) return false;
       write(localStorage_(), SYNCED, String(Date.now()));
-      put(rules.merge(items(), rules.clean(json.items, Date.now())));
+      learn(json.cleared);
+      put(rules.after(rules.merge(items(), rules.clean(json.items, Date.now())), cleared()));
       return true;
     }, function (error) {
       sending = null;
@@ -99,6 +106,27 @@
       throw error;
     });
     return sending;
+  }
+
+  /* Deletes the saved progress from the account and this device. Other devices follow when they next save. */
+  function forget() {
+    clearTimeout(timer);
+    timer = null;
+    return (sending || Promise.resolve()).catch(function () {}).then(function () { return api("DELETE", "progress"); }).then(function (json) {
+      learn(json.cleared);
+      write(localStorage_(), SYNCED, String(Date.now()));
+      put(rules.after(items(), cleared()));
+    }, function (error) {
+      if (error.status === 401) setAccount(false);
+      throw error;
+    });
+  }
+
+  /* Marks this device's ticks as newer than that deletion, when the reader asks to add them. */
+  function keepFrom(moment) {
+    var made = {}, old = items();
+    Object.keys(old).forEach(function (key) { made[key] = { v: old[key].v, t: Math.max(old[key].t, (moment || 0) + 1) }; });
+    put(made);
   }
 
   /* Ends the sign-in on the server. If that fails, it is tried again on the next page. */
@@ -110,7 +138,8 @@
   function quietly(promise) { promise.catch(function () { tell(); }); }
 
   var save = window.StarterSave = {
-    base: base,
+    base: base, forget: forget, keepFrom: keepFrom, make: make, button: button, avatar: avatar,
+    email: function () { return read(localStorage_(), EMAIL) || ""; },
     items: items, isOn: isOn, set: set, sync: sync, api: api, signedIn: signedIn, setAccount: setAccount, leave: leave,
     /* A new sign-in replaces the old one, so there is nothing left to end. */
     arrived: function () { write(localStorage_(), LEAVING, null); },
@@ -155,6 +184,7 @@
   save.onChange(refresh);
 
   headerLink();
+  profileLink();
   homePage();
   if (page) { checklist(); linksPill(); readButton(); }
   refresh();
@@ -168,6 +198,31 @@
     link.setAttribute("aria-label", "My progress");
     link.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16m4.6-12.4L10 14.2l-2.6-2.6L6 13l4 4 8-8z"/></svg>';
     search.before(link);
+  }
+
+  /* The first letter of the email, or a person if this device does not know it. */
+  function avatar() {
+    var node = make("span", "sm-avatar"), letter = save.email().charAt(0).toUpperCase();
+    node.setAttribute("aria-hidden", "true");
+    if (letter) node.textContent = letter;
+    else node.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8m0 2c-4 0-8 2-8 5v1h16v-1c0-3-4-5-8-5"/></svg>';
+    return node;
+  }
+
+  /* At the right end of the header, only while someone is signed in. */
+  function profileLink() {
+    var nav = document.querySelector(".md-header__inner");
+    if (!nav || !document.querySelector('meta[name="sm-accounts"]')) return;
+    var link = make("a", "sm-profile-link");
+    link.href = new URL("profile/", base).href;
+    if (link.pathname === location.pathname) link.setAttribute("aria-current", "page");
+    nav.append(link);
+    refreshers.push(function () {
+      link.hidden = !signedIn();
+      if (link.hidden) return;
+      link.title = save.email() ? "Signed in as " + save.email() : "You are signed in";
+      link.replaceChildren(avatar(), make("span", "sm-profile-link__name", "My profile"));
+    });
   }
 
   function homePage() {

@@ -35,7 +35,7 @@ h1 { font-size: var(--size); line-height: 1.04; letter-spacing: -0.035em; font-w
 
 def titles() -> dict[str, str]:
     """Each page's title, as with_meta gives it."""
-    found = {"index": site_share.HOME_TITLE, "calculators": "Calculators", "progress": "My progress", "links": "Do it now", "privacy": "Privacy policy"}
+    found = {"index": site_share.HOME_TITLE, "calculators": "Calculators", "progress": "My progress", "links": "Do it now", "privacy": "Privacy policy", "profile": "My profile"}
     for path in [ROOT / p for p in build_site.ROOT_PAGES if p != "README.md"] + sorted((ROOT / "docs").glob("[0-9][0-9]-*.md")):
         found[path.stem] = site_share.page_title(path.read_text(encoding="utf-8"))
     return found
@@ -46,6 +46,8 @@ def art(stem: str) -> str:
         return site_art.hero_scene()
     if stem[:2].isdigit():
         return site_art.scene(int(stem[:2]))
+    if stem == "profile":
+        return site_art.profile_scene()
     if stem in ("progress", "links", "privacy"):
         return site_art.scene({"progress": 24, "links": 4, "privacy": 22}[stem])
     return site_art.calculator_scene() if stem in ("calculators", "NUMBERS") else site_art.glossary_scene()
@@ -53,7 +55,7 @@ def art(stem: str) -> str:
 
 def card(stem: str, title: str) -> str:
     number = int(stem[:2]) if stem[:2].isdigit() else 0
-    tint = (number - 1) % 4 if number else {"index": 3, "calculators": 1, "progress": 0, "links": 3}.get(stem, 2)
+    tint = (number - 1) % 4 if number else {"index": 3, "calculators": 1, "profile": 1, "progress": 0, "links": 3}.get(stem, 2)
     size = 84 if len(title) <= 18 else 72 if len(title) <= 30 else 62
     logo = (ROOT / "site-assets" / "logo.svg").read_text(encoding="utf-8")
     colours = (ROOT / "site-assets" / "visuals.css").read_text(encoding="utf-8")

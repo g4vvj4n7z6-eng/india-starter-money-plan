@@ -39,6 +39,11 @@ theme:
 
 extra:
   generator: false
+  accounts: !ENV [ACCOUNTS, "off"]
+
+# Opened from the header and from My progress.
+not_in_nav: |
+  /profile.md
 
 extra_css:
   - assets/extra.css
@@ -58,6 +63,7 @@ extra_javascript:
   - assets/progress-rules.js
   - assets/progress.js
   - assets/my-progress.js
+  - assets/account.js
 
 markdown_extensions:
   - tables

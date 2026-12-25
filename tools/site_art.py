@@ -338,6 +338,13 @@ def glossary_scene() -> str:
     return f'<svg class="sm-art" viewBox="0 0 {W} {H}" aria-hidden="true" focusable="false">{scene_glossary()}</svg>'
 
 
+def profile_scene() -> str:
+    """Illustration for the My profile page: a person beside a card with their ticks."""
+    card = rect(196, 62, 150, 160, "a-white", 14) + "".join(tick(222, 96 + i * 42, 12) + rect(246, 91 + i * 42, 82 if i != 1 else 60, 10, "a-soft2", 5) for i in range(3))
+    drawn = ground() + card + person(120, 222, "a-green", False, 1.5) + plant(362, 222, 54)
+    return f'<svg class="sm-art" viewBox="0 0 {W} {H}" aria-hidden="true" focusable="false">{drawn}</svg>'
+
+
 def calculator_scene() -> str:
     """Illustration for the calculators page."""
     return f'<svg class="sm-art" viewBox="0 0 {W} {H}" aria-hidden="true" focusable="false">{scene_calculator()}</svg>'

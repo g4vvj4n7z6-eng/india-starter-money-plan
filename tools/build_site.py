@@ -25,6 +25,7 @@ import site_glossary  # noqa: E402
 import site_home  # noqa: E402
 import site_links  # noqa: E402
 import site_privacy  # noqa: E402
+import site_profile  # noqa: E402
 import site_progress  # noqa: E402
 import site_share  # noqa: E402
 
@@ -128,6 +129,8 @@ def main() -> int:
     (OUT / site_calc.PAGE).write_text(site_share.with_meta(site_calc.PAGE, site_calc.calculators_page()), encoding="utf-8", newline="\n")
     (OUT / site_progress.PAGE).write_text(site_share.with_meta(site_progress.PAGE, site_progress.progress_page(progress_pages(), site_progress.accounts_are_open())), encoding="utf-8", newline="\n")
     (OUT / site_links.PAGE).write_text(site_share.with_meta(site_links.PAGE, site_links.links_page(progress_pages())), encoding="utf-8", newline="\n")
+    if site_progress.accounts_are_open():
+        (OUT / site_profile.PAGE).write_text(site_share.with_meta(site_profile.PAGE, site_profile.profile_page(progress_pages())), encoding="utf-8", newline="\n")
     policy = site_privacy.privacy_page(site_privacy.owner(), site_progress.accounts_are_open())
     (OUT / site_privacy.PAGE).write_text(site_share.with_meta(site_privacy.PAGE, policy), encoding="utf-8", newline="\n")
     if ASSETS.is_dir():
@@ -139,7 +142,7 @@ def main() -> int:
     if missing:
         print("Add these pages to the nav in mkdocs.yml: " + ", ".join(missing), file=sys.stderr)
         return 1
-    print(f"Wrote {len(sources) + 4} pages and {films} films to {OUT.name}/")
+    print(f"Wrote {len(list(OUT.glob('*.md')))} pages and {films} films to {OUT.name}/")
     return 0
 
 

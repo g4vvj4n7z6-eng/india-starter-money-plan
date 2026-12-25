@@ -4,7 +4,9 @@ CREATE TABLE IF NOT EXISTS accounts (
   email_mark TEXT NOT NULL UNIQUE,
   seen INTEGER NOT NULL,
   data TEXT NOT NULL,
-  version INTEGER NOT NULL
+  version INTEGER NOT NULL,
+  -- When the reader last deleted their saved progress. Anything marked before then is refused.
+  cleared INTEGER NOT NULL DEFAULT 0
 );
 CREATE INDEX IF NOT EXISTS accounts_seen ON accounts (seen);
 CREATE TABLE IF NOT EXISTS sessions (

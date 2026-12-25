@@ -65,11 +65,11 @@ def progress_data(pages: list[tuple[str, str, int, str]]) -> str:
 
 UNDER_18 = "Under 18?"
 KEPT = (
-    ("What is kept", "A random account number, a scrambled fingerprint of your email that cannot be turned back into the address, the chapters and items you marked with the time of each, your sign-ins, and when you last used the account. One cookie keeps you signed in for up to 180 days, and another lasts ten minutes while you type the code."),
+    ("What is kept", "A random account number, a scrambled fingerprint of your email that cannot be turned back into the address, the chapters and items you marked with the time of each, your sign-ins, and when you last used the account. One cookie keeps you signed in for up to 180 days, and another lasts ten minutes while you type the code. Your browser also remembers your email on this device, to show who is signed in, until you sign out."),
     ("Your email address", "It is used to send you the code and is not stored in our database. The code is sent by Resend, an email company in the United States, which keeps its own record of emails sent for 30 days. To stop misuse, a scrambled count of codes sent to your email and from your internet connection is kept for about two days."),
     ("What is never asked", "Your name, phone number, or anything about your money. What you type in the calculators and the quiz is not saved."),
     ("Where", "In the database of Cloudflare, the company that hosts this site. It is used only to show you your own progress. It is not sold, and there is no newsletter."),
-    ("For how long", "Until you delete the account, which you can do on the My progress page at any time. An account nobody uses for two years is deleted. Old details are cleared the first time anyone uses the account service each day. Cloudflare can restore deleted data for up to seven days, in case of a fault."),
+    ("For how long", "Until you delete the account, or just your progress, which you can do on the My profile page at any time. An account nobody uses for two years is deleted. Old details are cleared the first time anyone uses the account service each day. Cloudflare can restore deleted data for up to seven days, in case of a fault."),
     (UNDER_18, "Accounts are for people aged 18 or over. Everything else works without one, and your ticks stay on this device."),
 )
 

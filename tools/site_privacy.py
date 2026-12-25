@@ -57,12 +57,13 @@ We do not sell or rent your details, or share them with banks, insurers, adviser
 
 ## What you can do yourself
 
-Sign in on [My progress](progress.md) and use the buttons there.
+Sign in and open [My profile](profile.md). The buttons are there.
 
 - **See it:** Download my data gives you a copy of everything you marked.
 - **Correct it:** tick or untick anything, and the account follows.
 - **Sign out:** on this device, or on all your other devices.
-- **Delete it:** Delete my account removes the account, your sign-ins and your saved progress straight away. Three things fade out by themselves after that: Cloudflare's safety copy within seven days, the scrambled count of codes sent after about two days, and Resend's record of the emails after 30 days.
+- **Delete your progress:** Delete my progress removes everything you marked, on every device, and keeps the account open. We keep only the time you did it, so an old copy on another device cannot come back.
+- **Delete the account:** Delete my account removes the account, your sign-ins and your saved progress straight away. Three things fade out by themselves after either one: Cloudflare's safety copy within seven days, the scrambled count of codes sent after about two days, and Resend's record of the emails after 30 days.
 
 India's Digital Personal Data Protection Act, 2023 gives people rights to see, correct and erase their data, and to complain to the Data Protection Board of India. Those parts of the law start in May 2027. The buttons above work today.
 
@@ -76,7 +77,7 @@ Accounts are for people aged 18 or over, so please do not make one. Everything e
 
 CHANGES = """## If this policy changes
 
-We will change the date at the top and say here what is different. This is the first version."""
+We will change the date at the top and say here what is different. This is the first version. Later on the same day we added the My profile page, the Delete my progress button, and the note that your browser remembers your email while you are signed in."""
 
 
 def owner() -> str:

@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import site_privacy  # noqa: E402
 
 STORE = (ROOT / "account" / "store.js").read_text(encoding="utf-8")
-PANEL = (ROOT / "site-assets" / "my-progress.js").read_text(encoding="utf-8")
+PANEL = (ROOT / "site-assets" / "account.js").read_text(encoding="utf-8")
 WORDS = {5: "five", 10: "ten", 180: "180", 730: "two years"}
 
 
@@ -35,6 +35,11 @@ def test_the_time_limits_match_the_account_service():
     assert f"works for {WORDS[figure('CODE_MINUTES')]} minutes" in page
     assert f"after {WORDS[figure('MAX_GUESSES')]} wrong tries" in page
     assert f"nobody uses for {WORDS[figure('UNUSED_ACCOUNT_LIFE')]}" in page
+
+
+def test_the_policy_covers_what_the_browser_and_the_profile_page_do():
+    page = site_privacy.privacy_page("A Books", True)
+    assert "remembers your email on this device" in page and "Delete my progress" in page and "(profile.md)" in page
 
 
 def test_people_see_the_policy_before_they_ask_for_a_code():

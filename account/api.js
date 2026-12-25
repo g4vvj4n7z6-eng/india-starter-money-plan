@@ -107,7 +107,7 @@ const ROUTES = {
     if (!(await ctx.store.useCode(id))) throw new Refusal(400, "code-ended");
     const account = await ctx.store.findOrMakeAccount(saved.email_mark);
     const session = await ctx.store.openSession(account.id);
-    return reply({ isNew: account.isNew, tag: await ownerTag(ctx, account.id) },
+    return reply({ isNew: account.isNew, cleared: account.cleared, tag: await ownerTag(ctx, account.id) },
       { cookies: [cookie(SESSION_COOKIE, session, SESSION_DAYS * 86400), cookie(TRY_COOKIE, "", 0)] });
   },
   "DELETE session": async (ctx) => {
@@ -127,11 +127,22 @@ const ROUTES = {
     for (let i = 0; i < SAVE_ATTEMPTS; i += 1) {
       const saved = await ctx.store.progress(account);
       const before = JSON.parse(saved.data);
-      const items = rules.clean(rules.merge(before, sent), ctx.now);
+      const items = rules.clean(rules.merge(before, rules.after(sent, saved.cleared)), ctx.now);
       if (rules.same(before, items) || (await ctx.store.saveProgress(account, JSON.stringify(items), saved.version))) {
         await ctx.store.markSeen(account);
-        return reply({ items });
+        return reply({ items, cleared: saved.cleared });
       }
+    }
+    throw new Refusal(409, "try-again");
+  },
+  /* Deletes what was saved and keeps the account. The moment is kept, so a device that has not heard cannot send it back. */
+  "DELETE progress": async (ctx) => {
+    const account = await signedIn(ctx);
+    for (let i = 0; i < SAVE_ATTEMPTS; i += 1) {
+      const saved = await ctx.store.progress(account);
+      const times = Object.values(JSON.parse(saved.data)).map((item) => item.t);
+      const cleared = Math.max(ctx.now, saved.cleared, ...times);
+      if (await ctx.store.clearProgress(account, cleared, saved.version)) return reply({ cleared });
     }
     throw new Refusal(409, "try-again");
   },

@@ -55,6 +55,25 @@
 .md-typeset .sm-account__form input.sm-account__digits { max-width: 12rem; font-size: 1.3rem; font-weight: 700; letter-spacing: 0.2em; }
 .sm-account__form label { display: block; margin-bottom: 0.3rem; font-size: 0.8rem; font-weight: 700; }
 .md-typeset .sm-account__form input { width: 100%; max-width: 22rem; margin-bottom: 0.9rem; padding: 0.65rem 0.9rem; border-radius: 12px; border: 1px solid var(--sm-border); background: var(--sm-surface); color: var(--md-default-fg-color); font-family: var(--md-code-font-family); font-size: 16px; }
+.sm-avatar { display: grid; place-items: center; flex: none; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--chart-main); color: #fff; font-size: 0.8rem; font-weight: 800; line-height: 1; }
+[data-md-color-scheme="slate"] .sm-avatar { background: #4fc3a1; color: #0e1714; }
+.sm-avatar svg { width: 70%; fill: currentColor; }
+.sm-profile-link { display: flex; align-items: center; gap: 0.4rem; flex: none; margin: 0 0.2rem 0 0.6rem; padding: 0.2rem; border-radius: 999px; background: var(--sm-soft); color: var(--md-primary-fg-color); font-size: 0.74rem; font-weight: 700; }
+.sm-profile-link[hidden] { display: none; }
+.sm-profile-link__name { padding-right: 0.5rem; }
+.sm-profile-link:focus-visible { outline: 2px solid var(--sm-marigold); outline-offset: 2px; }
+.md-typeset .sm-account__who { font-weight: 750; overflow-wrap: anywhere; }
+.md-typeset .sm-account__state { font-size: 0.78rem; color: var(--md-default-fg-color--light); }
+.md-typeset .sm-profile { display: flex; align-items: center; gap: 0.9rem; margin: 0.4rem 0 1.1rem; }
+.md-typeset .sm-profile p { margin: 0; }
+.sm-profile .sm-avatar { width: 2.8rem; height: 2.8rem; font-size: 1.4rem; }
+.md-typeset .sm-profile__done p { margin: 0.4rem 0 1.1rem; font-size: 0.8rem; }
+.sm-profile__done .sm-meter { background: var(--sm-surface); }
+.md-typeset .sm-account h3 { margin: 1.4rem 0 0.2rem; font-size: 1rem; }
+.md-typeset .sm-profile__choice { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem 1rem; padding: 0.7rem 0; border-top: 1px solid var(--sm-border); }
+.md-typeset .sm-profile__choice p { flex: 1; margin: 0; font-size: 0.8rem; }
+.sm-profile__choice .sm-button { flex: none; min-width: 10.5rem; justify-content: center; text-align: center; }
+.md-typeset .sm-account__more { font-size: 0.8rem; }
 .md-typeset .sm-kept { margin: 2.2rem 0 0; }
 .md-typeset .sm-kept dl { margin: 0; }
 .md-typeset .sm-kept dt { margin-top: 0.8rem; font-weight: 750; }
@@ -68,6 +87,11 @@
   .sm-strip .sm-meter { flex: none; }
   .md-typeset :is(.sm-account, .sm-mine__top) { padding: 1.2rem 1.1rem; }
   .md-typeset .sm-mine__list li.sm-mine__row { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+  .md-typeset .sm-profile__choice { flex-direction: column; align-items: stretch; }
+  .md-typeset .sm-profile .sm-account__who { font-size: 0.8rem; }
+  .md-typeset .sm-profile .sm-avatar { width: 2.2rem; height: 2.2rem; font-size: 1.1rem; }
+  .sm-profile-link { margin-left: 0; background: none; }
+  .sm-profile-link__name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .md-typeset .sm-mine__name { grid-area: 1 / 1; }
   .sm-mine__ticks { grid-area: 2 / 1; }
   .sm-mine__ticks:empty { display: none; }
@@ -78,6 +102,6 @@
   .sm-tick-row { break-inside: avoid; }
   .sm-fold__panel p:has(+ .task-list) { break-after: avoid; }
   .sm-tick-row .task-list-indicator::before { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
-  .sm-tools__button, .sm-tools__note, .sm-read, .sm-jump-list, .sm-strip, .sm-mine-link { display: none !important; }
+  .sm-tools__button, .sm-tools__note, .sm-read, .sm-jump-list, .sm-strip, .sm-mine-link, .sm-profile-link { display: none !important; }
   .sm-print-list .sm-keep-path > :not(.sm-keep):not(.sm-keep-path) { display: none !important; }
 }
