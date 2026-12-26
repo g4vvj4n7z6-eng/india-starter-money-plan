@@ -31,6 +31,7 @@ Check a script after any change:
 - Write figures as figures: `₹12.75 लाख`, `₹1,92,400`, `45%`, `31 जुलाई`, `2026-27`. The voice turns them into Hindi words.
 - A helpline number is followed by `पर` or `नंबर`, so that it is read digit by digit: `1930 पर कॉल करें`.
 - No brackets, slashes, colons, semicolons, quote marks or dashes in `say`. Use a comma or a new sentence.
+- A few words the voice cannot say clearly, so `say` uses another: `झेल` comes out as `जेल`, so write `नुकसान उठा सकती है`. `ऐप` comes out as `आप`, so write `ऐप्स`. `60 की उम्र` comes out as `साथ की उम्र`, so write `60 साल की उम्र`. Text on the screen may keep the first form.
 
 ## Text on the screen
 
