@@ -24,7 +24,7 @@ Check a script after any change:
 
 ## Writing `say` for the voice
 
-- The narrator speaks of every person respectfully, whatever their age: `वे`, `उनकी`, `उन्हें`, with the verb in the plural (`फ़राह रुक जाती हैं`). What a person says in their own words stays in the first person.
+- The narrator speaks of every person respectfully, whatever their age: `वे`, `उनकी`, `उन्हें`, with the verb in the plural (`फ़राह रुक जाती हैं`). What a person says in their own words stays in the first person. An unnamed stranger, such as the caller in a scam, takes the singular (`एक आदमी कहता है`), which is how Hindi is spoken.
 - It is spoken, so write the way a kind friend talks: simple, warm Hindi, `आप`, short sentences. Not written or official Hindi, and not a word-for-word translation. Say what the English says, no more and no less: no new facts, nothing left out, nothing made stronger or weaker.
 - Every sentence ends in `।`, `?` or `!`, has 3 to 26 words, and makes sense heard alone. Avoid sentences of three or four words where a fuller one reads as well: the voice says very short ones badly.
 - Everything in `say` is in Hindi letters, as it is said: `डिजिलॉकर`, `फ़ॉर्म 16`, `इनकम टैक्स डिपार्टमेंट`. The only English letters allowed are these short forms, which the voice reads letter by letter: PPF, EPF, NPS, SIP, EMI, GST, UPI, KYC, HRA, CTC, ITR, LIC, TDS, TCS, RBI, FD, ATM, OTP, CVV, NAV, PF, and ULIP, PAN, SEBI, RERA, CIBIL and PIN, which it reads as words.
