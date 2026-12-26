@@ -214,3 +214,12 @@ def test_only_the_listeners_known_slip_is_let_through():
     assert hindi.same_figures("6056979", "6056989") and hindi.same_figures("59117", "69117") and hindi.same_figures("39000", "49000")
     for wanted, heard in (("59117", "59118"), ("59117", "79117"), ("58117", "68117"), ("59117", "49117"), ("59117", "591170"), ("12.75", "12.57"), ("75000", "85000")):
         assert not hindi.same_figures(wanted, heard), (wanted, heard)
+
+
+def test_the_sign_in_code_email_follows_the_page_language():
+    panel = (ROOT / "site-assets" / "account.js").read_text(encoding="utf-8")
+    mail = (ROOT / "account" / "mail.js").read_text(encoding="utf-8")
+    assert 'save.api("POST", "code", { email: email, lang: T.lang })' in panel
+    hindi_words = mail[mail.index("  hi: {"):mail.index("export function codeEmail")]
+    assert "Starter Money कोड" in hindi_words and 'home: "/hi/"' in hindi_words
+    assert not re.search(r"[०-९]", hindi_words) and "${CODE_MINUTES} मिनट" in hindi_words

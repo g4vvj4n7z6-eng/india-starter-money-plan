@@ -72,7 +72,8 @@ async function signedIn(ctx) {
 const ROUTES = {
   /* Says the same thing whether or not the email has an account. */
   "POST code": async (ctx) => {
-    const email = String((await readBody(ctx.request)).email ?? "").trim().toLowerCase();
+    const body = await readBody(ctx.request);
+    const email = String(body.email ?? "").trim().toLowerCase();
     if (email.length > 254 || !EMAIL.test(email)) throw new Refusal(400, "bad-email");
     const key = ctx.env.SECRET_KEY;
     const emailMark = await mark(key, "email", email);
@@ -88,7 +89,7 @@ const ROUTES = {
     const id = randomId(), code = randomCode();
     await ctx.store.saveCode(emailMark, await mark(key, "code", `${id}\n${code}`), id);
     try {
-      await sendCode(ctx.env, email, code, new URL(ctx.origin).hostname);
+      await sendCode(ctx.env, email, code, new URL(ctx.origin).hostname, body.lang);
     } catch (error) {
       console.error("mail", error?.message);
       throw new Refusal(502, "mail-failed");

@@ -77,6 +77,26 @@ test("the email carries only the code and goes only to the address typed", async
   assert.ok(mails[0].text.includes(lastCode()) && mails[0].html.includes(lastCode()));
 });
 
+test("a reader on the Hindi pages gets the email in Hindi, with the Hindi site's address", async () => {
+  await call("POST", "code", { body: { email: "asha@example.com", lang: "hi" } });
+  const [mail] = mails;
+  assert.match(mail.subject, /^\d{6} आपका Starter Money कोड है$/);
+  assert.deepEqual(mail.to, ["asha@example.com"]);
+  for (const body of [mail.text, mail.html]) {
+    assert.ok(body.includes(lastCode()) && body.includes("10 मिनट") && body.includes("guide.example/hi/"), body);
+    assert.ok(!/Type it|did not ask|Your Starter/.test(body), body);
+  }
+  assert.ok(mail.html.includes('lang="hi"'));
+});
+
+test("any other language asked for gets the English email", async () => {
+  for (const lang of [undefined, "en", "HI", "fr", ["hi"], { hi: 1 }, "hi<script>"]) {
+    await call("POST", "code", { body: { email: "asha@example.com", lang }, ip: `10.0.1.${mails.length}` });
+    assert.match(mails.at(-1).subject, /^\d{6} is your Starter Money code$/, String(lang));
+    assert.ok(mails.at(-1).text.endsWith("\n\nguide.example\n") && mails.at(-1).html.includes('lang="en"'), String(lang));
+  }
+});
+
 test("addresses that are not one plain email are refused and nothing is sent", async () => {
   for (const bad of ["", "asha", "a@b", "a@b.com,c@d.com", "a b@c.com", "a@b.com\nBcc: x@y.com", "<a@b.com>", `${"a".repeat(65)}@b.com`, null, { a: 1 }, ["a@b.com", "c@d.com"]]) {
     assert.equal((await askCode(bad)).error, "bad-email", String(bad));

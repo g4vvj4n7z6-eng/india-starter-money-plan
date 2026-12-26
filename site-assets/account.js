@@ -114,7 +114,7 @@
   }
 
   function sendCode() {
-    return save.api("POST", "code", { email: email }).then(function () {
+    return save.api("POST", "code", { email: email, lang: T.lang }).then(function () {
       panel("code");
       account.querySelector("input").focus();
     });
